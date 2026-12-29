@@ -268,5 +268,50 @@
     "synonyms": 318,
     "samples": 38,
     "original": "2025-once-in-a-lifetime-adventures.json"
+  },
+  {
+    "paper": "2025-7.1",
+    "id": "2025-7-1-urban-beekeeping",
+    "file": "editions/2025-7.1.json",
+    "revision": "8080a1b6156abc06",
+    "year": 2025,
+    "title": "2025 7.1 Urban beekeeping: A good idea?",
+    "heroTitle": "Urban beekeeping: A good idea?",
+    "arguments": 268,
+    "glossary": 1340,
+    "demonstrations": 268,
+    "synonyms": 153,
+    "samples": 37,
+    "original": null
+  },
+  {
+    "paper": "2025-7.2",
+    "id": "2025-subtitles-campus-tv",
+    "file": "editions/2025-7.2.json",
+    "revision": "1ca0c4c099009d62",
+    "year": 2025,
+    "title": "2025 7.2 Young people love subtitles; older people, not so much",
+    "heroTitle": "Young people love subtitles; older people, not so much",
+    "arguments": 277,
+    "glossary": 1385,
+    "demonstrations": 277,
+    "synonyms": 256,
+    "samples": 37,
+    "original": "subtitles-data.json"
+  },
+  {
+    "paper": "2025-7.3",
+    "id": "2025-personal-shopping-ai-and-the-future-of-retail",
+    "file": "editions/2025-7.3.json",
+    "revision": "a2db68ceace7e1f5",
+    "year": 2025,
+    "title": "2025 7.3 An unusual career that may be one of the most desired jobs of the future",
+    "heroTitle": "An unusual career that may be one of the most desired jobs of the future",
+    "arguments": 307,
+    "glossary": 1535,
+    "demonstrations": 307,
+    "synonyms": 245,
+    "samples": 37,
+    "original": "2025-personal-shopping-ai-and-the-future-of-retail.json"
   }
 ]

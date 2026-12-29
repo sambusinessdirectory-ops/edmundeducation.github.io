@@ -172457,5 +172457,15647 @@ export default [
     ],
     "advancedLazy": true,
     "contentShard": "./advanced-content/0095-6bdefb981042585b.mjs"
+  },
+  {
+    "id": "advanced-native-2130",
+    "number": 2624,
+    "sourceNumber": 2130,
+    "titleZh": "讓思緒平靜下來",
+    "titleEn": "settle your mind",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出甚麼使自己平靜下來，並按人數選用 mind 或 minds。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2130",
+    "heading": "settle your mind",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2130-v1-audio",
+        "type": "mc",
+        "prompt": "雨聲對演奏者有甚麼幫助？",
+        "answers": [
+          "It eased the player's worries enough to concentrate again."
+        ]
+      },
+      {
+        "id": "advanced-native-2130-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you put your phone away for a few minutes before bed?",
+        "answers": [
+          "A few minutes without messages help settle my mind.",
+          "I like to give my eyes a rest after a day at the computer.",
+          "I use that time to catch up with my partner.",
+          "If I start watching videos, I tend to stay up too late."
+        ]
+      },
+      {
+        "id": "advanced-native-2130-v1-scene",
+        "type": "mc",
+        "prompt": "阿澄早已決定接受新工作，卻一直擔心第一天會出錯。她織了一會兒頸巾，心情漸漸平復。哪句最能形容織頸巾的作用？",
+        "answers": [
+          "A little knitting helped her settle her mind."
+        ]
+      },
+      {
+        "id": "advanced-native-2130-v1-contrast",
+        "type": "mc",
+        "prompt": "三人都坐下來休息。哪個人的經歷最不適合用 settle my mind 來形容？",
+        "answers": [
+          "I sat perfectly still, but my thoughts kept racing just as fast."
+        ]
+      },
+      {
+        "id": "advanced-native-2130-v1-branch",
+        "type": "mc",
+        "prompt": "朋友剛跟家人吵架，說：「我現在腦裏很亂，想先靜一靜，遲些才談對錯。」你怎樣回應才能尊重他的需要？",
+        "answers": [
+          "Take a few minutes to settle your mind. I'll be here when you're ready."
+        ]
+      },
+      {
+        "id": "advanced-native-2130-v1-final",
+        "type": "open",
+        "prompt": "新情境：你和隊友在龍舟賽起步前都很緊張。你們一起慢慢呼吸了幾次，終於能專心聽鼓聲。用一至兩句英文向教練說明這個做法如何幫助你們。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0043-b3f00bed8ad7929f.mjs"
+  },
+  {
+    "id": "advanced-native-2159",
+    "number": 2625,
+    "sourceNumber": 2159,
+    "titleZh": "讓注意力更集中",
+    "titleEn": "sharpen your focus",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出具體做法如何把注意力從眾多細節引回關鍵問題。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2159",
+    "heading": "sharpen your focus",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2159-v1-audio",
+        "type": "mc",
+        "prompt": "先寫標題對記者有甚麼幫助？",
+        "answers": [
+          "It helped me pick out the comments that mattered."
+        ]
+      },
+      {
+        "id": "advanced-native-2159-v2-reply",
+        "type": "mc",
+        "prompt": "What's the point of choosing just one goal for each swimming session?",
+        "answers": [
+          "It stops me trying to change too many things at once.",
+          "It sharpens my focus. Today I'm working on my turns.",
+          "It makes it easier to tell whether I'm improving.",
+          "It gives my coach a clear idea of what to watch for."
+        ]
+      },
+      {
+        "id": "advanced-native-2159-v1-scene",
+        "type": "mc",
+        "prompt": "街坊會要改善街道安全，起初大家甚麼都談。主席問：「哪個路口最常有小朋友過馬路？」之後大家只比較三個路口的記錄。哪句最貼切？",
+        "answers": [
+          "The question sharpened our focus on where children cross the road."
+        ]
+      },
+      {
+        "id": "advanced-native-2159-v1-contrast",
+        "type": "mc",
+        "prompt": "哪件事只涉及影像變清晰，沒有描述本課所說的注意力改變？",
+        "answers": [
+          "I turned the ring on the lens until the letters looked sharp."
+        ]
+      },
+      {
+        "id": "advanced-native-2159-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「我看了很多關於塑膠的資料，卻不知道哪些跟學校減廢有關。」你想幫他收窄範圍，怎樣接話最好？",
+        "answers": [
+          "Let's sharpen our focus. How much plastic does the canteen throw away each day?"
+        ]
+      },
+      {
+        "id": "advanced-native-2159-v1-final",
+        "type": "open",
+        "prompt": "新情境：你負責為話劇選服裝，原本只顧看款式。導演提醒你，演員只有半分鐘換衫。用一至兩句英文向助手說明，這個提醒怎樣令你更留意換衫是否方便。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0044-3c5d26989adb9795.mjs"
+  },
+  {
+    "id": "advanced-native-2160",
+    "number": 2626,
+    "sourceNumber": 2160,
+    "titleZh": "令注意力變得零碎",
+    "titleEn": "fragment your attention",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出反覆打斷注意力的來源，並描述難以保持連貫思路的後果。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2160",
+    "heading": "fragment your attention",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2160-v1-audio",
+        "type": "mc",
+        "prompt": "說話者閱讀時遇到甚麼問題？",
+        "answers": [
+          "I kept losing my train of thought as I read."
+        ]
+      },
+      {
+        "id": "advanced-native-2160-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you turn off the live chat when you watch an online lecture?",
+        "answers": [
+          "I need more room on the screen for the slides.",
+          "I prefer to form my own opinion before I read other people's views.",
+          "I find it easier to follow the discussion in the transcript afterwards.",
+          "The constant stream of comments fragments my attention."
+        ]
+      },
+      {
+        "id": "advanced-native-2160-v1-scene",
+        "type": "mc",
+        "prompt": "畫師正為一本繪本上色。門鐘每隔幾分鐘就響一次，她每次回來都忘了剛才調到哪種顏色。哪句最能解釋她為何屢次要重新調色？",
+        "answers": [
+          "The repeated trips to the door fragmented her attention."
+        ]
+      },
+      {
+        "id": "advanced-native-2160-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最能說明工作種類雖多，注意力卻沒有被反覆打斷？",
+        "answers": [
+          "I set aside an uninterrupted hour for each of my three projects."
+        ]
+      },
+      {
+        "id": "advanced-native-2160-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「你每隔幾分鐘就過來問一條問題，我剛想好下一句又忘了。」你怎樣回應才能承認影響，並減少打擾？",
+        "answers": [
+          "Sorry, my questions are fragmenting your attention. I'll save them for our meeting."
+        ]
+      },
+      {
+        "id": "advanced-native-2160-v1-final",
+        "type": "open",
+        "prompt": "新情境：你在家練琴，智能手錶每隔幾分鐘就震動，令你老是彈到樂句中途便失去思路。用一至兩句英文告訴老師這些提示的影響，以及你下次會怎樣做。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0044-3c5d26989adb9795.mjs"
+  },
+  {
+    "id": "advanced-native-2177",
+    "number": 2627,
+    "sourceNumber": 2177,
+    "titleZh": "趕得及出門",
+    "titleEn": "get out the door",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把準備好、實際動身及抵達三個時間點分清楚。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2177",
+    "heading": "get out the door",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2177-v1-audio",
+        "type": "mc",
+        "prompt": "說話者錯過校巴的原因是甚麼？",
+        "answers": [
+          "Looking for my keys delayed my departure."
+        ]
+      },
+      {
+        "id": "advanced-native-2177-v2-reply",
+        "type": "mc",
+        "prompt": "How do you manage to leave so early on the days you go swimming?",
+        "answers": [
+          "My sister gives me a call to make sure I'm awake.",
+          "I pack my bag the night before so I can get out the door by six.",
+          "I lay my clothes out before I go to bed.",
+          "I take breakfast with me and eat it after my swim."
+        ]
+      },
+      {
+        "id": "advanced-native-2177-v1-scene",
+        "type": "mc",
+        "prompt": "阿希八時半要到診所，路程要三十分鐘。七時五十分他已穿好鞋，但還要等送貨員，八時十分才離家。哪句準確交代他何時動身？",
+        "answers": [
+          "He didn't get out the door until ten past eight."
+        ]
+      },
+      {
+        "id": "advanced-native-2177-v1-contrast",
+        "type": "mc",
+        "prompt": "美琪說她七時半前已經出門。哪件事仍有可能令她八時半才到公司？",
+        "answers": [
+          "Her train stopped between stations for half an hour."
+        ]
+      },
+      {
+        "id": "advanced-native-2177-v1-branch",
+        "type": "mc",
+        "prompt": "你跟駕車的朋友說七時半可以出門，他卻說：「好，那我們七時半就能到碼頭了。」由你家到碼頭要二十分鐘。你怎樣禮貌地澄清？",
+        "answers": [
+          "I can get out the door by half past seven, but we'll need another twenty minutes to reach the pier."
+        ]
+      },
+      {
+        "id": "advanced-native-2177-v1-final",
+        "type": "open",
+        "prompt": "新情境：明早你們一家要在七時前動身去機場。用一至兩句英文在家庭群組提出今晚可以先做的一項準備，並交代這樣做對出門時間有甚麼幫助。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0044-3c5d26989adb9795.mjs"
+  },
+  {
+    "id": "advanced-native-2191",
+    "number": 2628,
+    "sourceNumber": 2191,
+    "titleZh": "不知不覺就過了時間",
+    "titleEn": "time gets away from you",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能描述何時才發現已過了時間，並在延誤別人時提出補救辦法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2191",
+    "heading": "time gets away from you",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2191-v1-audio",
+        "type": "mc",
+        "prompt": "說話者抬起頭時，為甚麼感到意外？",
+        "answers": [
+          "I'd spent much longer with the photos than I'd realised."
+        ]
+      },
+      {
+        "id": "advanced-native-2191-v2-reply",
+        "type": "mc",
+        "prompt": "What happened to our plan to bake bread this afternoon?",
+        "answers": [
+          "I forgot we needed to leave the dough to rise for two hours.",
+          "I got caught up in the garden and time got away from me.",
+          "I went to buy flour, but the shop was shut.",
+          "I checked the oven and found it wasn't heating up."
+        ]
+      },
+      {
+        "id": "advanced-native-2191-v1-scene",
+        "type": "mc",
+        "prompt": "阿楠跟舊同學聊天，原以為只談了十分鐘，看看手錶才發現已過了一小時。哪句最能交代發生了甚麼事？",
+        "answers": [
+          "Time got away from him while they were chatting."
+        ]
+      },
+      {
+        "id": "advanced-native-2191-v1-contrast",
+        "type": "mc",
+        "prompt": "以下三個人都遲了交稿。哪個人的解釋最不適合用 time got away from me？",
+        "answers": [
+          "I saw the deadline approaching and chose to take another hour to check the figures."
+        ]
+      },
+      {
+        "id": "advanced-native-2191-v1-branch",
+        "type": "mc",
+        "prompt": "你答應了四時打電話給搭檔，卻做模型做到忘記時間。四時半他傳來訊息：「我等了半小時，現在要出門了。」怎樣回應較體貼？",
+        "answers": [
+          "I'm sorry I kept you waiting. Time got away from me. When would it suit you to talk?"
+        ]
+      },
+      {
+        "id": "advanced-native-2191-v1-final",
+        "type": "open",
+        "prompt": "新情境：你和弟弟在海灘砌沙堡，原以為還早，結果錯過了回程巴士。用一至兩句英文給爸爸傳訊息，說明原因，並告訴他你們會搭下一班車。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0044-3c5d26989adb9795.mjs"
+  },
+  {
+    "id": "advanced-native-2302",
+    "number": 2629,
+    "sourceNumber": 2302,
+    "titleZh": "剪走一場戲",
+    "titleEn": "cut out a scene",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能說明剪掉了哪場戲及原因，並分辨刪走內容和轉換鏡頭。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2302",
+    "heading": "cut out a scene",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2302-v1-audio",
+        "type": "mc",
+        "prompt": "製作團隊怎樣處理原來的開場戲？",
+        "answers": [
+          "They removed it from the film altogether."
+        ]
+      },
+      {
+        "id": "advanced-native-2302-v2-reply",
+        "type": "mc",
+        "prompt": "How did you get your short film down to five minutes?",
+        "answers": [
+          "We recorded a shorter version of the narrator's introduction.",
+          "We cut out a scene that repeated an earlier joke.",
+          "We made the opening credits much shorter.",
+          "We replaced the long walk home with a single shot of the front gate."
+        ]
+      },
+      {
+        "id": "advanced-native-2302-v1-scene",
+        "type": "mc",
+        "prompt": "舞台劇原有一場在車站道別的戲。導演覺得觀眾從上一場已知道主角要離開，於是新版直接由主角在外地生活說起。道別那場完全沒有演出。哪句最準確？",
+        "answers": [
+          "The director cut the scene out of the play."
+        ]
+      },
+      {
+        "id": "advanced-native-2302-v1-contrast",
+        "type": "mc",
+        "prompt": "拍攝訪問時，主持人繼續說話，畫面轉到聽眾的表情，之後又回到主持人身上。整段訪問都保留了。哪句準確描述畫面的轉變？",
+        "answers": [
+          "The camera cut away to the audience and then back to the host."
+        ]
+      },
+      {
+        "id": "advanced-native-2302-v1-branch",
+        "type": "mc",
+        "prompt": "演員問：「新版怎麼看不到我在廚房那場戲？是不是我演得不好？」你很欣賞他的演出，也知道那場戲交代的線索早已在前面出現。怎樣解釋才直接又體貼？",
+        "answers": [
+          "You played it well. We cut out the scene because the audience already had that clue."
+        ]
+      },
+      {
+        "id": "advanced-native-2302-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們的校園偵探片有一場回憶戲，太早露出偷手錶的人的樣貌，本來到結尾才應揭開謎底。用一至兩句英文向剪接師建議刪掉整場回憶戲，並解釋這樣如何保留懸念。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0047-d0f9cc2ad18f3445.mjs"
+  },
+  {
+    "id": "advanced-native-2312",
+    "number": 2630,
+    "sourceNumber": 2312,
+    "titleZh": "加強某種感受",
+    "titleEn": "heighten the sense of",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出一個具體細節如何加強原有印象，並分辨感受與事實。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2312",
+    "heading": "heighten the sense of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2312-v1-audio",
+        "type": "mc",
+        "prompt": "鮮艷的服裝帶來了甚麼效果？",
+        "answers": [
+          "The dance looked even more energetic."
+        ]
+      },
+      {
+        "id": "advanced-native-2312-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you put a tiny fishing boat in the corner of your painting?",
+        "answers": [
+          "It's a little tribute to my grandfather, who was a fisherman.",
+          "I wanted to give the viewer something to discover on a second look.",
+          "I wanted to heighten the sense of distance between the shore and the island.",
+          "I needed a touch of red to balance the sunset."
+        ]
+      },
+      {
+        "id": "advanced-native-2312-v1-scene",
+        "type": "mc",
+        "prompt": "設計師在狹小的咖啡店裝了一面大鏡。店面沒有擴建，原本已很開揚的窗邊座位卻顯得更寬敞。哪句最準確？",
+        "answers": [
+          "The mirror heightened the sense of space by the window."
+        ]
+      },
+      {
+        "id": "advanced-native-2312-v1-contrast",
+        "type": "mc",
+        "prompt": "電影中有一場追車戲。哪個例子只交代量度得到的速度變化，沒有交代觀眾的感受？",
+        "answers": [
+          "The car's speed rose from forty to sixty kilometres an hour."
+        ]
+      },
+      {
+        "id": "advanced-native-2312-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「我把山谷裏的回聲加強了，想讓聽眾覺得山谷更深。你聽到甚麼分別？」你確實有這種感覺。怎樣回應最貼切？",
+        "answers": [
+          "The stronger echo really does heighten the sense of depth. I can almost picture the valley."
+        ]
+      },
+      {
+        "id": "advanced-native-2312-v1-final",
+        "type": "open",
+        "prompt": "新情境：你為冬日市集拍了兩張照片。同一個熱飲攤位本來已給人溫暖的感覺，第二張多拍到杯口冒出的蒸氣。用一至兩句英文解釋，為甚麼你會選第二張作明信片。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0047-d0f9cc2ad18f3445.mjs"
+  },
+  {
+    "id": "advanced-native-2406",
+    "number": 2631,
+    "sourceNumber": 2406,
+    "titleZh": "打破緊張氣氛",
+    "titleEn": "break the tension",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出哪一刻氣氛由緊張轉為鬆弛，並用在場人的反應支持判斷。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2406",
+    "heading": "break the tension",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2406-v1-audio",
+        "type": "mc",
+        "prompt": "小貓出現時，戲院裏有甚麼變化？",
+        "answers": [
+          "People relaxed after a moment of suspense."
+        ]
+      },
+      {
+        "id": "advanced-native-2406-v2-reply",
+        "type": "mc",
+        "prompt": "What helped everyone relax before the debate began?",
+        "answers": [
+          "A joke about the size of the trophy broke the tension.",
+          "We had a friendly chat with the other team backstage.",
+          "The chair went through the rules so we knew what to expect.",
+          "We all took a minute to breathe slowly before going on stage."
+        ]
+      },
+      {
+        "id": "advanced-native-2406-v1-scene",
+        "type": "mc",
+        "prompt": "球隊在更衣室等候裁判的決定，人人神情繃緊。隊長戴上隊友那頂滑稽的帽子，大家笑了，肩膀也放鬆了。裁判仍未回來。哪句最貼切？",
+        "answers": [
+          "The captain's silly hat broke the tension while they waited."
+        ]
+      },
+      {
+        "id": "advanced-native-2406-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子只打破了沉默，卻沒有打破緊張氣氛？",
+        "answers": [
+          "I broke the silence by asking about the missing money, and everyone looked even more nervous."
+        ]
+      },
+      {
+        "id": "advanced-native-2406-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「大家聽到那個笑話總算笑了。那是不是表示兩邊已就新更表達成共識？」其實雙方還沒談妥。哪句回答最恰當？",
+        "answers": [
+          "It broke the tension, but we still need to agree on the shifts."
+        ]
+      },
+      {
+        "id": "advanced-native-2406-v1-final",
+        "type": "open",
+        "prompt": "新情境：家人圍坐飯桌，剛為旅行預算吵過一場。家裏的小狗叼來一隻拖鞋，逗得大家笑了，預算卻還沒定下來。用一至兩句英文向表姐描述這個轉折。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0049-de55a43e277641ff.mjs"
+  },
+  {
+    "id": "advanced-native-2408",
+    "number": 2632,
+    "sourceNumber": 2408,
+    "titleZh": "令人心頭一震",
+    "titleEn": "send a jolt through someone",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出觸發心頭一震的事，並根據反應判斷是喜是驚。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2408",
+    "heading": "send a jolt through someone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2408-v1-audio",
+        "type": "mc",
+        "prompt": "說話者聽到吠聲時有甚麼反應？",
+        "answers": [
+          "A sudden surge of feeling made me rush outside."
+        ]
+      },
+      {
+        "id": "advanced-native-2408-v2-reply",
+        "type": "mc",
+        "prompt": "What was it like to hear your name announced as the winner?",
+        "answers": [
+          "I was too stunned to move at first.",
+          "I felt proud of what our little team had achieved.",
+          "It sent a jolt through me. I nearly dropped my glass.",
+          "I felt relieved after all those weeks of waiting."
+        ]
+      },
+      {
+        "id": "advanced-native-2408-v1-scene",
+        "type": "mc",
+        "prompt": "演唱會快結束時，已離隊多年的歌手突然走上台。觀眾先是一愣，隨即歡呼。哪句最能寫出歌手現身那一刻的衝擊？",
+        "answers": [
+          "Her sudden appearance sent a jolt through the crowd."
+        ]
+      },
+      {
+        "id": "advanced-native-2408-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的 jolt 指真正的物理震動？",
+        "answers": [
+          "The van hit a pothole and sent a jolt through the seat."
+        ]
+      },
+      {
+        "id": "advanced-native-2408-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「那個電話一響，你整個人彈起來。很開心嗎？」你當時正擔心會有壞消息。怎樣澄清？",
+        "answers": [
+          "It sent a jolt through me, but it was fear. I was dreading bad news."
+        ]
+      },
+      {
+        "id": "advanced-native-2408-v1-final",
+        "type": "open",
+        "prompt": "新情境：校際決賽最後一秒，你校射入致勝一球。你跟同學本來以為會打和，看到入球便興奮得跳起來。用一至兩句英文向校報描述那一刻。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0049-de55a43e277641ff.mjs"
+  },
+  {
+    "id": "advanced-native-2409",
+    "number": 2633,
+    "sourceNumber": 2409,
+    "titleZh": "緊張得胃都揪起來",
+    "titleEn": "my stomach was in knots",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能以具體的等候情景表達緊張得有身體反應，並與對結果有預感分開。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2409",
+    "heading": "my stomach was in knots",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2409-v1-audio",
+        "type": "mc",
+        "prompt": "說話者在搜尋期間有甚麼感受？",
+        "answers": [
+          "I was so anxious I could feel it in my body."
+        ]
+      },
+      {
+        "id": "advanced-native-2409-v2-reply",
+        "type": "mc",
+        "prompt": "How did you feel while you waited for the judges to announce the result?",
+        "answers": [
+          "I was torn between excitement and worry.",
+          "My stomach was in knots. I couldn't even finish my sandwich.",
+          "I felt strangely calm once my performance was over.",
+          "I was hopeful because the judges had smiled at me."
+        ]
+      },
+      {
+        "id": "advanced-native-2409-v1-scene",
+        "type": "mc",
+        "prompt": "阿欣生平第一次要當眾唱歌。候場時她緊張得胃部發緊，唱完第一句才漸漸放鬆。哪句最貼切？",
+        "answers": [
+          "Her stomach was in knots while she waited to go on."
+        ]
+      },
+      {
+        "id": "advanced-native-2409-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句表達對結果有強烈預感，卻沒有說自己緊張得身體不適？",
+        "answers": [
+          "I could feel it in my bones that we were going to win."
+        ]
+      },
+      {
+        "id": "advanced-native-2409-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你看結局前一聲不響，是因為早猜到誰是兇手嗎？」其實你毫無頭緒，只是非常緊張。怎樣回答？",
+        "answers": [
+          "I had no idea. My stomach was in knots waiting for the detective to name someone."
+        ]
+      },
+      {
+        "id": "advanced-native-2409-v1-final",
+        "type": "open",
+        "prompt": "新情境：你的貓走失了。等候鄰居傳來照片確認是不是你的貓時，你緊張得吃不下晚飯。後來看見相中那條熟悉的紅頸圈，才鬆了一口氣。用一至兩句英文向朋友形容心情的轉變。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0049-de55a43e277641ff.mjs"
+  },
+  {
+    "id": "advanced-native-2448",
+    "number": 2634,
+    "sourceNumber": 2448,
+    "titleZh": "在背景執行",
+    "titleEn": "run in the background",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用實際進度說明程式在使用者處理其他事情時仍在運作。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2448",
+    "heading": "run in the background",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2448-v1-audio",
+        "type": "mc",
+        "prompt": "說話者打信期間，備份程式在做甚麼？",
+        "answers": [
+          "It kept copying photos while I worked on the letter."
+        ]
+      },
+      {
+        "id": "advanced-native-2448-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you keep the language app running while you check your emails?",
+        "answers": [
+          "My tutor's about to call me through the app.",
+          "I want to hear the alert when the next class starts.",
+          "It can run in the background while it downloads tomorrow's lesson.",
+          "I'm listening to a short story on it."
+        ]
+      },
+      {
+        "id": "advanced-native-2448-v1-scene",
+        "type": "mc",
+        "prompt": "住戶關掉智能家居的監察畫面後，系統仍然每分鐘記錄室溫，晚上可以看到完整的溫度圖。哪句最能解釋這些記錄？",
+        "answers": [
+          "The monitoring software kept running in the background."
+        ]
+      },
+      {
+        "id": "advanced-native-2448-v1-contrast",
+        "type": "mc",
+        "prompt": "你把音樂程式的視窗縮小了。哪個現象最能證明它仍在背景執行？",
+        "answers": [
+          "It continues playing the next tracks on the playlist."
+        ]
+      },
+      {
+        "id": "advanced-native-2448-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「我一轉去看文件，檔案傳送就會停嗎？」你剛試過這個工具，切換視窗後傳送進度仍有增加。你怎樣回答最準確？",
+        "answers": [
+          "It ran in the background when I tried it. The transfer kept going."
+        ]
+      },
+      {
+        "id": "advanced-native-2448-v1-final",
+        "type": "open",
+        "prompt": "新情境：你用電腦輸出班會影片，中途轉去修改海報。回到剪片軟件時，輸出進度已由三成升至八成。用一至兩句英文告訴同學軟件如何運作，並提供證據。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0049-de55a43e277641ff.mjs"
+  },
+  {
+    "id": "advanced-native-2472",
+    "number": 2635,
+    "sourceNumber": 2472,
+    "titleZh": "讓人得以接觸和理解一門學問",
+    "titleEn": "open up a subject to someone",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能指出哪種方法讓誰跨過甚麼入門障礙，並分辨分享心事的用法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2472",
+    "heading": "open up a subject to someone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2472-v1-audio",
+        "type": "mc",
+        "prompt": "天台講座對說話者有甚麼幫助？",
+        "answers": [
+          "They gave me a way into a subject I'd found difficult."
+        ]
+      },
+      {
+        "id": "advanced-native-2472-v2-reply",
+        "type": "mc",
+        "prompt": "What was so special about your first music teacher?",
+        "answers": [
+          "She took the time to listen to my recordings after class.",
+          "She opened up jazz to me by showing me how to play with a simple tune.",
+          "She always found a song that suited my voice.",
+          "She let us choose a piece for the end-of-term concert."
+        ]
+      },
+      {
+        "id": "advanced-native-2472-v1-scene",
+        "type": "mc",
+        "prompt": "一班學生一向怕讀詩。詩人先讓他們聽朗誦，再帶他們拍出節奏，學生終於願意自己讀第一首詩。哪句最貼切？",
+        "answers": [
+          "The readings opened up poetry to the class."
+        ]
+      },
+      {
+        "id": "advanced-native-2472-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的 open up 是指向人說出私密感受？",
+        "answers": [
+          "After lunch, I opened up to my tutor about how lonely I felt."
+        ]
+      },
+      {
+        "id": "advanced-native-2472-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「我們的歌劇導賞會只教大家聽懂一小段，會不會太少？」你想強調導賞會是為了讓新觀眾入門。哪句最切合？",
+        "answers": [
+          "One scene can open up opera to newcomers. Let's show them what to listen for."
+        ]
+      },
+      {
+        "id": "advanced-native-2472-v1-final",
+        "type": "open",
+        "prompt": "新情境：小學生覺得歷史只有一串年份，很難投入。你打算用老街的舊照片和居民的故事，帶他們認識歷史。用一至兩句英文向校長說明方法和期望。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0050-60ee0eb6e071f626.mjs"
+  },
+  {
+    "id": "advanced-native-2486",
+    "number": 2636,
+    "sourceNumber": 2486,
+    "titleZh": "下班後仍擺脫不了工作",
+    "titleEn": "work follows you home",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出下班後哪些工作要求或掛慮仍然影響私人生活。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2486",
+    "heading": "work follows you home",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2486-v1-audio",
+        "type": "mc",
+        "prompt": "說話者在晚飯時仍然遇到甚麼困擾？",
+        "answers": [
+          "My thoughts keep going back to problems at work."
+        ]
+      },
+      {
+        "id": "advanced-native-2486-v2-reply",
+        "type": "mc",
+        "prompt": "Why have you stopped checking your work phone on the train back?",
+        "answers": [
+          "When I do that, work follows me home and I can't switch off.",
+          "I use the journey to listen to a podcast now.",
+          "It's hard to read private messages on a crowded train without someone looking over my shoulder.",
+          "I'm trying to give my eyes a break after a day at the screen."
+        ]
+      },
+      {
+        "id": "advanced-native-2486-v1-scene",
+        "type": "mc",
+        "prompt": "阿朗放工回家後，客戶仍不斷來電。他跟家人吃飯時要幾次離席接聽。哪句最能點出這些電話對晚上的影響？",
+        "answers": [
+          "Work follows him home and interrupts family meals."
+        ]
+      },
+      {
+        "id": "advanced-native-2486-v1-contrast",
+        "type": "mc",
+        "prompt": "哪種情況最不適合用 work follows me home 來形容？",
+        "answers": [
+          "I work at my kitchen table from nine to five and forget about the job once I log off."
+        ]
+      },
+      {
+        "id": "advanced-native-2486-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我明明把手提電腦留在公司了，回家還是一直想那個投訴。我這樣算不算已經放下工作？」怎樣回應較體貼？",
+        "answers": [
+          "It sounds as if work follows you home even without the laptop. Want to talk about it?"
+        ]
+      },
+      {
+        "id": "advanced-native-2486-v1-final",
+        "type": "open",
+        "prompt": "新情境：你下班回家後，工作群組的訊息經常打斷你的結他練習。用一至兩句英文跟室友說明困擾，並提出今晚可以試試的做法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0050-60ee0eb6e071f626.mjs"
+  },
+  {
+    "id": "advanced-native-2497",
+    "number": 2637,
+    "sourceNumber": 2497,
+    "titleZh": "對事物只有表面的理解",
+    "titleEn": "a superficial understanding of",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以知道甚麼和仍無法解釋甚麼，具體說明理解的深度。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2497",
+    "heading": "a superficial understanding of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2497-v1-audio",
+        "type": "mc",
+        "prompt": "說話者認為自己的理解有甚麼不足？",
+        "answers": [
+          "I remembered the facts but couldn't explain the cause."
+        ]
+      },
+      {
+        "id": "advanced-native-2497-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you going back over the chapter on electricity?",
+        "answers": [
+          "I have only a superficial understanding of circuits. I can copy a diagram, but I can't explain it.",
+          "I want to check a formula before I finish my homework.",
+          "I'm helping my brother revise for his test tomorrow.",
+          "I missed the lesson on switches when I was ill."
+        ]
+      },
+      {
+        "id": "advanced-native-2497-v1-scene",
+        "type": "mc",
+        "prompt": "新導賞員能背出每件展品的名稱和年份，但有人問那些工具怎樣改變了農民的生活，他便答不出來。哪句最準確？",
+        "answers": [
+          "He has a superficial understanding of the tools' impact on farming."
+        ]
+      },
+      {
+        "id": "advanced-native-2497-v1-contrast",
+        "type": "mc",
+        "prompt": "一位學生只用兩句話回答問題。哪個證據最能反駁「她的理解只停留在表面」這個評價？",
+        "answers": [
+          "She applied the principle to an unfamiliar case and explained why it worked."
+        ]
+      },
+      {
+        "id": "advanced-native-2497-v1-branch",
+        "type": "mc",
+        "prompt": "同學問：「我只會背供求的定義，卻不懂拿它來解釋街市的菜價。怎樣才可以學得深入一點？」怎樣回答既具體又不傷人？",
+        "answers": [
+          "I had a superficial understanding of it too. Shall we work out why prices rose after the storm?"
+        ]
+      },
+      {
+        "id": "advanced-native-2497-v1-final",
+        "type": "open",
+        "prompt": "新情境：你能背出棋子每步怎樣走，卻說不出為甚麼要保護棋盤中央。用一至兩句英文告訴棋會導師，你對策略的理解有何不足，並請他用一盤實例示範。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0050-60ee0eb6e071f626.mjs"
+  },
+  {
+    "id": "advanced-native-2510",
+    "number": 2638,
+    "sourceNumber": 2510,
+    "titleZh": "脆弱的感情紐帶",
+    "titleEn": "a fragile bond",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出兩人之間已有甚麼聯繫，以及哪件事可能損害這段關係。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2510",
+    "heading": "a fragile bond",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2510-v1-audio",
+        "type": "mc",
+        "prompt": "兩姊妹目前的關係怎樣？",
+        "answers": [
+          "They’re back in touch, but a careless comment could hurt their relationship."
+        ]
+      },
+      {
+        "id": "advanced-native-2510-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you taking things slowly with your new foster dog?",
+        "answers": [
+          "I’d like him to come to me when he feels ready.",
+          "He still backs away if I move too quickly.",
+          "We’ve built a fragile bond, and I don’t want to rush things.",
+          "He needs time to get used to the sounds in our flat."
+        ]
+      },
+      {
+        "id": "advanced-native-2510-v1-scene",
+        "type": "mc",
+        "prompt": "兩班同學曾因場地分配爭執，現在同意輪流使用禮堂。雙方都說，只要對方失約一次，就不再合作。哪句最貼切？",
+        "answers": [
+          "There’s a fragile bond between the classes. One broken promise could end the arrangement."
+        ]
+      },
+      {
+        "id": "advanced-native-2510-v1-contrast",
+        "type": "mc",
+        "prompt": "你想形容兩位舊同事的關係很容易受損。哪項資料最不支持這個說法？",
+        "answers": [
+          "Even after a heated disagreement, they can talk openly and still rely on each other."
+        ]
+      },
+      {
+        "id": "advanced-native-2510-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我跟爸爸剛開始願意談心，他卻想在家庭聚會上講我告訴他的私事。」你想肯定朋友的顧慮，並建議怎樣保護兩人的信任。可以怎樣說？",
+        "answers": [
+          "You’re right to be cautious. To protect that fragile bond, tell him what you’d like kept private."
+        ]
+      },
+      {
+        "id": "advanced-native-2510-v1-final",
+        "type": "open",
+        "prompt": "校刊曾錯引一位受訪者的話。對方終於願意再接受訪問，卻很怕再被誤引。用一至兩句英文向編輯說明雙方目前的關係，並建議刊登前給對方核對引文。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0051-cbc139f7cb1345e5.mjs"
+  },
+  {
+    "id": "advanced-native-2523",
+    "number": 2639,
+    "sourceNumber": 2523,
+    "titleZh": "以備不時之需",
+    "titleEn": "as a backup",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明首選方法可能遇到的問題，以及預先準備了甚麼來應付。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2523",
+    "heading": "as a backup",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2523-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼要把路線記熟？",
+        "answers": [
+          "To have another way to find the path if the signs became hard to see."
+        ]
+      },
+      {
+        "id": "advanced-native-2523-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you bring a second microphone to the interview?",
+        "answers": [
+          "We’re comparing how the two microphones pick up background noise.",
+          "The camera crew asked to borrow one for another interview.",
+          "I brought it as a backup in case the first one failed.",
+          "I wanted to give each speaker a separate microphone."
+        ]
+      },
+      {
+        "id": "advanced-native-2523-v1-scene",
+        "type": "mc",
+        "prompt": "義工本來會在戶外擺攤，還預訂了室內房間，只有下大雨才會改用。哪句最能說明房間的用途？",
+        "answers": [
+          "We booked the room as a backup in case of heavy rain."
+        ]
+      },
+      {
+        "id": "advanced-native-2523-v1-contrast",
+        "type": "mc",
+        "prompt": "三人都帶了兩份樂譜。哪一位沒有把其中一份當作後備？",
+        "answers": [
+          "My partner and I each need a copy throughout the duet."
+        ]
+      },
+      {
+        "id": "advanced-native-2523-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「手機裏有電子門票，為甚麼還要印出來？」場館接受兩種門票，你擔心手機電量不足。怎樣解釋？",
+        "answers": [
+          "I’ll keep the printout as a backup in case my phone dies."
+        ]
+      },
+      {
+        "id": "advanced-native-2523-v1-final",
+        "type": "open",
+        "prompt": "你準備在畢業禮播放短片，原定從網上開啟，但禮堂的網絡有時會中斷。用一至兩句英文告訴拍檔，你會預先在電腦儲存一份短片應付這種情況。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0051-cbc139f7cb1345e5.mjs"
+  },
+  {
+    "id": "advanced-native-2547",
+    "number": 2640,
+    "sourceNumber": 2547,
+    "titleZh": "使構思有清晰結構",
+    "titleEn": "give shape to",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出哪項具體做法令零散內容有了清晰的結構。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2547",
+    "heading": "give shape to",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2547-v1-audio",
+        "type": "mc",
+        "prompt": "以一家三代為主線有甚麼作用？",
+        "answers": [
+          "It gave the interviews a structure that viewers could follow."
+        ]
+      },
+      {
+        "id": "advanced-native-2547-v2-reply",
+        "type": "mc",
+        "prompt": "What helped you turn those scattered ideas into a play?",
+        "answers": [
+          "Setting every scene at the same bus stop gave shape to the play.",
+          "I tried reading the dialogue aloud with a few friends.",
+          "I decided to tell the whole story through the driver’s eyes.",
+          "My drama teacher helped me choose which scenes to keep."
+        ]
+      },
+      {
+        "id": "advanced-native-2547-v1-scene",
+        "type": "mc",
+        "prompt": "同學把十多個環保點子按「減少購買、重用、回收」三個方向編排，終於有一份清楚的行動計劃。哪句指出整理方法的作用？",
+        "answers": [
+          "The three categories gave shape to our action plan."
+        ]
+      },
+      {
+        "id": "advanced-native-2547-v1-contrast",
+        "type": "mc",
+        "prompt": "美術組有幾十張街景照片要編成一本相冊。哪個做法最能為相冊建立一條清晰的主線？",
+        "answers": [
+          "Arrange the photos as a walk from the pier to the hilltop."
+        ]
+      },
+      {
+        "id": "advanced-native-2547-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我的演講有很多有趣的小故事，可是大家聽不出它們有甚麼關係。」你想提議一個不必增加材料的做法。怎樣回答？",
+        "answers": [
+          "Could one question give shape to your talk? Each story could answer part of it."
+        ]
+      },
+      {
+        "id": "advanced-native-2547-v1-final",
+        "type": "open",
+        "prompt": "校刊收到許多校友對校舍的零散回憶。你打算按課室、操場和禮堂來編排，讓讀者像在校園走一趟。用一至兩句英文向編輯說明你的方法和預期效果。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0051-cbc139f7cb1345e5.mjs"
+  },
+  {
+    "id": "advanced-native-2562",
+    "number": 2641,
+    "sourceNumber": 2562,
+    "titleZh": "對準問題精細處理",
+    "titleEn": "a scalpel rather than a sledgehammer",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能提出針對問題的行動，並說清楚哪些人或活動得以不受影響。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2562",
+    "heading": "a scalpel rather than a sledgehammer",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2562-v1-audio",
+        "type": "mc",
+        "prompt": "為甚麼說話者用兩種工具來形容這次決定？",
+        "answers": [
+          "The team dealt with the source of the trouble while everyone else could keep posting."
+        ]
+      },
+      {
+        "id": "advanced-native-2562-v2-reply",
+        "type": "mc",
+        "prompt": "How would you cut costs without losing the best parts of the festival?",
+        "answers": [
+          "We could hold both concerts on the same stage to save on equipment.",
+          "I’d use a scalpel rather than a sledgehammer and cut just the unused shuttle service.",
+          "I’d ask local shops to lend us display stands.",
+          "We could print fewer leaflets and share the programme online."
+        ]
+      },
+      {
+        "id": "advanced-native-2562-v1-scene",
+        "type": "mc",
+        "prompt": "校服規則只有關於運動鞋的一條容易引起誤會。學生會提議只改寫該條，保留其餘清楚的規則。哪句適合用來爭取支持？",
+        "answers": [
+          "This calls for a scalpel rather than a sledgehammer. Let’s clarify the rule about trainers."
+        ]
+      },
+      {
+        "id": "advanced-native-2562-v1-contrast",
+        "type": "mc",
+        "prompt": "一個農場只有一塊田出現蟲害。以下哪個決定看似溫和，實際上仍然沒有針對受影響的範圍？",
+        "answers": [
+          "Reduce the amount of spray but treat every field."
+        ]
+      },
+      {
+        "id": "advanced-native-2562-v1-branch",
+        "type": "mc",
+        "prompt": "拍檔說：「短片超時了十秒，不如刪掉整段訪問。」你留意到片頭有一句話重複了兩次，剪掉重複部分就夠了。怎樣回應最有建設性？",
+        "answers": [
+          "Let’s use a scalpel rather than a sledgehammer. Trimming the repeated line would save those ten seconds."
+        ]
+      },
+      {
+        "id": "advanced-native-2562-v1-final",
+        "type": "open",
+        "prompt": "社區球場只在周五晚上最後一小時收到噪音投訴。有人提議每天提早關場。用一至兩句英文向委員會建議先試改周五的開放時間，保留其他日子的安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0052-f514939ef85d8522.mjs"
+  },
+  {
+    "id": "advanced-native-2580",
+    "number": 2642,
+    "sourceNumber": 2580,
+    "titleZh": "在網絡世界中摸索應對",
+    "titleEn": "navigate the online world",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能舉出一項上網時需要判斷的情況，說明學習者如何應對。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2580",
+    "heading": "navigate the online world",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2580-v1-audio",
+        "type": "mc",
+        "prompt": "外甥還需要學習甚麼？",
+        "answers": [
+          "How to tell what he’s really clicking on."
+        ]
+      },
+      {
+        "id": "advanced-native-2580-v2-reply",
+        "type": "mc",
+        "prompt": "What do you work on with older learners at the library’s computer club?",
+        "answers": [
+          "We try out video calls so they can chat with family abroad.",
+          "We help them navigate the online world by comparing different booking sites.",
+          "We practise attaching photos to emails.",
+          "We look at ways to make the text on screen easier to read."
+        ]
+      },
+      {
+        "id": "advanced-native-2580-v1-scene",
+        "type": "mc",
+        "prompt": "學校的工作坊讓學生比較幾則網上帖文，查看誰發佈、何時更新，再決定是否轉發。哪句最能概括工作坊的目標？",
+        "answers": [
+          "It helps pupils navigate the online world by judging which posts to share."
+        ]
+      },
+      {
+        "id": "advanced-native-2580-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項觀察只反映設備或網絡的表現，未能顯示同學懂得判斷網上資訊或管理私隱？",
+        "answers": [
+          "His new phone loads a video in under a second."
+        ]
+      },
+      {
+        "id": "advanced-native-2580-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「教爸爸網購時，我每次都替他按好所有按鈕。他下次還是要找我，怎麼辦？」你想鼓勵他讓爸爸練習自己判斷，怎樣說好？",
+        "answers": [
+          "To help him navigate the online world, let him compare the delivery options and talk you through his choice."
+        ]
+      },
+      {
+        "id": "advanced-native-2580-v1-final",
+        "type": "open",
+        "prompt": "你正在設計新生上網指南。網上搜到的舊校曆排在新校曆之前，兩者的活動日期不同。用一至兩句英文說明怎樣教新生找出適用的校曆，以及這項練習的用處。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0052-f514939ef85d8522.mjs"
+  },
+  {
+    "id": "advanced-native-2599",
+    "number": 2643,
+    "sourceNumber": 2599,
+    "titleZh": "一份安全感",
+    "titleEn": "a sense of security",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出安心的具體來源，分清個人感受與客觀保障。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2599",
+    "heading": "a sense of security",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2599-v1-audio",
+        "type": "mc",
+        "prompt": "新工作最讓說話者滿意的是甚麼？",
+        "answers": [
+          "A predictable payday makes it easier to feel at ease."
+        ]
+      },
+      {
+        "id": "advanced-native-2599-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you renew your lease for two years?",
+        "answers": [
+          "We’ve just settled in and can’t face moving again.",
+          "A longer lease gives us a sense of security.",
+          "We wanted to stay near our daughter’s school.",
+          "The landlord offered us a better deal for two years."
+        ]
+      },
+      {
+        "id": "advanced-native-2599-v1-scene",
+        "type": "mc",
+        "prompt": "新生知道放學後若找不到家人，可以到校務處請人幫忙。他現在沒那麼擔心了。哪句最貼切？",
+        "answers": [
+          "Knowing where to ask for help gives him a sense of security."
+        ]
+      },
+      {
+        "id": "advanced-native-2599-v1-contrast",
+        "type": "mc",
+        "prompt": "單車主人裝了新鎖後覺得放心。單憑這一點，哪個結論超出了已知資料？",
+        "answers": [
+          "The bike can no longer be stolen."
+        ]
+      },
+      {
+        "id": "advanced-native-2599-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你剛搬來這裏，認識了鄰居後，晚上獨自在家有甚麼不同？」你仍會鎖門，但知道有人能幫忙就較安心。怎樣回答？",
+        "answers": [
+          "Having someone next door I can call gives me a sense of security. I still lock up, though."
+        ]
+      },
+      {
+        "id": "advanced-native-2599-v1-final",
+        "type": "open",
+        "prompt": "一位自由插畫師剛簽下一年合約，每月都有固定訂單，但仍要另找工作才夠支付所有開支。用一至兩句英文說明合約帶來的感受和仍然存在的限制。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0052-f514939ef85d8522.mjs"
+  },
+  {
+    "id": "advanced-native-2607",
+    "number": 2644,
+    "sourceNumber": 2607,
+    "titleZh": "打動人心，促使行動",
+    "titleEn": "move someone to act",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能把觸動人心的經歷連到一項具體行動。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2607",
+    "heading": "move someone to act",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2607-v1-audio",
+        "type": "mc",
+        "prompt": "說話者成立小組的原因是甚麼？",
+        "answers": [
+          "The pupils’ account of feeling lonely prompted a practical response."
+        ]
+      },
+      {
+        "id": "advanced-native-2607-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you sign up for the beach clean-up?",
+        "answers": [
+          "I swim there every Sunday and want to keep the beach clean.",
+          "A photo of a turtle caught in a net moved me to volunteer.",
+          "I’ve been looking for a way to meet my neighbours.",
+          "My sister asked me to go with her."
+        ]
+      },
+      {
+        "id": "advanced-native-2607-v1-scene",
+        "type": "mc",
+        "prompt": "一齣紀錄片記錄了老店結業那天的情景。幾位觀眾看後很感動，主動寫信感謝店主。哪句把兩者連起來？",
+        "answers": [
+          "The film moved viewers to write to the shopkeeper."
+        ]
+      },
+      {
+        "id": "advanced-native-2607-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只能看出有人感動，卻未能看出感動促成了甚麼行動？",
+        "answers": [
+          "The pianist’s story touched me deeply."
+        ]
+      },
+      {
+        "id": "advanced-native-2607-v1-branch",
+        "type": "mc",
+        "prompt": "同學問：「你聽完那位街坊談起舊戲院後，為甚麼開始收集社區故事？」你想說她的回憶觸動了你。怎樣回答最貼切？",
+        "answers": [
+          "Her memories of the cinema moved me to start recording other people’s stories."
+        ]
+      },
+      {
+        "id": "advanced-native-2607-v1-final",
+        "type": "open",
+        "prompt": "你讀到一位長者因為看不清細字餐牌而不敢出外用膳，深受觸動，於是寫信建議區內餐廳提供大字餐牌。用一至兩句英文交代這個經過。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0053-c8ec9f0e6d94e459.mjs"
+  },
+  {
+    "id": "advanced-native-2655",
+    "number": 2645,
+    "sourceNumber": 2655,
+    "titleZh": "留點時間讓作品發酵",
+    "titleEn": "give something time to breathe",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能解釋調整推出作品的時間，有助觀眾消化哪些內容。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2655",
+    "heading": "give something time to breathe",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2655-v1-audio",
+        "type": "mc",
+        "prompt": "樂隊為甚麼相隔一個月才再出歌？",
+        "answers": [
+          "To let listeners get familiar with the first release."
+        ]
+      },
+      {
+        "id": "advanced-native-2655-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you publishing just one poem a week on the class blog?",
+        "answers": [
+          "We want to give each poem time to breathe before the next one appears.",
+          "Our editor can only work on the blog on Fridays.",
+          "We’re matching each poem to the topic of that week’s lesson.",
+          "We promised a different class a turn each week."
+        ]
+      },
+      {
+        "id": "advanced-native-2655-v1-scene",
+        "type": "mc",
+        "prompt": "畫廊原定連續三天每日推出一組新作。策展人改為每兩周推出一組，好讓觀眾能再來欣賞。哪句最貼切？",
+        "answers": [
+          "The new schedule gives each collection time to breathe."
+        ]
+      },
+      {
+        "id": "advanced-native-2655-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個理由只是處理製作上的困難，沒有刻意給觀眾更多時間消化已推出的作品？",
+        "answers": [
+          "The next episode is late because the camera broke."
+        ]
+      },
+      {
+        "id": "advanced-native-2655-v1-branch",
+        "type": "mc",
+        "prompt": "拍檔說：「第一個設計剛剛才給同學看過，要不要現在就展示第二個？」你想先讓大家討論第一個的細節。怎樣回應？",
+        "answers": [
+          "Let’s give the design time to breathe. I’d like to hear what people notice about it first."
+        ]
+      },
+      {
+        "id": "advanced-native-2655-v1-final",
+        "type": "open",
+        "prompt": "校園廣播剛播出你的第一個短篇故事。你想下星期才播第二個，讓同學有時間重聽第一個故事和留言。用一至兩句英文向節目監製提出建議並解釋用意。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0054-09e0c2cd704a4b94.mjs"
+  },
+  {
+    "id": "advanced-native-2663",
+    "number": 2646,
+    "sourceNumber": 2663,
+    "titleZh": "彷彿打開時間囊",
+    "titleEn": "like opening a time capsule",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用同一件物品或同一處地方的幾個細節，重現昔日生活。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2663",
+    "heading": "like opening a time capsule",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2663-v1-audio",
+        "type": "mc",
+        "prompt": "錄音有甚麼特別之處？",
+        "answers": [
+          "It preserved details of daily life from an earlier era."
+        ]
+      },
+      {
+        "id": "advanced-native-2663-v2-reply",
+        "type": "mc",
+        "prompt": "What was it like looking through your dad’s old school magazine?",
+        "answers": [
+          "I was surprised by how much Dad looked like me.",
+          "I loved finding his first attempt at a comic strip.",
+          "I found the tiny print quite hard to read.",
+          "It was like opening a time capsule, with all those haircuts and handwritten notices."
+        ]
+      },
+      {
+        "id": "advanced-native-2663-v1-scene",
+        "type": "mc",
+        "prompt": "戲院關閉了四十年，售票處還有手寫票價表，牆上仍貼着當年的上映時間和汽水廣告。怎樣形容再踏進大堂的感受？",
+        "answers": [
+          "Walking into the lobby was like opening a time capsule."
+        ]
+      },
+      {
+        "id": "advanced-native-2663-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項描述最能顯示一張舊照片保存了時代面貌，而非單純引起個人感受？",
+        "answers": [
+          "I could make out the old tram fares, shop signs and school uniforms."
+        ]
+      },
+      {
+        "id": "advanced-native-2663-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你沒在八十年代住過，怎會覺得看那段街頭錄影像回到當年？」你可以怎樣解釋？",
+        "answers": [
+          "It was like opening a time capsule. Even the bus tickets and the street stalls were caught on film."
+        ]
+      },
+      {
+        "id": "advanced-native-2663-v1-final",
+        "type": "open",
+        "prompt": "你在外婆的舊裁縫盒裏找到有舊店名的收據、手繪裙樣和布碎。用一至兩句英文形容翻看時的感受，並用至少兩項細節呈現她當年做衣服的情景。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0054-09e0c2cd704a4b94.mjs"
+  },
+  {
+    "id": "advanced-native-2673",
+    "number": 2647,
+    "sourceNumber": 2673,
+    "titleZh": "硬拉某人同行",
+    "titleEn": "drag someone along",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能從對方最初的意願判斷是否適合說有人被硬拉去參加活動。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2673",
+    "heading": "drag someone along",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2673-v1-audio",
+        "type": "mc",
+        "prompt": "說話者的心情有甚麼變化？",
+        "answers": [
+          "At first I didn’t want to go, but I got really involved."
+        ]
+      },
+      {
+        "id": "advanced-native-2673-v2-reply",
+        "type": "mc",
+        "prompt": "How did you end up at the gardening show?",
+        "answers": [
+          "My cousin dragged me along. Plants aren’t really my thing.",
+          "I won a pair of tickets in a raffle.",
+          "I went to help a friend set up her stall.",
+          "I was passing the park and saw a sign for it."
+        ]
+      },
+      {
+        "id": "advanced-native-2673-v1-scene",
+        "type": "mc",
+        "prompt": "弟弟再三說不想去看三小時的舞台劇，你仍堅持要他陪你，最後他也去了。你怎樣向朋友承認這件事？",
+        "answers": [
+          "I dragged my brother along to the play."
+        ]
+      },
+      {
+        "id": "advanced-native-2673-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合用 They dragged me along 形容？",
+        "answers": [
+          "I asked to come and bought my own ticket before they could reply."
+        ]
+      },
+      {
+        "id": "advanced-native-2673-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「表弟明明說不愛逛市集，我怕一個人悶，還是堅持要他來吧？」你想尊重表弟的意願，可以怎樣勸朋友？",
+        "answers": [
+          "Don’t drag him along. Ask someone who actually wants to go."
+        ]
+      },
+      {
+        "id": "advanced-native-2673-v1-final",
+        "type": "open",
+        "prompt": "你的朋友一直不想參加觀鳥活動，上周末你硬拉他一起去，他卻意外喜歡上了觀鳥。用一至兩句英文告訴同學他起初和後來的反應。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0054-09e0c2cd704a4b94.mjs"
+  },
+  {
+    "id": "advanced-native-2706",
+    "number": 2648,
+    "sourceNumber": 2706,
+    "titleZh": "被拒於門外",
+    "titleEn": "be locked out of",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能指出哪一群人受甚麼條件限制，無法參與哪項活動。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2706",
+    "heading": "be locked out of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2706-v1-audio",
+        "type": "mc",
+        "prompt": "這些夫婦面對甚麼困難？",
+        "answers": [
+          "They can’t afford the amount needed to buy a home there."
+        ]
+      },
+      {
+        "id": "advanced-native-2706-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you asking the league to waive the entry fee for new teams?",
+        "answers": [
+          "A sponsor has offered to cover the fees for first-time entrants.",
+          "Without a waiver, some school teams will be locked out of the competition.",
+          "We want more neighbourhood clubs to give the league a try.",
+          "New teams already have to pay for their own kit."
+        ]
+      },
+      {
+        "id": "advanced-native-2706-v1-scene",
+        "type": "mc",
+        "prompt": "申請市集攤位必須提供兩年營業紀錄。剛開業的小店即使有貨有資金，也不符合條件。哪句最準確？",
+        "answers": [
+          "New businesses are locked out of the market by the two-year rule."
+        ]
+      },
+      {
+        "id": "advanced-native-2706-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況只反映個人選擇，最不適合用 locked out of 描述？",
+        "answers": [
+          "The workshop was free and had places left, but I preferred to stay home."
+        ]
+      },
+      {
+        "id": "advanced-native-2706-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「有人負擔不起網上音樂課，是否代表他們完全學不到音樂？」你知道社區中心仍有免費班。怎樣回應最準確？",
+        "answers": [
+          "They’re locked out of the paid course, but the free classes are still an option."
+        ]
+      },
+      {
+        "id": "advanced-native-2706-v1-final",
+        "type": "open",
+        "prompt": "某實習計劃只接受大學畢業生，職業訓練課程的畢業生即使有相關經驗也不能申請。用一至兩句英文寫出這項限制，並建議考慮實務經驗。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0055-bd3649fa5ba793bf.mjs"
+  },
+  {
+    "id": "advanced-native-2713",
+    "number": 2649,
+    "sourceNumber": 2713,
+    "titleZh": "跨越文化界限",
+    "titleEn": "cross cultural boundaries",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出作品如何接觸另一個文化群體，並以實例說明。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2713",
+    "heading": "cross cultural boundaries",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2713-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼覺得高興？",
+        "answers": [
+          "People from different traditions enjoyed the dance together."
+        ]
+      },
+      {
+        "id": "advanced-native-2713-v2-reply",
+        "type": "mc",
+        "prompt": "What surprised you about the audience for your comic?",
+        "answers": [
+          "I didn’t realise so many children were reading it with their parents.",
+          "I never expected a story about our local bakery to cross cultural boundaries.",
+          "Quite a few of my readers are grandparents.",
+          "Even readers who had never baked noticed the little details."
+        ]
+      },
+      {
+        "id": "advanced-native-2713-v1-scene",
+        "type": "mc",
+        "prompt": "一位歌手用家鄉方言唱歌。串流平台上的聽眾來自不同文化社群，許多人更學唱副歌。哪句最切合這個反應？",
+        "answers": [
+          "Her music has crossed cultural boundaries without a change of language."
+        ]
+      },
+      {
+        "id": "advanced-native-2713-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子只能證明有人到了外地，未能證明作品已跨越文化界限？",
+        "answers": [
+          "A poet took an unopened box of books abroad and brought it home unopened."
+        ]
+      },
+      {
+        "id": "advanced-native-2713-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「這齣戲只在香港上演，怎能說它跨越了文化界限？」你知道本地不同族裔的觀眾都參加了演後討論。怎樣回應？",
+        "answers": [
+          "A play can cross cultural boundaries in one city. Think of the different communities at the discussion."
+        ]
+      },
+      {
+        "id": "advanced-native-2713-v1-final",
+        "type": "open",
+        "prompt": "學校食譜集收錄了一個家庭的新年糕點。來自其他文化背景的同學試做後，還教家人一起做。用一至兩句英文描述這份食譜怎樣走進其他文化社群。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0055-bd3649fa5ba793bf.mjs"
+  },
+  {
+    "id": "advanced-native-2748",
+    "number": 2650,
+    "sourceNumber": 2748,
+    "titleZh": "佔據首位",
+    "titleEn": "hold the top spot",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能交代誰在哪項排名、哪段時間位居第一。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2748",
+    "heading": "hold the top spot",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2748-v1-audio",
+        "type": "mc",
+        "prompt": "店員怎樣描述兩款撻的銷情？",
+        "answers": [
+          "The lemon tart is just ahead of its new rival."
+        ]
+      },
+      {
+        "id": "advanced-native-2748-v2-reply",
+        "type": "mc",
+        "prompt": "How did the city team finish the season?",
+        "answers": [
+          "They lost their last match by a single goal.",
+          "They ended up two points clear of the bottom team.",
+          "They won their last three games in a row.",
+          "They held the top spot right up to the final whistle."
+        ]
+      },
+      {
+        "id": "advanced-native-2748-v1-scene",
+        "type": "mc",
+        "prompt": "去年最多學生報讀攝影班。今年攝影班多了五人，但戲劇班比它還要多八人。怎樣交代攝影班的地位變化？",
+        "answers": [
+          "Photography no longer holds the top spot, even though enrolment has risen."
+        ]
+      },
+      {
+        "id": "advanced-native-2748-v1-contrast",
+        "type": "mc",
+        "prompt": "一本小說本周在書店銷量榜排名第一。單憑這點，哪句有足夠根據？",
+        "answers": [
+          "It outsold every other title on that list this week."
+        ]
+      },
+      {
+        "id": "advanced-native-2748-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「這次乘客調查，最受歡迎的交通工具換了嗎？」渡輪今次和上次都排第一，巴士升上第二。你會怎樣回答？",
+        "answers": [
+          "No, the ferry still holds the top spot. The bus has moved up to second."
+        ]
+      },
+      {
+        "id": "advanced-native-2748-v1-final",
+        "type": "open",
+        "prompt": "電台本月收到的點唱要求中，舊歌《海風》連續第三個月排第一，新歌只差兩票。用一至兩句英文寫一段簡短的榜單消息。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0055-bd3649fa5ba793bf.mjs"
+  },
+  {
+    "id": "advanced-native-2749",
+    "number": 2651,
+    "sourceNumber": 2749,
+    "titleZh": "保住在某個領域的一席之地",
+    "titleEn": "retain a foothold in",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能說明競爭之下誰仍有一席之地，以及靠甚麼維持。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2749",
+    "heading": "retain a foothold in",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2749-v1-audio",
+        "type": "mc",
+        "prompt": "公司現在如何在島上營業？",
+        "answers": [
+          "It still supplies a small number of customers there."
+        ]
+      },
+      {
+        "id": "advanced-native-2749-v2-reply",
+        "type": "mc",
+        "prompt": "Why keep making parts for such old cameras?",
+        "answers": [
+          "It helps us retain a foothold in the camera repair business.",
+          "We still get orders from museums.",
+          "Our apprentices learn a lot from the work.",
+          "The original tools are still in good condition."
+        ]
+      },
+      {
+        "id": "advanced-native-2749-v1-scene",
+        "type": "mc",
+        "prompt": "本地畫室以前經營十個畫班，現在靠一所學校續約，繼續開辦兩班。哪句能概括它在藝術教育方面的處境？",
+        "answers": [
+          "The school contract has allowed the studio to retain a foothold in arts education."
+        ]
+      },
+      {
+        "id": "advanced-native-2749-v1-contrast",
+        "type": "mc",
+        "prompt": "一家外地麵包店從未在香港經營，剛獲第一家咖啡店試訂。哪句最準確？",
+        "answers": [
+          "It has gained a foothold in Hong Kong."
+        ]
+      },
+      {
+        "id": "advanced-native-2749-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「大型花店進駐後，我們還有婚宴生意嗎？」你們已失去大部分訂單，兩家小型場地仍指定由你們佈置。你會怎樣說？",
+        "answers": [
+          "Yes, those two venues have helped us retain a foothold in the wedding market."
+        ]
+      },
+      {
+        "id": "advanced-native-2749-v1-final",
+        "type": "open",
+        "prompt": "一間旅行社停辦大部分海外團，靠每月一團的觀鳥行程保住少量海外旅遊業務。用一至兩句英文向股東描述這項安排的作用。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0055-bd3649fa5ba793bf.mjs"
+  },
+  {
+    "id": "advanced-native-2782",
+    "number": 2652,
+    "sourceNumber": 2782,
+    "titleZh": "文化風貌的一部分",
+    "titleEn": "part of the cultural landscape",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以日常生活的例子說明某種事物如何融入一地或一時的文化。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2782",
+    "heading": "part of the cultural landscape",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2782-v1-audio",
+        "type": "mc",
+        "prompt": "提到老師引用對白，是為了說明甚麼？",
+        "answers": [
+          "The comedy was familiar across age groups."
+        ]
+      },
+      {
+        "id": "advanced-native-2782-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you include street food in a book about the city’s culture?",
+        "answers": [
+          "Food seemed like a good way to introduce the neighbourhood.",
+          "Those stalls have been part of the cultural landscape for generations.",
+          "My grandmother ran a noodle stall here.",
+          "I wanted readers to hear the vendors’ stories."
+        ]
+      },
+      {
+        "id": "advanced-native-2782-v1-scene",
+        "type": "mc",
+        "prompt": "昔日工廠區每逢周末都有露天放映會。多年來居民相約帶凳看戲，新搬來的人也很快加入。哪句最能概括放映會的地位？",
+        "answers": [
+          "Outdoor screenings have become part of the cultural landscape here."
+        ]
+      },
+      {
+        "id": "advanced-native-2782-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項資料最能支持「這首歌在那年夏天成為大眾文化生活的一部分」這種說法？",
+        "answers": [
+          "It was sung everywhere from playgrounds to wedding parties."
+        ]
+      },
+      {
+        "id": "advanced-native-2782-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「撥號上網早已過時，為甚麼展覽還要播放那種聲音？」你想指出這是當年許多家庭的共同記憶。怎樣回答？",
+        "answers": [
+          "That sound was part of the cultural landscape of the nineties. A lot of us grew up with it."
+        ]
+      },
+      {
+        "id": "advanced-native-2782-v1-final",
+        "type": "open",
+        "prompt": "每年端午節，河畔幾代街坊都會一起看龍舟賽。用一至兩句英文向外地讀者說明這項活動跟小鎮文化的關係。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0056-56bb38a0520c0538.mjs"
+  },
+  {
+    "id": "advanced-native-2792",
+    "number": 2653,
+    "sourceNumber": 2792,
+    "titleZh": "願意考慮或嘗試",
+    "titleEn": "be open to",
+    "kind": "自然英文 · Natural English",
+    "summary": "能禮貌表達願意考慮的選項，再提出作決定前想了解的事情。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2792",
+    "heading": "be open to",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2792-v1-audio",
+        "type": "mc",
+        "prompt": "合唱團目前有何打算？",
+        "answers": [
+          "They’re willing to explore the idea before deciding."
+        ]
+      },
+      {
+        "id": "advanced-native-2792-v2-reply",
+        "type": "mc",
+        "prompt": "Would you consider sharing a studio with another artist?",
+        "answers": [
+          "I’d prefer a place of my own.",
+          "That could work if we split the rent equally.",
+          "I’m open to sharing if we can agree on quiet hours.",
+          "I’d want to meet the other artist first."
+        ]
+      },
+      {
+        "id": "advanced-native-2792-v1-scene",
+        "type": "mc",
+        "prompt": "家長願意聽聽周六上課的建議，但想先知道每月有多少堂。哪句最貼切？",
+        "answers": [
+          "We’re open to Saturday classes. How often would they run?"
+        ]
+      },
+      {
+        "id": "advanced-native-2792-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一句表示願意接納新意見？",
+        "answers": [
+          "The editor is open to suggestions from readers."
+        ]
+      },
+      {
+        "id": "advanced-native-2792-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「你剛才說願意考慮搬辦公室，我現在就簽租約嗎？」你想先看看交通情況。怎樣澄清？",
+        "answers": [
+          "I’m open to moving, but let’s check the commute before we sign."
+        ]
+      },
+      {
+        "id": "advanced-native-2792-v1-final",
+        "type": "open",
+        "prompt": "社區中心考慮在天台舉辦電影夜。你願意嘗試，但想先了解下雨時的安排。用一至兩句英文回覆主辦人。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0056-56bb38a0520c0538.mjs"
+  },
+  {
+    "id": "advanced-native-2795",
+    "number": 2654,
+    "sourceNumber": 2795,
+    "titleZh": "輕按一下就能取得",
+    "titleEn": "just a tap away",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出哪項資料隨手可得，並分清打開入口和完成後續步驟。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2795",
+    "heading": "just a tap away",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2795-v1-audio",
+        "type": "mc",
+        "prompt": "說話者欣賞應用程式哪一點？",
+        "answers": [
+          "It makes the headlines easy to reach while travelling."
+        ]
+      },
+      {
+        "id": "advanced-native-2795-v2-reply",
+        "type": "mc",
+        "prompt": "What do you like about the new museum guide on your phone?",
+        "answers": [
+          "The audio is clear even in a crowded room.",
+          "I can save my favourite paintings for later.",
+          "It tells me how long each tour takes.",
+          "A floor plan is just a tap away whenever I get lost."
+        ]
+      },
+      {
+        "id": "advanced-native-2795-v1-scene",
+        "type": "mc",
+        "prompt": "乘客打開渡輪程式後，在首頁的時鐘圖示按一下就能查閱班次，買票則要另行付款。哪句適合放在操作介紹中？",
+        "answers": [
+          "The timetable is just a tap away from the home screen."
+        ]
+      },
+      {
+        "id": "advanced-native-2795-v1-contrast",
+        "type": "mc",
+        "prompt": "手機主畫面有一個按鈕，按下去只會打開客服對話框。哪個說法有足夠根據？",
+        "answers": [
+          "You can open the chat window with one touch."
+        ]
+      },
+      {
+        "id": "advanced-native-2795-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「每次想看餐廳地址都要翻查電郵嗎？」你已把地址加到手機桌面的捷徑。怎樣回答？",
+        "answers": [
+          "No, the address is just a tap away now. I saved a shortcut."
+        ]
+      },
+      {
+        "id": "advanced-native-2795-v1-final",
+        "type": "open",
+        "prompt": "學校程式首頁新增了餐單按鈕。家長按一下便看到本周午餐，訂餐則須另填表格。用一至兩句英文向家長介紹。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0056-56bb38a0520c0538.mjs"
+  },
+  {
+    "id": "advanced-native-2819",
+    "number": 2655,
+    "sourceNumber": 2819,
+    "titleZh": "把事情描述成",
+    "titleEn": "frame something as",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能交代誰怎樣描述一件事，並分清事實與解讀。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2819",
+    "heading": "frame something as",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2819-v1-audio",
+        "type": "mc",
+        "prompt": "市長選擇突出封路的哪一面？",
+        "answers": [
+          "A possible benefit for children."
+        ]
+      },
+      {
+        "id": "advanced-native-2819-v2-reply",
+        "type": "mc",
+        "prompt": "How did the paper cover your decision to take a year off?",
+        "answers": [
+          "They printed a photo from my last show.",
+          "They quoted my manager at length.",
+          "They framed my decision as a bold career move.",
+          "They ran a short interview with me."
+        ]
+      },
+      {
+        "id": "advanced-native-2819-v1-scene",
+        "type": "mc",
+        "prompt": "一間公司把每星期少開一天門市宣傳成「讓員工有更多家庭時間」。哪句描述的是公司的宣傳角度？",
+        "answers": [
+          "The company framed the shorter week as a benefit for staff."
+        ]
+      },
+      {
+        "id": "advanced-native-2819-v1-contrast",
+        "type": "mc",
+        "prompt": "有人把加價描述為「投資服務質素」。哪個結論最穩妥？",
+        "answers": [
+          "The speaker wants listeners to see the rise as money spent on better service."
+        ]
+      },
+      {
+        "id": "advanced-native-2819-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「兩份報告都說有十人轉部門，為甚麼讀起來感覺不同？」一份強調培訓，另一份着眼人手不足。你怎樣解釋？",
+        "answers": [
+          "One framed the transfers as training opportunities. The other focused on staff shortages."
+        ]
+      },
+      {
+        "id": "advanced-native-2819-v1-final",
+        "type": "open",
+        "prompt": "學校取消紙本通告。校方突出環保效益，一些家長擔心長者收不到消息。用一至兩句英文交代校方的說法和家長的關注。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0057-703f2ed2c5d6ebe2.mjs"
+  },
+  {
+    "id": "advanced-native-2842",
+    "number": 2656,
+    "sourceNumber": 2842,
+    "titleZh": "消息傳得真快",
+    "titleEn": "word travels fast",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能在別人比預期早知道消息時，用一句自然的話回應。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2842",
+    "heading": "word travels fast",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2842-v1-audio",
+        "type": "mc",
+        "prompt": "說話者對甚麼感到意外？",
+        "answers": [
+          "Several relatives heard the news within one meal."
+        ]
+      },
+      {
+        "id": "advanced-native-2842-v2-reply",
+        "type": "mc",
+        "prompt": "How does everyone know I’m moving before I’ve even packed?",
+        "answers": [
+          "Word travels fast in this building. The neighbours were talking about it this morning.",
+          "You mentioned it at the residents’ meeting.",
+          "Your flat is already listed online.",
+          "I think your brother told the family next door."
+        ]
+      },
+      {
+        "id": "advanced-native-2842-v1-scene",
+        "type": "mc",
+        "prompt": "你剛告訴隊長自己入選，五分鐘後隔壁球場的朋友已經知道。你想帶點驚喜說一句，會選哪句？",
+        "answers": [
+          "Word travels fast around here!"
+        ]
+      },
+      {
+        "id": "advanced-native-2842-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情境最適合感嘆消息在人與人之間傳得真快？",
+        "answers": [
+          "A rumour reached the whole cast before the rehearsal ended."
+        ]
+      },
+      {
+        "id": "advanced-native-2842-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「聽說咖啡店今晚就結業，群組都傳遍了。」你只知道消息傳得快，店主仍未證實。怎樣回應？",
+        "answers": [
+          "Word travels fast, but has anyone asked the owner yet?"
+        ]
+      },
+      {
+        "id": "advanced-native-2842-v1-final",
+        "type": "open",
+        "prompt": "你的樂隊才剛在群組公布加場，幾分鐘後便有舊同學來問門票。用一至兩句英文向隊友打趣，說消息傳得多快。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0057-703f2ed2c5d6ebe2.mjs"
+  },
+  {
+    "id": "advanced-native-2852",
+    "number": 2657,
+    "sourceNumber": 2852,
+    "titleZh": "令人從另一角度看待某事",
+    "titleEn": "cast something in a different light",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能把新資料與改變了的看法連起來，交代哪件事被重新理解。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2852",
+    "heading": "cast something in a different light",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2852-v1-audio",
+        "type": "mc",
+        "prompt": "甚麼改變了？",
+        "answers": [
+          "The speaker’s view of Ben’s reason for leaving."
+        ]
+      },
+      {
+        "id": "advanced-native-2852-v2-reply",
+        "type": "mc",
+        "prompt": "What difference did the newly discovered letters make?",
+        "answers": [
+          "They helped us date the first manuscript.",
+          "We added a section to the exhibition.",
+          "They gave us the address of the old studio.",
+          "They cast the friendship in a different light. The two writers were actually rivals."
+        ]
+      },
+      {
+        "id": "advanced-native-2852-v1-scene",
+        "type": "mc",
+        "prompt": "球迷原以為隊長缺席訓練是偷懶，後來看到他代表球隊出席義工活動的照片。哪句最能說明照片的作用？",
+        "answers": [
+          "The photos cast his absence in a different light."
+        ]
+      },
+      {
+        "id": "advanced-native-2852-v1-contrast",
+        "type": "mc",
+        "prompt": "哪種情況最能體現對原有事件的看法有變？",
+        "answers": [
+          "A joke I’d found cruel now seemed affectionate once I knew their shared history."
+        ]
+      },
+      {
+        "id": "advanced-native-2852-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「那間餐廳不是很便宜嗎？」你剛發現餐牌上的價錢只包括半份。怎樣回應，表示你正重新衡量？",
+        "answers": [
+          "That casts the price in a different light. I thought we’d get a full portion."
+        ]
+      },
+      {
+        "id": "advanced-native-2852-v1-final",
+        "type": "open",
+        "prompt": "你本以為一幅畫色彩暗淡是畫家刻意的選擇。修復報告指出顏料已經褪色。用一至兩句英文說明這項發現怎樣改變你的理解。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2860",
+    "number": 2658,
+    "sourceNumber": 2860,
+    "titleZh": "一大堆",
+    "titleEn": "a mountain of",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能選擇合適的名詞形容數量龐大，再說明處理上的難處。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2860",
+    "heading": "a mountain of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2860-v1-audio",
+        "type": "mc",
+        "prompt": "說話者想指出甚麼？",
+        "answers": [
+          "There were many comments and very few useful answers."
+        ]
+      },
+      {
+        "id": "advanced-native-2860-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you staying late at the office?",
+        "answers": [
+          "I’ve got a mountain of paperwork to get through before Friday.",
+          "I’m waiting for a call from our overseas office.",
+          "I promised to help a colleague rehearse her talk.",
+          "It’s easier to concentrate after everyone’s gone home."
+        ]
+      },
+      {
+        "id": "advanced-native-2860-v1-scene",
+        "type": "mc",
+        "prompt": "旅行團回來後，領隊收到數百張照片，要選十張放進通訊。怎樣自然地形容要篩選的數量？",
+        "answers": [
+          "I’ve got a mountain of photos to sort through."
+        ]
+      },
+      {
+        "id": "advanced-native-2860-v1-contrast",
+        "type": "mc",
+        "prompt": "同事手上只有一道問題，但十分棘手。哪句最能準確道出難處？",
+        "answers": [
+          "There’s one particularly tough question to tackle."
+        ]
+      },
+      {
+        "id": "advanced-native-2860-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你說收了一大堆申請，是否每份都很難批？」每份只要核對姓名，問題是足有八百份。你會怎樣說？",
+        "answers": [
+          "There’s a mountain of applications, but each one only needs a name check."
+        ]
+      },
+      {
+        "id": "advanced-native-2860-v1-final",
+        "type": "open",
+        "prompt": "社團搬會址，你打開儲物櫃，發現多年累積的收據，打算按年份分類。用一至兩句英文向新司庫形容工作量和第一步。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2863",
+    "number": 2659,
+    "sourceNumber": 2863,
+    "titleZh": "持續了解某事的最新情況",
+    "titleEn": "stay informed about",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明要跟進的議題和定期獲取消息的方法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2863",
+    "heading": "stay informed about",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2863-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼每周看通訊？",
+        "answers": [
+          "To follow developments in a local project."
+        ]
+      },
+      {
+        "id": "advanced-native-2863-v2-reply",
+        "type": "mc",
+        "prompt": "How do you keep track of changes in your profession?",
+        "answers": [
+          "I ask recent graduates what they learnt on their course.",
+          "I attend monthly talks to stay informed about new techniques.",
+          "I subscribe to a trade journal.",
+          "My colleagues share useful articles with me."
+        ]
+      },
+      {
+        "id": "advanced-native-2863-v1-scene",
+        "type": "mc",
+        "prompt": "家長希望掌握校舍工程進度，每月都會查看學校簡報。怎樣描述這個習慣的目的？",
+        "answers": [
+          "They read the updates to stay informed about the building work."
+        ]
+      },
+      {
+        "id": "advanced-native-2863-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只表示一次接獲通知？",
+        "answers": [
+          "We were informed of the result yesterday."
+        ]
+      },
+      {
+        "id": "advanced-native-2863-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你關掉了新聞提示，還會留意國際大事嗎？」你每天收聽晚間新聞。怎樣回答？",
+        "answers": [
+          "Yes, I listen every evening to stay informed about world affairs."
+        ]
+      },
+      {
+        "id": "advanced-native-2863-v1-final",
+        "type": "open",
+        "prompt": "你住的屋苑正翻新升降機。用一至兩句英文建議鄰居每周查看大堂告示，以掌握停用安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2865",
+    "number": 2660,
+    "sourceNumber": 2865,
+    "titleZh": "無意間發現",
+    "titleEn": "stumble across",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能交代原先在做甚麼，並用這個動詞帶出意外發現。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2865",
+    "heading": "stumble across",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2865-v1-audio",
+        "type": "mc",
+        "prompt": "說話者原本想找甚麼？",
+        "answers": [
+          "Somewhere to have a meal."
+        ]
+      },
+      {
+        "id": "advanced-native-2865-v2-reply",
+        "type": "mc",
+        "prompt": "How did you discover that little second-hand bookshop?",
+        "answers": [
+          "A friend drew me a map.",
+          "I read about it in a travel magazine.",
+          "My cousin took me there last summer.",
+          "I stumbled across it on my way to a job interview."
+        ]
+      },
+      {
+        "id": "advanced-native-2865-v1-scene",
+        "type": "mc",
+        "prompt": "你在舊電腦找稅單，意外找到一段童年的錄音。哪句最貼切？",
+        "answers": [
+          "I stumbled across a childhood recording while looking for a tax bill."
+        ]
+      },
+      {
+        "id": "advanced-native-2865-v1-contrast",
+        "type": "mc",
+        "prompt": "哪種情況屬於偶然發現一篇文章？",
+        "answers": [
+          "I saw it while browsing recipes for dinner."
+        ]
+      },
+      {
+        "id": "advanced-native-2865-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你一直在找工作嗎？」你本來只想看戲院場次，碰巧看到招聘廣告。怎樣回答？",
+        "answers": [
+          "No, I stumbled across the advert when I was checking film times."
+        ]
+      },
+      {
+        "id": "advanced-native-2865-v1-final",
+        "type": "open",
+        "prompt": "你在網上找結他教學短片時，看到社區樂隊招募鼓手的消息。用一至兩句英文告訴會打鼓的朋友這個意外發現。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2872",
+    "number": 2661,
+    "sourceNumber": 2872,
+    "titleZh": "盡在掌中",
+    "titleEn": "in the palm of your hand",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以裝置和可用資源說明掌上取用的好處，並認出另一個表示掌控的用法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2872",
+    "heading": "in the palm of your hand",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2872-v1-audio",
+        "type": "mc",
+        "prompt": "程式帶來甚麼方便？",
+        "answers": [
+          "You can consult the catalogue outdoors on a small device."
+        ]
+      },
+      {
+        "id": "advanced-native-2872-v2-reply",
+        "type": "mc",
+        "prompt": "What’s the advantage of a digital field guide?",
+        "answers": [
+          "The authors can correct errors quickly.",
+          "It puts hundreds of bird calls in the palm of your hand.",
+          "You can enlarge the photographs.",
+          "You can search by colour or size."
+        ]
+      },
+      {
+        "id": "advanced-native-2872-v1-scene",
+        "type": "mc",
+        "prompt": "一位旅客在車站用手機查看全國鐵路網。哪句最適合形容這種便攜的好處？",
+        "answers": [
+          "You’ve got the national rail map in the palm of your hand."
+        ]
+      },
+      {
+        "id": "advanced-native-2872-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一句說的是一個人能牢牢吸引別人的注意？",
+        "answers": [
+          "The storyteller had the children in the palm of her hand."
+        ]
+      },
+      {
+        "id": "advanced-native-2872-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「博物館把整個館藏放進手機，是否連實物也能帶走？」其實程式只提供數碼圖片。怎樣解釋？",
+        "answers": [
+          "It puts the digital collection in the palm of your hand. The originals stay here."
+        ]
+      },
+      {
+        "id": "advanced-native-2872-v1-final",
+        "type": "open",
+        "prompt": "一個手機程式讓遊客在老街上比對今昔照片，但需要網絡連線。用一至兩句英文介紹這項便利和限制。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2889",
+    "number": 2662,
+    "sourceNumber": 2889,
+    "titleZh": "小挫折",
+    "titleEn": "minor setbacks",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據進度受阻的程度，判斷是否適合把一件事稱為小挫折。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2889",
+    "heading": "minor setbacks",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2889-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣評估鈕扣掉了這件事的影響？",
+        "answers": [
+          "It briefly interrupted the shoot."
+        ]
+      },
+      {
+        "id": "advanced-native-2889-v2-reply",
+        "type": "mc",
+        "prompt": "How's the new community garden coming along?",
+        "answers": [
+          "It's looking good. The first tomatoes are starting to turn red.",
+          "We've had a few minor setbacks, but the first beds are planted.",
+          "We've finally found a supplier for the soil.",
+          "We're still waiting for permission to put up a fence."
+        ]
+      },
+      {
+        "id": "advanced-native-2889-v1-scene",
+        "type": "mc",
+        "prompt": "演講廳的投影機第一次失靈。技術員換了條電線，講座只遲了三分鐘開始，內容一項也沒少。哪句最準確？",
+        "answers": [
+          "The projector fault was a minor setback for the organisers."
+        ]
+      },
+      {
+        "id": "advanced-native-2889-v1-contrast",
+        "type": "mc",
+        "prompt": "哪件事雖然在當地常有發生，卻明顯不適合稱為 a minor setback？",
+        "answers": [
+          "The usual winter floods destroyed the entire crop, leaving the farm without income for a year."
+        ]
+      },
+      {
+        "id": "advanced-native-2889-v1-branch",
+        "type": "mc",
+        "prompt": "隊友說：「我們漏印了十張入場券，真懊惱。印刷店說一小時內可以補印，明天才開場。」你怎樣既體諒他，又實際地回應？",
+        "answers": [
+          "That's frustrating. It sounds like a minor setback, though. Shall I pick up the extra tickets?"
+        ]
+      },
+      {
+        "id": "advanced-native-2889-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們在編校刊時，電腦故障令一頁圖說消失了。幸好有備份，一小時便能復原，仍可如期付印。用一至兩句英文向主編交代影響及原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2892",
+    "number": 2663,
+    "sourceNumber": 2892,
+    "titleZh": "……的根基",
+    "titleEn": "the foundation of",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能準確放置兩個名詞，交代甚麼支撐甚麼。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2892",
+    "heading": "the foundation of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2892-v1-audio",
+        "type": "mc",
+        "prompt": "說話者認為團隊安全合作靠甚麼？",
+        "answers": [
+          "Sharing responsibilities clearly so everyone knows their role."
+        ]
+      },
+      {
+        "id": "advanced-native-2892-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you tell new tutors to listen first?",
+        "answers": [
+          "It helps them spot gaps in a student’s understanding.",
+          "Some students need time to settle in.",
+          "It gives quieter pupils a chance to speak.",
+          "Listening is the foundation of a good tutoring relationship."
+        ]
+      },
+      {
+        "id": "advanced-native-2892-v1-scene",
+        "type": "mc",
+        "prompt": "合作社要求每筆支出都公開，因為社員之間的互信有賴透明度。哪句把兩者關係說對了？",
+        "answers": [
+          "Transparency is the foundation of trust in our cooperative."
+        ]
+      },
+      {
+        "id": "advanced-native-2892-v1-contrast",
+        "type": "mc",
+        "prompt": "有人說穩定的資金是這個社區計劃的根基。哪句理解最合理？",
+        "answers": [
+          "The project relies on steady funding."
+        ]
+      },
+      {
+        "id": "advanced-native-2892-v1-branch",
+        "type": "mc",
+        "prompt": "學員問：「為甚麼每堂舞蹈課都練平衡？」你想指出複雜動作也要靠穩定平衡。怎樣回答？",
+        "answers": [
+          "Balance is the foundation of every turn we practise."
+        ]
+      },
+      {
+        "id": "advanced-native-2892-v1-final",
+        "type": "open",
+        "prompt": "社區廚房每天按時送飯，靠的是一班準時到達的義工。用一至兩句英文致謝，點明他們的可靠表現為何重要。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2893",
+    "number": 2664,
+    "sourceNumber": 2893,
+    "titleZh": "令某人更堅定決心",
+    "titleEn": "strengthen someone’s resolve",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把促使決心變強的經歷、當事人和打算做的事連起來。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2893",
+    "heading": "strengthen someone’s resolve",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2893-v1-audio",
+        "type": "mc",
+        "prompt": "作者受到甚麼影響？",
+        "answers": [
+          "The setback made the writer more determined to continue."
+        ]
+      },
+      {
+        "id": "advanced-native-2893-v2-reply",
+        "type": "mc",
+        "prompt": "What effect did the residents’ letters have on you?",
+        "answers": [
+          "They strengthened my resolve to save the old cinema.",
+          "They gave me a clearer picture of the costs involved.",
+          "I learnt how much the cinema meant to local families.",
+          "I realised we needed a public meeting."
+        ]
+      },
+      {
+        "id": "advanced-native-2893-v1-scene",
+        "type": "mc",
+        "prompt": "兩名學生本來已打算參加辯論賽。老師耐心陪練後，他們更加堅定要參賽。哪句最貼切？",
+        "answers": [
+          "The extra practice strengthened their resolve to enter the competition."
+        ]
+      },
+      {
+        "id": "advanced-native-2893-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一句的 resolve 是「決心」這個名詞？",
+        "answers": [
+          "Our resolve grew stronger with each attempt."
+        ]
+      },
+      {
+        "id": "advanced-native-2893-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「上次比賽落敗，你還想再試嗎？」你比以前更想回去挑戰，還未報名。怎樣回答？",
+        "answers": [
+          "The defeat strengthened my resolve to try again. I’ll sign up soon."
+        ]
+      },
+      {
+        "id": "advanced-native-2893-v1-final",
+        "type": "open",
+        "prompt": "你原本已想學手語。參加社區活動後，發現自己無法直接跟幾位街坊交談，學習的決心更強。用一至兩句英文寫下這次經歷。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2894",
+    "number": 2665,
+    "sourceNumber": 2894,
+    "titleZh": "帶來安慰的人或事",
+    "titleEn": "a source of comfort",
+    "kind": "自然英文 · Natural English",
+    "summary": "能點明甚麼令誰感到安慰，並交代當時的處境。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2894",
+    "heading": "a source of comfort",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2894-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣看待爸爸的訊息？",
+        "answers": [
+          "They helped the speaker feel less homesick."
+        ]
+      },
+      {
+        "id": "advanced-native-2894-v2-reply",
+        "type": "mc",
+        "prompt": "What helped you through the weeks of waiting?",
+        "answers": [
+          "My sister helped me plan the next step.",
+          "Your daily calls were a source of comfort to me.",
+          "I took long walks after dinner.",
+          "I kept busy repairing an old bicycle."
+        ]
+      },
+      {
+        "id": "advanced-native-2894-v1-scene",
+        "type": "mc",
+        "prompt": "孩子轉校後掛念舊同學。每天翻看他們送的簽名簿，心情就平靜一點。哪句最適切？",
+        "answers": [
+          "The autograph book is a source of comfort to her at her new school."
+        ]
+      },
+      {
+        "id": "advanced-native-2894-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的 comfort 指情緒上的慰藉？",
+        "answers": [
+          "I found comfort in a note from my old teacher."
+        ]
+      },
+      {
+        "id": "advanced-native-2894-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「你那天陪我坐了很久，雖然事情還未解決，我卻安心了些。」如果你是這位朋友，怎樣用英文向對方致謝？",
+        "answers": [
+          "Your company was a great source of comfort to me. Thank you for staying."
+        ]
+      },
+      {
+        "id": "advanced-native-2894-v1-final",
+        "type": "open",
+        "prompt": "好友的愛犬離世後，街坊送來一張合照。好友把照片放在書桌上，想念寵物時看看，心裏好過一些。用一至兩句英文描述照片的作用。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0058-97f47a401d196587.mjs"
+  },
+  {
+    "id": "advanced-native-2923",
+    "number": 2666,
+    "sourceNumber": 2923,
+    "titleZh": "持續帶來好處的禮物",
+    "titleEn": "the gift that keeps on giving",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能以後來反覆享有的好處說明一份禮物為何特別有價值。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2923",
+    "heading": "the gift that keeps on giving",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2923-v1-audio",
+        "type": "mc",
+        "prompt": "說話者特別欣賞這棵樹的哪一點？",
+        "answers": [
+          "It kept producing fruit the family could share."
+        ]
+      },
+      {
+        "id": "advanced-native-2923-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you still talk about that cookery course your sister paid for?",
+        "answers": [
+          "It was the first time I’d made fresh pasta.",
+          "I still laugh about our first attempt at making bread.",
+          "It’s the gift that keeps on giving. I use those skills every day.",
+          "That’s where I met my best friend."
+        ]
+      },
+      {
+        "id": "advanced-native-2923-v1-scene",
+        "type": "mc",
+        "prompt": "外公送的一副望遠鏡，幾年來每逢候鳥飛到，兩姊妹就用它觀鳥。哪句最突出這份禮物長久帶來的樂趣？",
+        "answers": [
+          "Those binoculars are the gift that keeps on giving."
+        ]
+      },
+      {
+        "id": "advanced-native-2923-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最能支持你真心稱讚一件東西是 the gift that keeps on giving？",
+        "answers": [
+          "I still use that sewing kit to mend clothes every month."
+        ]
+      },
+      {
+        "id": "advanced-native-2923-v1-branch",
+        "type": "mc",
+        "prompt": "叔叔怕當年送的舊相機早已被遺忘。你每次旅行還會用它，怎樣回應最能讓他知道你一直受惠？",
+        "answers": [
+          "It’s the gift that keeps on giving. I take it on every trip!"
+        ]
+      },
+      {
+        "id": "advanced-native-2923-v1-final",
+        "type": "open",
+        "prompt": "好友送你一本空白筆記簿，你多年來在裏面記下家傳菜式，如今還跟弟弟一起照着做菜。用一至兩句英文向好友道謝，說明禮物如何持續帶給你樂趣。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0059-3aaa5272d3ffaf0b.mjs"
+  },
+  {
+    "id": "advanced-native-2951",
+    "number": 2667,
+    "sourceNumber": 2951,
+    "titleZh": "特意把事情辦得隆重一點",
+    "titleEn": "make an occasion of it",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能先交代值得紀念的事，再提議一項令它更特別的安排。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2951",
+    "heading": "make an occasion of it",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2951-v1-audio",
+        "type": "mc",
+        "prompt": "家人為甚麼特意到車站吃早餐？",
+        "answers": [
+          "They wanted to mark a milestone in Dad’s life."
+        ]
+      },
+      {
+        "id": "advanced-native-2951-v2-reply",
+        "type": "mc",
+        "prompt": "How shall we celebrate our first night in the new flat?",
+        "answers": [
+          "I’d love to have a picnic on the living room floor.",
+          "Let’s make an occasion of it and get out the good plates.",
+          "We could take a photo in each empty room.",
+          "Shall we invite the neighbours over for cake?"
+        ]
+      },
+      {
+        "id": "advanced-native-2951-v1-scene",
+        "type": "mc",
+        "prompt": "女兒學會自己煮一頓飯。家人特意鋪上枱布，還請她手寫餐牌。哪句最能表達家人刻意為這頓飯增添慶祝氣氛？",
+        "answers": [
+          "They made an occasion of it with a tablecloth and a handwritten menu."
+        ]
+      },
+      {
+        "id": "advanced-native-2951-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子最能說明即使沒有多花錢，也可以 make an occasion of it？",
+        "answers": [
+          "We welcomed Gran home with a song we wrote for her."
+        ]
+      },
+      {
+        "id": "advanced-native-2951-v1-branch",
+        "type": "mc",
+        "prompt": "朋友第一次有作品刊登，說：「只是校報的一首小詩，不用破費。」哪句既尊重他的意思，又提出一個小小的慶祝方法？",
+        "answers": [
+          "Let’s make an occasion of it. We could read it together over tea at my place."
+        ]
+      },
+      {
+        "id": "advanced-native-2951-v1-final",
+        "type": "open",
+        "prompt": "你和同伴剛完成第一次長途遠足，打算在終點拍張合照，並在相片背面寫上日期留念。用一至兩句英文提議一起慶祝這次成就。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-2972",
+    "number": 2668,
+    "sourceNumber": 2972,
+    "titleZh": "因而更有意義",
+    "titleEn": "mean all the more",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明原本珍視甚麼，以及哪個細節令它倍添意義。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2972",
+    "heading": "mean all the more",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2972-v1-audio",
+        "type": "mc",
+        "prompt": "教練到場，對跑手有甚麼特別意義？",
+        "answers": [
+          "Sharing the win with an early mentor made it more special."
+        ]
+      },
+      {
+        "id": "advanced-native-2972-v2-reply",
+        "type": "mc",
+        "prompt": "Why were you so touched by that birthday card?",
+        "answers": [
+          "I hadn’t expected anyone to remember this year.",
+          "Every member of my old class had signed it.",
+          "It meant all the more because my little brother wrote it himself.",
+          "It reminded me of the birthdays we spent together."
+        ]
+      },
+      {
+        "id": "advanced-native-2972-v1-scene",
+        "type": "mc",
+        "prompt": "學徒第一次造好一張椅子。曾經耐心教他修補椅腳的師傅親口稱讚他，令他格外珍惜這句讚美。哪句說出原因？",
+        "answers": [
+          "The praise meant all the more coming from the man who taught him."
+        ]
+      },
+      {
+        "id": "advanced-native-2972-v1-contrast",
+        "type": "mc",
+        "prompt": "朋友說，這次見面因為大家分隔兩地多年而格外珍貴。哪句準確保留他的意思？",
+        "answers": [
+          "The reunion meant all the more after so many years apart."
+        ]
+      },
+      {
+        "id": "advanced-native-2972-v1-branch",
+        "type": "mc",
+        "prompt": "同學為了看你的首場演出，特意調班趕來。她說：「可惜我只趕上最後一幕。」怎樣讓她知道這份心意特別珍貴？",
+        "answers": [
+          "Seeing you there meant all the more because I know you swapped shifts to come."
+        ]
+      },
+      {
+        "id": "advanced-native-2972-v1-final",
+        "type": "open",
+        "prompt": "你在外地過第一個農曆新年。室友特意向你家人學做你最喜歡的賀年糕點。用一至兩句英文向室友說明，為甚麼這份心意對你格外有意義。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-2974",
+    "number": 2669,
+    "sourceNumber": 2974,
+    "titleZh": "一路陪伴和支持",
+    "titleEn": "be there every step of the way",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能以不同階段的具體行動道謝，也能承諾支持而保留對方的自主。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2974",
+    "heading": "be there every step of the way",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2974-v1-audio",
+        "type": "mc",
+        "prompt": "姐姐怎樣幫助說話者？",
+        "answers": [
+          "She kept helping through setbacks as well as successes."
+        ]
+      },
+      {
+        "id": "advanced-native-2974-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you invite your old teacher to the opening of your bakery?",
+        "answers": [
+          "She was there every step of the way as I trained.",
+          "She was the first person to buy a loaf from me.",
+          "I wanted her to meet the rest of the team.",
+          "I knew she’d love to see the new ovens."
+        ]
+      },
+      {
+        "id": "advanced-native-2974-v1-scene",
+        "type": "mc",
+        "prompt": "大學申請期間，舅父先陪你找課程，再和你練習面試，收到取錄信後還陪你辦入學手續。哪句概括他的角色？",
+        "answers": [
+          "My uncle was there every step of the way."
+        ]
+      },
+      {
+        "id": "advanced-native-2974-v1-contrast",
+        "type": "mc",
+        "prompt": "朋友在海外，仍說她會在你籌辦畫展期間一路支持你。哪項做法最符合這個承諾？",
+        "answers": [
+          "She helps me plan, checks in during the preparations and joins the opening online."
+        ]
+      },
+      {
+        "id": "advanced-native-2974-v1-branch",
+        "type": "mc",
+        "prompt": "弟弟要第一次獨自籌辦球賽，怕你會接管整件事。怎樣向他保證會一路支援，也讓他自己拿主意？",
+        "answers": [
+          "I’ll be there every step of the way, but the decisions are yours."
+        ]
+      },
+      {
+        "id": "advanced-native-2974-v1-final",
+        "type": "open",
+        "prompt": "你的樂隊從第一次排練到首次公開演出，朋友一直鼓勵大家，練習遇到困難時還來幫忙。用一至兩句英文直接向朋友道謝，說明他一路怎樣支持你們。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-2978",
+    "number": 2670,
+    "sourceNumber": 2978,
+    "titleZh": "日常要作的小決定",
+    "titleEn": "day-to-day decisions",
+    "kind": "自然英文 · Natural English",
+    "summary": "能區分長遠計劃與日常選擇，並舉例說明後者如何影響生活。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2978",
+    "heading": "day-to-day decisions",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2978-v1-audio",
+        "type": "mc",
+        "prompt": "說話者認為甚麼使情況有了改善？",
+        "answers": [
+          "The choices they made while shopping and preparing meals."
+        ]
+      },
+      {
+        "id": "advanced-native-2978-v2-reply",
+        "type": "mc",
+        "prompt": "What do you look after at the community garden?",
+        "answers": [
+          "I make day-to-day decisions about watering the plants.",
+          "I keep track of who borrows our tools.",
+          "I show new volunteers how to plant seeds.",
+          "I take care of the herb beds by the gate."
+        ]
+      },
+      {
+        "id": "advanced-native-2978-v1-scene",
+        "type": "mc",
+        "prompt": "店主已定下全年營業目標，店長則按當天客流安排人手和補貨。哪句準確介紹店長的權限？",
+        "answers": [
+          "The manager makes day-to-day decisions about staffing and stock."
+        ]
+      },
+      {
+        "id": "advanced-native-2978-v1-contrast",
+        "type": "mc",
+        "prompt": "一間學校決定十年後搬遷。以下哪項才是校長現時要處理的日常決定？",
+        "answers": [
+          "Which classroom to use when a projector breaks down."
+        ]
+      },
+      {
+        "id": "advanced-native-2978-v1-branch",
+        "type": "mc",
+        "prompt": "室友問：「我們已說好要公平分擔家務，還要談甚麼？」你想提議商量平日誰做哪項工作。怎樣回應？",
+        "answers": [
+          "Let’s talk about day-to-day decisions, like who cooks when one of us works late."
+        ]
+      },
+      {
+        "id": "advanced-native-2978-v1-final",
+        "type": "open",
+        "prompt": "你想每天多讀一點英文，於是平日會決定午飯後讀哪篇短文、乘車時重溫哪些生字。用一至兩句英文說明這些小選擇怎樣幫你實踐目標。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-2981",
+    "number": 2671,
+    "sourceNumber": 2981,
+    "titleZh": "為別人的一天添點歡樂",
+    "titleEn": "brighten someone’s day",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用具體小事說明誰的心情轉好，並恰當表達改善的程度。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2981",
+    "heading": "brighten someone’s day",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2981-v1-audio",
+        "type": "mc",
+        "prompt": "小畫帶來了甚麼改變？",
+        "answers": [
+          "It made the speaker feel happier despite the work ahead."
+        ]
+      },
+      {
+        "id": "advanced-native-2981-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you send your friend that funny photo?",
+        "answers": [
+          "It reminded me of a joke we share.",
+          "I wanted her help thinking of a caption.",
+          "I thought it might brighten her day.",
+          "She wanted to see how much my puppy had grown."
+        ]
+      },
+      {
+        "id": "advanced-native-2981-v1-scene",
+        "type": "mc",
+        "prompt": "下雨天，一位乘客花了幾秒向巴士司機道謝。司機說那句話令他在繁忙的早上笑了出來。哪句最貼切？",
+        "answers": [
+          "A few words of thanks brightened his day."
+        ]
+      },
+      {
+        "id": "advanced-native-2981-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪句把一句小小的鼓勵所帶來的效果說得恰到好處，既提到心情，又沒有誇大？",
+        "answers": [
+          "Her message brightened my day, though I was still disappointed about the result."
+        ]
+      },
+      {
+        "id": "advanced-native-2981-v1-branch",
+        "type": "mc",
+        "prompt": "朋友特地拿着你喜歡的花來探你，說：「我知道這幫不了你修好那部電腦。」怎樣自然地感謝他的心意？",
+        "answers": [
+          "You’ve brightened my day just by turning up with those flowers."
+        ]
+      },
+      {
+        "id": "advanced-native-2981-v1-final",
+        "type": "open",
+        "prompt": "你輪值收拾球場時，一位平日很少說話的隊友留下一張字條，多謝你每次都把球整理好。用一至兩句英文回覆他，說明看見字條時的感受和原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-2983",
+    "number": 2672,
+    "sourceNumber": 2983,
+    "titleZh": "氣氛與細節帶來的感受",
+    "titleEn": "tone and texture",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以具體聲音、習慣或互動描寫一段生活的氣氛和特色。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2983",
+    "heading": "tone and texture",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2983-v1-audio",
+        "type": "mc",
+        "prompt": "這些信特別能讓讀者感受到甚麼？",
+        "answers": [
+          "What ordinary life on the island felt like."
+        ]
+      },
+      {
+        "id": "advanced-native-2983-v2-reply",
+        "type": "mc",
+        "prompt": "What do you hope to convey in your film about your old school?",
+        "answers": [
+          "The tone and texture of a typical school day.",
+          "How the buildings have changed over the years.",
+          "Why the music department mattered so much to me.",
+          "How our teachers helped us through the exams."
+        ]
+      },
+      {
+        "id": "advanced-native-2983-v1-scene",
+        "type": "mc",
+        "prompt": "展覽用清晨搬貨的腳步聲、熟客之間的笑語和手寫賒帳簿，重現舊街市的生活。哪句最能概括這些材料的作用？",
+        "answers": [
+          "They convey the tone and texture of life in the old market."
+        ]
+      },
+      {
+        "id": "advanced-native-2983-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句中的 texture 跟 tone 一起用來描寫生活感受？",
+        "answers": [
+          "Her diary catches the tone and texture of village life."
+        ]
+      },
+      {
+        "id": "advanced-native-2983-v1-branch",
+        "type": "mc",
+        "prompt": "朋友寫祖母的童年，草稿只有年份和地址。他問：「怎樣讓讀者感受到她當時的生活？」哪個建議最切合？",
+        "answers": [
+          "Ask about the games she played in the lane. That could bring out the tone and texture of her childhood."
+        ]
+      },
+      {
+        "id": "advanced-native-2983-v1-final",
+        "type": "open",
+        "prompt": "你為校刊寫一段關於祖父工場的回憶。午後常聽到剪刀聲，祖父又會一邊工作一邊輕聲哼歌。用一至兩句英文說明這些聲音如何讓你記得那些午後的感覺。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-2989",
+    "number": 2673,
+    "sourceNumber": 2989,
+    "titleZh": "感覺沒那麼難應付",
+    "titleEn": "feel less daunting",
+    "kind": "自然英文 · Natural English",
+    "summary": "能比較兩種安排，指出哪一項令自己感到較易應付及其原因。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2989",
+    "heading": "feel less daunting",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2989-v1-audio",
+        "type": "mc",
+        "prompt": "拿到清單後，有甚麼變化？",
+        "answers": [
+          "The choice seemed more manageable."
+        ]
+      },
+      {
+        "id": "advanced-native-2989-v2-reply",
+        "type": "mc",
+        "prompt": "Why would you rather choose your own topic for the class talk?",
+        "answers": [
+          "I’ve already collected photos for a topic I love.",
+          "I want to try something nobody else has covered.",
+          "It feels less daunting when I can pick something familiar.",
+          "I’d like to share my interest in astronomy."
+        ]
+      },
+      {
+        "id": "advanced-native-2989-v1-scene",
+        "type": "mc",
+        "prompt": "實習生仍要接聽同樣多的電話，但現在手邊有一張常用語提示卡，接聽時不再那麼怕。哪句符合他的感受？",
+        "answers": [
+          "Taking calls feels less daunting with the card beside me."
+        ]
+      },
+      {
+        "id": "advanced-native-2989-v1-contrast",
+        "type": "mc",
+        "prompt": "同學說面試比以前沒那麼令他緊張。哪個回應保留了「程度降低」這個意思？",
+        "answers": [
+          "It can feel less daunting and still make you nervous."
+        ]
+      },
+      {
+        "id": "advanced-native-2989-v1-branch",
+        "type": "mc",
+        "prompt": "妹妹要獨自乘火車到新學校，怕轉車時迷路。你想提議先陪她試走一次，語氣要體貼。哪句最適合？",
+        "answers": [
+          "Shall we try the route together first? It might feel less daunting next time."
+        ]
+      },
+      {
+        "id": "advanced-native-2989-v1-final",
+        "type": "open",
+        "prompt": "你要整理幾百張家族相片，起初不知從何入手。後來你決定每晚只整理一小疊，覺得容易應付多了。用一至兩句英文把這個做法和感受告訴表姐。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-2990",
+    "number": 2674,
+    "sourceNumber": 2990,
+    "titleZh": "意見太多，難以取捨",
+    "titleEn": "too many voices",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能由互相矛盾的建議辨認決定為何更難，並提出梳理意見的方法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-2990",
+    "heading": "too many voices",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-2990-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼難以下決定？",
+        "answers": [
+          "Different suggestions were pulling the speaker in different directions."
+        ]
+      },
+      {
+        "id": "advanced-native-2990-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you stop asking people to help you choose a name for your shop?",
+        "answers": [
+          "I wanted the name to be a surprise.",
+          "I’d already ordered the sign for the shop.",
+          "There were too many voices and I kept changing my mind.",
+          "My daughter suggested a name I loved."
+        ]
+      },
+      {
+        "id": "advanced-native-2990-v1-scene",
+        "type": "mc",
+        "prompt": "校刊編輯只靠電郵討論封面。有人要求加相片，有人要求刪去相片，接連改了六次仍未決定。哪句最貼切？",
+        "answers": [
+          "Too many competing voices are holding up the design."
+        ]
+      },
+      {
+        "id": "advanced-native-2990-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最適合用 too many voices 表達意見多得難以取捨？",
+        "answers": [
+          "Three advisers recommend different routes and I keep redrawing the map."
+        ]
+      },
+      {
+        "id": "advanced-native-2990-v1-branch",
+        "type": "mc",
+        "prompt": "同伴說：「大家對旅行地點各有主張，我愈聽愈亂。」哪句既理解他的困難，又能幫大家作決定？",
+        "answers": [
+          "There are too many voices at once. Let’s agree on our priorities first."
+        ]
+      },
+      {
+        "id": "advanced-native-2990-v1-final",
+        "type": "open",
+        "prompt": "你本想選一種樂器，朋友卻分別推薦結他、長笛和鋼琴。用一至兩句英文說明為何更難決定，以及你打算先試奏才選。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-3000",
+    "number": 2675,
+    "sourceNumber": 3000,
+    "titleZh": "覺得連小事都被人管着",
+    "titleEn": "feel micromanaged",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出哪種干預令人缺乏自主，並以自己的感受提出改善方法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3000",
+    "heading": "feel micromanaged",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3000-v1-audio",
+        "type": "mc",
+        "prompt": "說話者對哥哥的幫忙有甚麼感受？",
+        "answers": [
+          "There was too little freedom to decide even small things."
+        ]
+      },
+      {
+        "id": "advanced-native-3000-v2-reply",
+        "type": "mc",
+        "prompt": "Why would you prefer to work on the poster on your own for a while?",
+        "answers": [
+          "I work best when I can spread everything out.",
+          "I feel micromanaged when every line needs approval.",
+          "I need quiet to concentrate on the lettering.",
+          "I’d like to test an idea before I show anyone."
+        ]
+      },
+      {
+        "id": "advanced-native-3000-v1-scene",
+        "type": "mc",
+        "prompt": "餐廳經理逐字規定侍應要怎樣問候客人，連多放一張餐巾也要先請示。侍應抱怨自己沒有半點判斷空間。哪句最貼切？",
+        "answers": [
+          "The waiting staff feel micromanaged."
+        ]
+      },
+      {
+        "id": "advanced-native-3000-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪項最能解釋一位新同事為何覺得上司過分干預細節？",
+        "answers": [
+          "I have to ask before changing a single word in an internal note."
+        ]
+      },
+      {
+        "id": "advanced-native-3000-v1-branch",
+        "type": "mc",
+        "prompt": "媽媽每天逐項指定你做家務的次序。你願意負責，但想自己安排先後。怎樣坦白說出感受，又提出可行的辦法？",
+        "answers": [
+          "I feel micromanaged when you plan every step. Could we agree on what needs doing and leave the order to me?"
+        ]
+      },
+      {
+        "id": "advanced-native-3000-v1-final",
+        "type": "open",
+        "prompt": "隊長每隔五分鐘便來看你的科展模型，連零件擺位都逐一指定。用一至兩句英文告訴他你的感受，並建議先讓你完成一版再一起看。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0060-c3c2b4c6421890ef.mjs"
+  },
+  {
+    "id": "advanced-native-3002",
+    "number": 2676,
+    "sourceNumber": 3002,
+    "titleZh": "成長背景大不相同",
+    "titleEn": "come from different worlds",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用不同經歷解釋兩人的看法，避免單憑一次分歧判斷背景。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3002",
+    "heading": "come from different worlds",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3002-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為何提起兩人的童年居所？",
+        "answers": [
+          "To explain why they had different ideas of a quiet street."
+        ]
+      },
+      {
+        "id": "advanced-native-3002-v2-reply",
+        "type": "mc",
+        "prompt": "What surprised you most about becoming friends with Maya?",
+        "answers": [
+          "We both used to borrow the same books.",
+          "Her grandmother used to teach my dad.",
+          "She remembered a conversation I’d forgotten years ago.",
+          "We come from different worlds, yet we clicked straight away."
+        ]
+      },
+      {
+        "id": "advanced-native-3002-v1-scene",
+        "type": "mc",
+        "prompt": "叔叔從小在家族店舖幫忙，侄女則在大型機構受訓。兩人對於小額採購也要逐級申請，各有看法。哪句以經歷解釋分歧？",
+        "answers": [
+          "They come from different worlds, so they’re used to different ways of approving purchases."
+        ]
+      },
+      {
+        "id": "advanced-native-3002-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項資料最能支持兩人因為生活背景迥異而對私隱有不同理解？",
+        "answers": [
+          "One grew up sharing a room with four siblings, the other with a room of her own."
+        ]
+      },
+      {
+        "id": "advanced-native-3002-v1-branch",
+        "type": "mc",
+        "prompt": "同組同學從小獨自做功課，你則習慣全家一起討論。他說：「難怪我們對合作的想法這麼不同。」怎樣接話才既理解差異又能繼續合作？",
+        "answers": [
+          "We do come from different worlds. Shall we work separately first and then compare notes?"
+        ]
+      },
+      {
+        "id": "advanced-native-3002-v1-final",
+        "type": "open",
+        "prompt": "交換生從小每天踩單車上學，你則一直乘地鐵。你們計劃週末出遊時，他先找單車徑，你先看鐵路圖。用一至兩句英文，以平日的經歷解釋這個分別。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0061-82fd0a9ce1a8d5b7.mjs"
+  },
+  {
+    "id": "advanced-native-3008",
+    "number": 2677,
+    "sourceNumber": 3008,
+    "titleZh": "與其說是甲，不如說是乙",
+    "titleEn": "less about X and more about Y",
+    "kind": "自然英文 · Natural English",
+    "summary": "能在回應別人的猜測時比較兩個原因，指出較重要的一個。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3008",
+    "heading": "less about X and more about Y",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3008-v1-audio",
+        "type": "mc",
+        "prompt": "說話者猶豫的主要原因是甚麼？",
+        "answers": [
+          "Other people would depend on the speaker’s decisions."
+        ]
+      },
+      {
+        "id": "advanced-native-3008-v2-reply",
+        "type": "mc",
+        "prompt": "What mattered most to you in the school relay?",
+        "answers": [
+          "I was keen to get the baton change right.",
+          "For me it was less about winning and more about teamwork.",
+          "I wanted to beat my previous time.",
+          "I hoped our youngest runner would enjoy her first race."
+        ]
+      },
+      {
+        "id": "advanced-native-3008-v1-scene",
+        "type": "mc",
+        "prompt": "阿晴放棄待遇較好的兼職，因為另一份工作讓她有更多時間陪家人。薪金她也有考慮。哪句準確表達她的取捨？",
+        "answers": [
+          "Her choice was less about money and more about time."
+        ]
+      },
+      {
+        "id": "advanced-native-3008-v1-contrast",
+        "type": "mc",
+        "prompt": "教練說，這次進步主要靠練習，天分也有幫助。哪句保留了這個分寸？",
+        "answers": [
+          "It was less about talent and more about practice."
+        ]
+      },
+      {
+        "id": "advanced-native-3008-v1-branch",
+        "type": "mc",
+        "prompt": "同事笑說：「你每次辦活動都這麼順利，真幸運！」你承認有點運氣，但想提到事前準備的功勞。哪句較得體？",
+        "answers": [
+          "A bit of luck helps, but it’s less about luck and more about planning."
+        ]
+      },
+      {
+        "id": "advanced-native-3008-v1-final",
+        "type": "open",
+        "prompt": "朋友以為你買這雙鞋純粹因為便宜。其實你每天要走很遠，價錢雖然重要，穿得舒適更重要。用一至兩句英文比較兩個考慮因素並交代原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0061-82fd0a9ce1a8d5b7.mjs"
+  },
+  {
+    "id": "advanced-native-3016",
+    "number": 2678,
+    "sourceNumber": 3016,
+    "titleZh": "決定背後的全部代價",
+    "titleEn": "the full cost of a decision",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出一項決定的顯眼開支和較遲察覺的損失。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3016",
+    "heading": "the full cost of a decision",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3016-v1-audio",
+        "type": "mc",
+        "prompt": "搬屋後，說話者才察覺甚麼？",
+        "answers": [
+          "The money saved came at the expense of their time."
+        ]
+      },
+      {
+        "id": "advanced-native-3016-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you taking a few days to think about the promotion?",
+        "answers": [
+          "I want to weigh up the full cost of that decision, including weekends away.",
+          "I’d like to meet the team I’d be leading.",
+          "I’m waiting for details of the training programme.",
+          "I need to talk it over with my partner."
+        ]
+      },
+      {
+        "id": "advanced-native-3016-v1-scene",
+        "type": "mc",
+        "prompt": "樂團為省場租搬到郊外排練，後來交通費增加，兩名成員也因路遠而退出。哪句最能提醒團長作全面檢討？",
+        "answers": [
+          "Consider the full cost of the decision, including the loss of two players."
+        ]
+      },
+      {
+        "id": "advanced-native-3016-v1-contrast",
+        "type": "mc",
+        "prompt": "接受一項任務後，阿明犧牲了不少休息時間，但認為經驗很寶貴。哪句能同時表達兩點？",
+        "answers": [
+          "I know the full cost of my decision now, and I still think it was worth the late nights."
+        ]
+      },
+      {
+        "id": "advanced-native-3016-v1-branch",
+        "type": "mc",
+        "prompt": "同學提議免費接一項大型設計工作，說：「反正不用出錢。」你想提醒他可能影響溫習，又不想替他決定。怎樣回應？",
+        "answers": [
+          "Before you agree, think about the full cost of that decision. How much revision time would you lose?"
+        ]
+      },
+      {
+        "id": "advanced-native-3016-v1-final",
+        "type": "open",
+        "prompt": "你選了較便宜的夜班車去參加辯論賽，卻整夜沒睡好，翌日又難以集中。用一至兩句英文告訴隊友，你到何時才看清這項選擇的全部代價。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0061-82fd0a9ce1a8d5b7.mjs"
+  },
+  {
+    "id": "advanced-native-3030",
+    "number": 2679,
+    "sourceNumber": 3030,
+    "titleZh": "表露無遺",
+    "titleEn": "on full display",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能指出哪種特質清楚流露，以及旁人從甚麼行為看出來。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3030",
+    "heading": "on full display",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3030-v1-audio",
+        "type": "mc",
+        "prompt": "說話者從作品看出甚麼？",
+        "answers": [
+          "The children’s creativity was easy to see."
+        ]
+      },
+      {
+        "id": "advanced-native-3030-v2-reply",
+        "type": "mc",
+        "prompt": "What stood out about the goalkeeper in the final?",
+        "answers": [
+          "Her quick reactions were on full display.",
+          "She kept encouraging the defenders.",
+          "She stayed calm during the penalties.",
+          "She caught two difficult crosses."
+        ]
+      },
+      {
+        "id": "advanced-native-3030-v1-scene",
+        "type": "mc",
+        "prompt": "義工耐心地把同一個步驟慢慢示範了三次，還停下來等初學者跟上。哪句有具體行為支持？",
+        "answers": [
+          "His patience was on full display during the lesson."
+        ]
+      },
+      {
+        "id": "advanced-native-3030-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句說的是一種情緒自然流露，即使當事人本來想把它藏起來？",
+        "answers": [
+          "She tried to stay calm, but her delight was on full display in her smile."
+        ]
+      },
+      {
+        "id": "advanced-native-3030-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說自己沒在才藝表演中上台，所以大家看不到他的幽默感。你聽見他在後台即興說笑，逗得眾人捧腹。怎樣回應最有說服力？",
+        "answers": [
+          "Your sense of humour was on full display backstage. You had us all laughing!"
+        ]
+      },
+      {
+        "id": "advanced-native-3030-v1-final",
+        "type": "open",
+        "prompt": "科學比賽中，隊友見橋樑模型搖晃，立刻用剩下的飲管做了支架。用一至兩句英文在校刊描述這個行動如何展現他的應變能力。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0061-82fd0a9ce1a8d5b7.mjs"
+  },
+  {
+    "id": "advanced-native-3036",
+    "number": 2680,
+    "sourceNumber": 3036,
+    "titleZh": "重新活躍起來",
+    "titleEn": "come back to life",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能交代過去、沉寂期和現在的變化，說明活力如何重現。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3036",
+    "heading": "come back to life",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3036-v1-audio",
+        "type": "mc",
+        "prompt": "加入繪畫小組後，說話者有甚麼改變？",
+        "answers": [
+          "An interest in creating things gradually returned."
+        ]
+      },
+      {
+        "id": "advanced-native-3036-v2-reply",
+        "type": "mc",
+        "prompt": "What happened when the band started playing after the break?",
+        "answers": [
+          "A few couples requested their favourite songs.",
+          "The singer invited us to join in.",
+          "The room came back to life as people started dancing again.",
+          "The children moved closer to the stage."
+        ]
+      },
+      {
+        "id": "advanced-native-3036-v1-scene",
+        "type": "mc",
+        "prompt": "社區論壇以前每天都有新帖文，後來半年無人發言。這星期居民又開始分享消息和互相回覆。哪句最準確？",
+        "answers": [
+          "The forum is coming back to life."
+        ]
+      },
+      {
+        "id": "advanced-native-3036-v1-contrast",
+        "type": "mc",
+        "prompt": "書店停辦讀書會兩年，現在有六人定期聚會，以前則有三十人。哪句既承認活動恢復，又沒有誇大規模？",
+        "answers": [
+          "The club has come back to life, though it’s still quite small."
+        ]
+      },
+      {
+        "id": "advanced-native-3036-v1-branch",
+        "type": "mc",
+        "prompt": "朋友重拾作曲，擔心只寫了幾小節不算進步。你知道他已幾年沒動筆，怎樣鼓勵他又不誇大成果？",
+        "answers": [
+          "It sounds as if your love of composing is coming back to life. A few bars are a good start."
+        ]
+      },
+      {
+        "id": "advanced-native-3036-v1-final",
+        "type": "open",
+        "prompt": "學校菜園荒廢了一年。最近同學清理雜草、重新播種，現在已經長出嫩芽。用一至兩句英文向舊生報告菜園的轉變。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0061-82fd0a9ce1a8d5b7.mjs"
+  },
+  {
+    "id": "advanced-native-3042",
+    "number": 2681,
+    "sourceNumber": 3042,
+    "titleZh": "不只記錄，還要深入探究",
+    "titleEn": "go beyond record-keeping",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說清楚記錄了甚麼，並指出哪一步開始運用資料。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3042",
+    "heading": "go beyond record-keeping",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3042-v1-audio",
+        "type": "mc",
+        "prompt": "哪個轉變令這項專題多了一層探究？",
+        "answers": [
+          "The group began looking for an explanation for a pattern."
+        ]
+      },
+      {
+        "id": "advanced-native-3042-v2-reply",
+        "type": "mc",
+        "prompt": "How could we make our reading log more useful?",
+        "answers": [
+          "We could add the name of each translator.",
+          "We could leave space for favourite quotations.",
+          "We could sort the books by subject.",
+          "We could go beyond record-keeping and discuss why we dropped certain books."
+        ]
+      },
+      {
+        "id": "advanced-native-3042-v1-scene",
+        "type": "mc",
+        "prompt": "運動教練除了記錄每次訓練的圈速，還比較選手在不同路段的表現，再調整練習。哪句概括了後面兩項工作？",
+        "answers": [
+          "The coach goes beyond record-keeping by using the times to plan training."
+        ]
+      },
+      {
+        "id": "advanced-native-3042-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪項工作仍屬記錄本身，沒有嘗試解釋資料或用它作決定？",
+        "answers": [
+          "Entering the time and place of each delivery in a spreadsheet."
+        ]
+      },
+      {
+        "id": "advanced-native-3042-v1-branch",
+        "type": "mc",
+        "prompt": "同學已記下每盆植物的高度，問你報告下一步要寫甚麼。你想建議探討光照與生長的關係。怎樣說？",
+        "answers": [
+          "Let’s go beyond record-keeping and compare the plants in sun and shade."
+        ]
+      },
+      {
+        "id": "advanced-native-3042-v1-final",
+        "type": "open",
+        "prompt": "圖書館每天記下各時段的訪客人數。你建議比較哪些時段最繁忙，再按結果安排更多義工。用一至兩句英文向館長說明，怎樣把記錄轉化為行動。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0061-82fd0a9ce1a8d5b7.mjs"
+  },
+  {
+    "id": "advanced-native-3043",
+    "number": 2682,
+    "sourceNumber": 3043,
+    "titleZh": "一瞬間的創作靈感",
+    "titleEn": "a spark of inspiration",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出靈感在哪一刻出現、想到甚麼，以及還有哪一步待完成。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3043",
+    "heading": "a spark of inspiration",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3043-v1-audio",
+        "type": "mc",
+        "prompt": "說話者當時有了甚麼收穫？",
+        "answers": [
+          "A possible narrator for a new story came to mind."
+        ]
+      },
+      {
+        "id": "advanced-native-3043-v2-reply",
+        "type": "mc",
+        "prompt": "How did you come up with the design for that kite?",
+        "answers": [
+          "I had a spark of inspiration while watching a ray glide through the water.",
+          "I adapted a pattern my father used to use.",
+          "My classmates and I tried several shapes together.",
+          "I started with a sketch of a leaf."
+        ]
+      },
+      {
+        "id": "advanced-native-3043-v1-scene",
+        "type": "mc",
+        "prompt": "設計師一直想不到怎樣收納雨傘。看見花瓣向內合攏的一刻，她忽然想到可摺疊的傘架，還沒畫圖。哪句最貼切？",
+        "answers": [
+          "The folding stand began with a spark of inspiration as she watched the petals close."
+        ]
+      },
+      {
+        "id": "advanced-native-3043-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最清楚區分了最初的靈感和之後的實際工作？",
+        "answers": [
+          "A spark of inspiration gave us the tune, but we spent weeks arranging it."
+        ]
+      },
+      {
+        "id": "advanced-native-3043-v1-branch",
+        "type": "mc",
+        "prompt": "朋友忽然想到以舊校巴為背景寫劇本，卻擔心連主角也未想好。你想鼓勵他先試寫一幕。哪句最合適？",
+        "answers": [
+          "That’s a spark of inspiration worth following. Why not try writing one scene on the bus?"
+        ]
+      },
+      {
+        "id": "advanced-native-3043-v1-final",
+        "type": "open",
+        "prompt": "你看見水窪倒映高樓，忽然想到拍攝一輯只用倒影呈現城市的照片。用一至兩句英文向攝影社介紹靈感的來源和你想試的拍攝方法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0061-82fd0a9ce1a8d5b7.mjs"
+  },
+  {
+    "id": "advanced-native-3054",
+    "number": 2683,
+    "sourceNumber": 3054,
+    "titleZh": "用文字建構故事世界",
+    "titleEn": "build a world out of words",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出講故事的人用哪些細節，讓人想像出故事中的環境。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3054",
+    "heading": "build a world out of words",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3054-v1-audio",
+        "type": "mc",
+        "prompt": "書評人欣賞甚麼？",
+        "answers": [
+          "A few sensory details make the harbour feel real."
+        ]
+      },
+      {
+        "id": "advanced-native-3054-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you use this poem in your writing class?",
+        "answers": [
+          "My students always want to try writing a different ending.",
+          "The opening lines sound wonderful when read aloud.",
+          "It shows how to build a world out of words in just eight lines.",
+          "It gives us a way to talk about rhythm."
+        ]
+      },
+      {
+        "id": "advanced-native-3054-v1-scene",
+        "type": "mc",
+        "prompt": "祖父講故事時，光靠描述屋頂上的菜園和送信的飛船，就讓孩子彷彿住進了未來城市。怎樣稱讚他的講述？",
+        "answers": [
+          "He built a world out of words, right there at the dinner table."
+        ]
+      },
+      {
+        "id": "advanced-native-3054-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句明確把場景的感染力歸功於說書人運用語言的本領？",
+        "answers": [
+          "With a few carefully chosen phrases, she builds a world out of words."
+        ]
+      },
+      {
+        "id": "advanced-native-3054-v1-branch",
+        "type": "mc",
+        "prompt": "同學怕沒有佈景就無法讓觀眾感受到冰原。你想建議他利用旁白，哪句最合適？",
+        "answers": [
+          "You can build a world out of words. Tell us how the ice creaks under your boots."
+        ]
+      },
+      {
+        "id": "advanced-native-3054-v1-final",
+        "type": "open",
+        "prompt": "短篇小說用收攤時硬幣的碰撞聲和油鍋的餘香寫出夜市氣氛。用一至兩句英文向同學說明作者怎樣令你彷彿置身其中。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3062",
+    "number": 2684,
+    "sourceNumber": 3062,
+    "titleZh": "表面之下，不易察覺之處",
+    "titleEn": "beneath the surface",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能把外在印象和容易被忽略的特質並列，並以例子說明。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3062",
+    "heading": "beneath the surface",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3062-v1-audio",
+        "type": "mc",
+        "prompt": "說話者想大家留意甚麼？",
+        "answers": [
+          "Writing the clues takes more creativity than the layout suggests."
+        ]
+      },
+      {
+        "id": "advanced-native-3062-v2-reply",
+        "type": "mc",
+        "prompt": "What surprised you about working at the costume hire shop?",
+        "answers": [
+          "Quite a few film crews hire from us.",
+          "Beneath the surface, there’s some real detective work in matching a sleeve to the right period.",
+          "We get more requests for hats than for dresses.",
+          "I didn’t expect to spend so much time sewing."
+        ]
+      },
+      {
+        "id": "advanced-native-3062-v1-scene",
+        "type": "mc",
+        "prompt": "合唱團台上唱得輕鬆，排練時卻反覆試過十多種和聲。哪句最能點出觀眾難以察覺的探索？",
+        "answers": [
+          "Beneath the surface of that effortless performance lay weeks of musical experiments."
+        ]
+      },
+      {
+        "id": "advanced-native-3062-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句指出一種起初看不出的特質，又沒有暗示當事人故意掩飾？",
+        "answers": [
+          "Beneath the surface, this quiet group has a wicked sense of humour."
+        ]
+      },
+      {
+        "id": "advanced-native-3062-v1-branch",
+        "type": "mc",
+        "prompt": "朋友覺得水族館的魚缸只是隨意放些石頭。你想指出看似隨意的佈局其實很講究。怎樣回應？",
+        "answers": [
+          "There’s a lot of planning beneath the surface. Each fish needs somewhere to hide."
+        ]
+      },
+      {
+        "id": "advanced-native-3062-v1-final",
+        "type": "open",
+        "prompt": "公園導賞路線看來隨意，導賞員其實一直按團員的步速和興趣即場調整。用一至兩句英文向朋友指出這份不易察覺的技巧。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3063",
+    "number": 2685,
+    "sourceNumber": 3063,
+    "titleZh": "從不錯提升到出色",
+    "titleEn": "from good to great",
+    "kind": "自然英文 · Natural English",
+    "summary": "能交代原有優點及令成果更上一層樓的改動。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3063",
+    "heading": "from good to great",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3063-v1-audio",
+        "type": "mc",
+        "prompt": "評論者怎樣評價這次改動？",
+        "answers": [
+          "It gave a strong show an extra edge."
+        ]
+      },
+      {
+        "id": "advanced-native-3063-v2-reply",
+        "type": "mc",
+        "prompt": "What made the winning cake stand out?",
+        "answers": [
+          "The baker used very little sugar.",
+          "I loved the crisp layer in the middle.",
+          "A hint of lime took it from good to great.",
+          "The sponge was incredibly light."
+        ]
+      },
+      {
+        "id": "advanced-native-3063-v1-scene",
+        "type": "mc",
+        "prompt": "短片剪接本已流暢，加了一段手繪動畫後更讓評判難忘。哪句最貼切？",
+        "answers": [
+          "The animation took a well-edited film from good to great."
+        ]
+      },
+      {
+        "id": "advanced-native-3063-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句表示原稿本已有水準，只欠一點能令它格外出色的東西？",
+        "answers": [
+          "One vivid example could take this piece from good to great."
+        ]
+      },
+      {
+        "id": "advanced-native-3063-v1-branch",
+        "type": "mc",
+        "prompt": "隊友問是否該把已很受歡迎的遊戲全部重做。你想肯定現有版本，建議只加雙人模式。怎樣回答？",
+        "answers": [
+          "Keep what works. A two-player mode could take it from good to great."
+        ]
+      },
+      {
+        "id": "advanced-native-3063-v1-final",
+        "type": "open",
+        "prompt": "展覽本來資料豐富，加入街坊的錄音後更打動人心。用一至兩句英文向策展人解釋這份提升。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3064",
+    "number": 2686,
+    "sourceNumber": 3064,
+    "titleZh": "跳出眼前的處境想一想",
+    "titleEn": "look beyond the here and now",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能說出眼前的處境，以及想像如何超越這個範圍。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3064",
+    "heading": "look beyond the here and now",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3064-v1-audio",
+        "type": "mc",
+        "prompt": "舊車票發揮了甚麼作用？",
+        "answers": [
+          "They helped the group picture travel in an earlier era."
+        ]
+      },
+      {
+        "id": "advanced-native-3064-v2-reply",
+        "type": "mc",
+        "prompt": "Why invite a science fiction writer to speak to the class?",
+        "answers": [
+          "We’re curious about how she invents names.",
+          "Her latest book is on our reading list.",
+          "Several pupils want advice on getting published.",
+          "She can help us look beyond the here and now and imagine life on another planet."
+        ]
+      },
+      {
+        "id": "advanced-native-3064-v1-scene",
+        "type": "mc",
+        "prompt": "班上要構想五十年後的海岸社區，不受現時街道佈局限制。哪句最能傳達老師的用意？",
+        "answers": [
+          "Look beyond the here and now. Where might people live in fifty years?"
+        ]
+      },
+      {
+        "id": "advanced-native-3064-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句既承認當務之急，又鼓勵思考更長遠的可能？",
+        "answers": [
+          "We need beds tonight, but we also need to look beyond the here and now and plan permanent housing."
+        ]
+      },
+      {
+        "id": "advanced-native-3064-v1-branch",
+        "type": "mc",
+        "prompt": "孩子只想畫自己熟悉的課室。你想邀請他想像海底學校，又不想替他決定畫甚麼。怎樣說？",
+        "answers": [
+          "Let’s look beyond the here and now. What might a classroom under the sea look like?"
+        ]
+      },
+      {
+        "id": "advanced-native-3064-v1-final",
+        "type": "open",
+        "prompt": "校園花園設計比賽要參賽者想像幼苗長成大樹後，同學會怎樣使用樹蔭。用一至兩句英文寫出鼓勵參賽者放眼將來的提示。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3066",
+    "number": 2687,
+    "sourceNumber": 3066,
+    "titleZh": "把構思化為現實",
+    "titleEn": "turn an idea into reality",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把最初構思與可見的成果連起來，指出中間做了甚麼。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3066",
+    "heading": "turn an idea into reality",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3066-v1-audio",
+        "type": "mc",
+        "prompt": "金工師傅幫忙做到哪一步？",
+        "answers": [
+          "He helped make an actual lamp from a drawing."
+        ]
+      },
+      {
+        "id": "advanced-native-3066-v2-reply",
+        "type": "mc",
+        "prompt": "What did the community grant do for your puppet theatre?",
+        "answers": [
+          "It allowed us to offer free tickets to families.",
+          "It helped us turn our idea into reality. We gave our first performance in June.",
+          "It covered three months of rent.",
+          "We could finally pay a musician to join us."
+        ]
+      },
+      {
+        "id": "advanced-native-3066-v1-scene",
+        "type": "mc",
+        "prompt": "同學曾提議在走廊設交換書架，今天已有人把書放上去給別人取閱。怎樣慶祝成果？",
+        "answers": [
+          "We’ve turned an idea into reality. Our book exchange is up and running."
+        ]
+      },
+      {
+        "id": "advanced-native-3066-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句確認構思已獲實踐，卻沒有聲稱產品已大量生產？",
+        "answers": [
+          "A single working prototype was enough to turn her idea into reality."
+        ]
+      },
+      {
+        "id": "advanced-native-3066-v1-branch",
+        "type": "mc",
+        "prompt": "鄰居問起你提議的週末菜市場，想知道最後有否辦成。你想邀請他下星期來逛。哪句合適？",
+        "answers": [
+          "We turned the idea into reality last Saturday. Come along next week and try the peaches."
+        ]
+      },
+      {
+        "id": "advanced-native-3066-v1-final",
+        "type": "open",
+        "prompt": "你曾構思為視障訪客製作可觸摸的校園地圖。義工協助製作，成品現已放在接待處。用一至兩句英文向義工致謝並交代成果。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3067",
+    "number": 2688,
+    "sourceNumber": 3067,
+    "titleZh": "在腦海中看見",
+    "titleEn": "in your mind’s eye",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能說明畫面在誰的腦海中浮現，並描繪一個細節。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3067",
+    "heading": "in your mind’s eye",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3067-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣看見那道門？",
+        "answers": [
+          "The story creates a clear mental image."
+        ]
+      },
+      {
+        "id": "advanced-native-3067-v2-reply",
+        "type": "mc",
+        "prompt": "What do you remember most about your first classroom?",
+        "answers": [
+          "There was always a smell of chalk.",
+          "I loved sitting next to my best friend.",
+          "In my mind’s eye, I can still see the row of yellow hooks by the door.",
+          "I remember how the wooden floor squeaked."
+        ]
+      },
+      {
+        "id": "advanced-native-3067-v1-scene",
+        "type": "mc",
+        "prompt": "劇場仍然空蕩蕩，導演卻已能想像一片銀色樹林。哪句最準確？",
+        "answers": [
+          "In her mind’s eye, the director can already see a silver forest on stage."
+        ]
+      },
+      {
+        "id": "advanced-native-3067-v1-contrast",
+        "type": "mc",
+        "prompt": "朋友想知道你心目中的新店是甚麼模樣。哪句描繪心中的畫面，而非評價選址？",
+        "answers": [
+          "In my mind’s eye, I see tall windows and pale wooden tables."
+        ]
+      },
+      {
+        "id": "advanced-native-3067-v1-branch",
+        "type": "mc",
+        "prompt": "妹妹說她從沒去過外婆的村莊，想知道你聽過那麼多故事後，能否想像那裏的景色。你也未去過，怎樣答？",
+        "answers": [
+          "I can see the bridge in my mind’s eye, even though I’ve never been there."
+        ]
+      },
+      {
+        "id": "advanced-native-3067-v1-final",
+        "type": "open",
+        "prompt": "童年住的舊樓已拆，你仍能想起樓梯轉角有扇藍窗。用一至兩句英文向舊鄰居形容仍在腦海中的畫面。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3069",
+    "number": 2689,
+    "sourceNumber": 3069,
+    "titleZh": "有不同的表現形式",
+    "titleEn": "take different forms",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說出共同概念，並舉出至少兩種具體表現。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3069",
+    "heading": "take different forms",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3069-v1-audio",
+        "type": "mc",
+        "prompt": "說話者在比較甚麼？",
+        "answers": [
+          "Two ways of making guests feel welcome."
+        ]
+      },
+      {
+        "id": "advanced-native-3069-v2-reply",
+        "type": "mc",
+        "prompt": "How do your neighbours help out during exam season?",
+        "answers": [
+          "Support takes different forms. Some lend desks and others run revision groups.",
+          "They keep the hall open late for us.",
+          "A few retired teachers answer questions online.",
+          "People try to keep the noise down."
+        ]
+      },
+      {
+        "id": "advanced-native-3069-v1-scene",
+        "type": "mc",
+        "prompt": "同一天，三間分校分別用壁畫、短劇和詩歌表達對海洋的關注。校刊怎樣概括？",
+        "answers": [
+          "Concern for the sea took different forms across our three campuses."
+        ]
+      },
+      {
+        "id": "advanced-native-3069-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句強調同一時間有多種做法，沒有說其中一種逐漸取代另一種？",
+        "answers": [
+          "Mentoring takes different forms here, from weekly walks to online chats."
+        ]
+      },
+      {
+        "id": "advanced-native-3069-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說沒有獎杯就不算表揚。你想舉公開道謝和私人手寫信為例。怎樣回應？",
+        "answers": [
+          "Recognition can take different forms. A public thank-you or a handwritten note can mean a lot."
+        ]
+      },
+      {
+        "id": "advanced-native-3069-v1-final",
+        "type": "open",
+        "prompt": "兩支隊伍都讓新人熟習工作，一隊安排跟班，另一隊設模擬任務。用一至兩句英文向新同事比較兩隊的培訓方式。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3074",
+    "number": 2690,
+    "sourceNumber": 3074,
+    "titleZh": "靠極少的材料或資源",
+    "titleEn": "out of almost nothing",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說出製成品和僅有的資源，表達對巧思的欣賞。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3074",
+    "heading": "out of almost nothing",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3074-v1-audio",
+        "type": "mc",
+        "prompt": "說話者欣賞的是甚麼？",
+        "answers": [
+          "How much Dad achieved with so little material."
+        ]
+      },
+      {
+        "id": "advanced-native-3074-v2-reply",
+        "type": "mc",
+        "prompt": "What impressed you about the student film?",
+        "answers": [
+          "They created a spaceship out of almost nothing. Most of it was cardboard.",
+          "The silence at the end really stayed with me.",
+          "The actors made the dialogue sound natural.",
+          "I loved the way they used shadows."
+        ]
+      },
+      {
+        "id": "advanced-native-3074-v1-scene",
+        "type": "mc",
+        "prompt": "營友只找到幾根枯枝和一截繩，竟然搭成一個放杯子的小架。哪句最能表達驚喜？",
+        "answers": [
+          "They built a cup rack out of almost nothing."
+        ]
+      },
+      {
+        "id": "advanced-native-3074-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句明確強調材料少，而非只說親手從頭做起？",
+        "answers": [
+          "She made a feast out of almost nothing, just rice, eggs and spring onions."
+        ]
+      },
+      {
+        "id": "advanced-native-3074-v1-branch",
+        "type": "mc",
+        "prompt": "同事說花了整個下午才用剩紙摺出櫥窗的花海。你想讚她善用僅有的材料，又尊重她花的工夫。怎樣說？",
+        "answers": [
+          "You made a whole garden out of almost nothing. That was an afternoon well spent."
+        ]
+      },
+      {
+        "id": "advanced-native-3074-v1-final",
+        "type": "open",
+        "prompt": "班上只靠兩張舊報紙和膠紙製成一頂能戴的皇冠。用一至兩句英文為相片寫說明，突出有限材料帶來的驚喜。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3075",
+    "number": 2691,
+    "sourceNumber": 3075,
+    "titleZh": "扼殺創意，限制創意發揮",
+    "titleEn": "stifle creativity",
+    "kind": "自然英文 · Natural English",
+    "summary": "能具體指出限制、受阻的創作選擇及可行的調整。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3075",
+    "heading": "stifle creativity",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3075-v1-audio",
+        "type": "mc",
+        "prompt": "說話者擔心甚麼？",
+        "answers": [
+          "The rules leave little room for original choices."
+        ]
+      },
+      {
+        "id": "advanced-native-3075-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you drop the sample ending from the story workshop?",
+        "answers": [
+          "It gave away the ending of a book we’re reading.",
+          "I wanted more time for sharing stories.",
+          "The group asked to start writing straight away.",
+          "I was worried it might stifle creativity. Everyone kept copying the twist."
+        ]
+      },
+      {
+        "id": "advanced-native-3075-v1-scene",
+        "type": "mc",
+        "prompt": "設計部一改字體就要等三位主管批准，結果同事索性不再試新款。哪句最貼切？",
+        "answers": [
+          "The approval process has stifled creativity in the design team."
+        ]
+      },
+      {
+        "id": "advanced-native-3075-v1-contrast",
+        "type": "mc",
+        "prompt": "你認為某項評分準則有妨礙創意的風險，但未有結果。哪句分寸最合適？",
+        "answers": [
+          "Giving marks only for copying the model could stifle creativity."
+        ]
+      },
+      {
+        "id": "advanced-native-3075-v1-branch",
+        "type": "mc",
+        "prompt": "樂隊領隊想統一每一個音。你想保留合奏部分的編排，同時讓獨奏者即興發揮。怎樣建議？",
+        "answers": [
+          "Writing out every solo could stifle creativity. Let’s keep the group arrangement and leave the solos open."
+        ]
+      },
+      {
+        "id": "advanced-native-3075-v1-final",
+        "type": "open",
+        "prompt": "烹飪課要求所有人用同一款醬汁。用一至兩句英文向導師說明這可能限制創意，並建議保留主要食材，讓學生自選調味。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3090",
+    "number": 2692,
+    "sourceNumber": 3090,
+    "titleZh": "仔細查看後",
+    "titleEn": "on closer inspection",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把初步印象和細查後的發現連起來，準確表達改變的程度。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3090",
+    "heading": "on closer inspection",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3090-v1-audio",
+        "type": "mc",
+        "prompt": "甚麼令說話者重新考慮最初的印象？",
+        "answers": [
+          "A second look revealed what the price covered."
+        ]
+      },
+      {
+        "id": "advanced-native-3090-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you decide to keep that old jacket?",
+        "answers": [
+          "I couldn’t find another one in that shade.",
+          "It still fits better than my new one.",
+          "On closer inspection, I found that only the lining needed replacing.",
+          "It belonged to my grandfather."
+        ]
+      },
+      {
+        "id": "advanced-native-3090-v1-scene",
+        "type": "mc",
+        "prompt": "相片初看像有兩艘船。放大後發現其中一艘其實是玻璃上的倒影。哪句適合寫在更正說明裏？",
+        "answers": [
+          "On closer inspection, the second boat turned out to be a reflection."
+        ]
+      },
+      {
+        "id": "advanced-native-3090-v1-contrast",
+        "type": "mc",
+        "prompt": "覆核發現問卷有三份重複，刪除後大部分人仍支持建議。哪句最準確？",
+        "answers": [
+          "On closer inspection, we found three duplicates, but the majority still supported the plan."
+        ]
+      },
+      {
+        "id": "advanced-native-3090-v1-branch",
+        "type": "mc",
+        "prompt": "同事問那批杯是否全都裂了。你逐隻看過，發現大部分只沾了鉛筆痕。怎樣答？",
+        "answers": [
+          "No. On closer inspection, most of those lines turned out to be pencil marks."
+        ]
+      },
+      {
+        "id": "advanced-native-3090-v1-final",
+        "type": "open",
+        "prompt": "廣告說課堂全程由導師帶領。你細讀時間表，發現最後十五分鐘是自修。用一至兩句英文向同學說明核對結果，別否定其餘課節。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0062-baa701fcb483e7a8.mjs"
+  },
+  {
+    "id": "advanced-native-3110",
+    "number": 2693,
+    "sourceNumber": 3110,
+    "titleZh": "令荷包吃不消",
+    "titleEn": "hit someone in the wallet",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能指出哪筆額外費用由誰承擔，並用口語形容對方的經濟負擔。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3110",
+    "heading": "hit someone in the wallet",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3110-v1-audio",
+        "type": "mc",
+        "prompt": "住客去年冬天為甚麼覺得手頭緊了？",
+        "answers": [
+          "They had to cover a bill the landlord used to pay."
+        ]
+      },
+      {
+        "id": "advanced-native-3110-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you cycling to work more often these days?",
+        "answers": [
+          "A colleague who lives nearby rides in with me now.",
+          "The new parking charges have really hit me in the wallet.",
+          "I can get to work faster on the new cycle track.",
+          "It's the easiest way for me to fit some exercise into my day."
+        ]
+      },
+      {
+        "id": "advanced-native-3110-v1-scene",
+        "type": "mc",
+        "prompt": "兩位朋友買同一場音樂會的門票。會員獲豁免新設的手續費，其他人每張要多付八十元。哪句準確說出誰受影響？",
+        "answers": [
+          "The new fee hits fans in the wallet unless they're members."
+        ]
+      },
+      {
+        "id": "advanced-native-3110-v1-contrast",
+        "type": "mc",
+        "prompt": "三家店都開始收取送貨費。哪位顧客最不適合說這次改動令自己荷包吃不消？",
+        "answers": [
+          "I collect every order myself, so I still pay exactly the same."
+        ]
+      },
+      {
+        "id": "advanced-native-3110-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「公司會全數退回出差的車費，這次加價對大家都沒影響吧？」你知道兼職同事的車費不獲發還。怎樣補充最準確？",
+        "answers": [
+          "It'll still hit our part-time staff in the wallet. They pay their own fares."
+        ]
+      },
+      {
+        "id": "advanced-native-3110-v1-final",
+        "type": "open",
+        "prompt": "新情境：泳會為了支付場租，把每月會費調高了五十元。你家有三名孩子入會，沒有家庭折扣。用一至兩句英文向朋友說明加費對你家的影響。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0063-4ba2d7b42ef42333.mjs"
+  },
+  {
+    "id": "advanced-native-3131",
+    "number": 2694,
+    "sourceNumber": 3131,
+    "titleZh": "由你作主",
+    "titleEn": "in your hands",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能在交接前後指出誰可以拍板，並分清建議權與決定權。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3131",
+    "heading": "in your hands",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3131-v1-audio",
+        "type": "mc",
+        "prompt": "為甚麼說話者現在不能替申請人作決定？",
+        "answers": [
+          "The judges are the ones who decide."
+        ]
+      },
+      {
+        "id": "advanced-native-3131-v2-reply",
+        "type": "mc",
+        "prompt": "What happens now that we've sent in our designs?",
+        "answers": [
+          "The choice is in the client's hands now.",
+          "We get a week to make small changes.",
+          "We'll hear back on Monday.",
+          "The team will give us feedback in person."
+        ]
+      },
+      {
+        "id": "advanced-native-3131-v1-scene",
+        "type": "mc",
+        "prompt": "合唱團指揮提出兩首安歌，讓團員投票決定唱哪一首，票多的必定入選。你也是團員，怎樣向新團員解釋？",
+        "answers": [
+          "The final choice is in our hands."
+        ]
+      },
+      {
+        "id": "advanced-native-3131-v1-contrast",
+        "type": "mc",
+        "prompt": "哪位同學最不適合說校刊封面的決定權在自己手上？",
+        "answers": [
+          "I deliver the proofs to the editor and wait for her choice."
+        ]
+      },
+      {
+        "id": "advanced-native-3131-v1-branch",
+        "type": "mc",
+        "prompt": "隊友問：「教練已經把比賽日子交給我們決定了嗎？」教練說要等場地確認後才授權。怎樣提醒隊友先別訂車？",
+        "answers": [
+          "It's not in our hands yet. Let's wait for the venue to confirm."
+        ]
+      },
+      {
+        "id": "advanced-native-3131-v1-final",
+        "type": "open",
+        "prompt": "新情境：屋苑管理處已列出兩套花園設計，住戶投票的結果有約束力。你是住戶，用一至兩句英文向鄰居說明管理處做了甚麼，以及現在誰有權選定設計。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0063-4ba2d7b42ef42333.mjs"
+  },
+  {
+    "id": "advanced-native-3138",
+    "number": 2695,
+    "sourceNumber": 3138,
+    "titleZh": "把某事包裝成另一回事",
+    "titleEn": "dress something up as something else",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能把真正的動機或做法放在動詞後，把較動聽的表面說法放在 as 後。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3138",
+    "heading": "dress something up as something else",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3138-v1-audio",
+        "type": "mc",
+        "prompt": "說話者事後承認了甚麼？",
+        "answers": [
+          "The real reason for asking was a dislike of waiting."
+        ]
+      },
+      {
+        "id": "advanced-native-3138-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you delete your comment before sending it?",
+        "answers": [
+          "I noticed I'd got the date wrong.",
+          "I thought a call would be kinder.",
+          "Someone else had already made the same point.",
+          "I realised I was dressing criticism up as a joke."
+        ]
+      },
+      {
+        "id": "advanced-native-3138-v1-scene",
+        "type": "mc",
+        "prompt": "健身室把每月必付的費用由三百元加至三百五十元，通告只稱這是「會員升級」，服務照舊。哪句最能表達會員對措辭的質疑？",
+        "answers": [
+          "They've dressed a price rise up as a membership upgrade."
+        ]
+      },
+      {
+        "id": "advanced-native-3138-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合形容為把實情包裝成另一回事？",
+        "answers": [
+          "The notice calls the charge a fee and states exactly how much we pay."
+        ]
+      },
+      {
+        "id": "advanced-native-3138-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「那場講座叫『獨立理財教育』，原來全程都在推銷同一家公司的產品。」你也出席了，怎樣私下表示認同而不指責朋友？",
+        "answers": [
+          "I felt the same. They dressed a sales pitch up as a lesson."
+        ]
+      },
+      {
+        "id": "advanced-native-3138-v1-final",
+        "type": "open",
+        "prompt": "新情境：校報刊出一篇收費廣告，卻把它當作學生撰寫的餐廳食評，沒有披露贊助。用一至兩句英文向編輯指出這個問題，並建議如何標示。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0063-4ba2d7b42ef42333.mjs"
+  },
+  {
+    "id": "advanced-native-3145",
+    "number": 2696,
+    "sourceNumber": 3145,
+    "titleZh": "沉重的負擔",
+    "titleEn": "a heavy burden",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能具體說明哪項責任或憂慮如何令某人吃力，避免把需要幫助的人說成負累。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3145",
+    "heading": "a heavy burden",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3145-v1-audio",
+        "type": "mc",
+        "prompt": "兩姊妹目前的經濟情況如何？",
+        "answers": [
+          "Even their separate shares of the rent are hard to afford."
+        ]
+      },
+      {
+        "id": "advanced-native-3145-v2-reply",
+        "type": "mc",
+        "prompt": "Why did the club stop running its own hall?",
+        "answers": [
+          "We found a school willing to share its hall.",
+          "The repair bills were a heavy burden on a small club like ours.",
+          "The lease was coming to an end.",
+          "Most members wanted a more central location."
+        ]
+      },
+      {
+        "id": "advanced-native-3145-v1-scene",
+        "type": "mc",
+        "prompt": "哥哥每晚照顧受傷的家人，白天仍要上班，連續三星期睡不夠。你想向親戚解釋他為何需要人輪班，哪句最貼切？",
+        "answers": [
+          "The night shifts are placing a heavy burden on him."
+        ]
+      },
+      {
+        "id": "advanced-native-3145-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪個情況最不適合用「沉重的負擔」來形容？",
+        "answers": [
+          "I wait an extra minute for the lift, and it hardly bothers me."
+        ]
+      },
+      {
+        "id": "advanced-native-3145-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我們幾個已經分了工作，我還是覺得要替整團人安排住宿很吃力。」你有空幫手，怎樣回應才體貼？",
+        "answers": [
+          "That's still a heavy burden. Shall I take care of the room list?"
+        ]
+      },
+      {
+        "id": "advanced-native-3145-v1-final",
+        "type": "open",
+        "prompt": "新情境：社區劇團的戲服存倉費佔了每月預算的一半。用一至兩句英文向團員說明這項開支的影響，並提議跟另一個劇團共用倉庫。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0063-4ba2d7b42ef42333.mjs"
+  },
+  {
+    "id": "advanced-native-3150",
+    "number": 2697,
+    "sourceNumber": 3150,
+    "titleZh": "名義背後的真正作用",
+    "titleEn": "in disguise",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能先說出表面活動，再指出它其實是哪種練習、考驗或安排，並以細節說明。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3150",
+    "heading": "in disguise",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3150-v1-audio",
+        "type": "mc",
+        "prompt": "說話者後來怎樣看這頓飯？",
+        "answers": [
+          "It gave the family a chance to practise maths without opening a textbook."
+        ]
+      },
+      {
+        "id": "advanced-native-3150-v2-reply",
+        "type": "mc",
+        "prompt": "How did you find the group game at the interview?",
+        "answers": [
+          "It was more relaxed than I'd expected.",
+          "It was a test of teamwork in disguise.",
+          "It helped me remember everyone's name.",
+          "I found the rules a bit confusing."
+        ]
+      },
+      {
+        "id": "advanced-native-3150-v1-scene",
+        "type": "mc",
+        "prompt": "同學以為在玩尋寶遊戲，卻要讀懂每張地圖、判斷方向才能過關。老師說真正目的是教大家看地圖。哪句最貼切？",
+        "answers": [
+          "The treasure hunt was a map-reading lesson in disguise."
+        ]
+      },
+      {
+        "id": "advanced-native-3150-v1-contrast",
+        "type": "mc",
+        "prompt": "哪件事最不適合用本課的比喻，說它表面是某種活動，實際另有作用？",
+        "answers": [
+          "The class was advertised as spelling practice, and that's exactly what we did."
+        ]
+      },
+      {
+        "id": "advanced-native-3150-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「祖母每次教我做麵包都要我等麵糰發起來，久了我居然學懂耐心等候。」怎樣順着他的發現回應？",
+        "answers": [
+          "Sounds like patience training in disguise. You can't rush the dough."
+        ]
+      },
+      {
+        "id": "advanced-native-3150-v1-final",
+        "type": "open",
+        "prompt": "新情境：學校辦了一次模擬市集。學生以為只是在賣小手工，卻要計算成本和找續。用一至兩句英文向家長指出這項活動的另一層學習作用。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0063-4ba2d7b42ef42333.mjs"
+  },
+  {
+    "id": "advanced-native-3156",
+    "number": 2698,
+    "sourceNumber": 3156,
+    "titleZh": "不張揚的堅定",
+    "titleEn": "quiet strength",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以壓力下的具體行動解釋欣賞對方的原因，避免把安靜本身當成勇氣。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3156",
+    "heading": "quiet strength",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3156-v1-audio",
+        "type": "mc",
+        "prompt": "說話者最欣賞阿美哪一點？",
+        "answers": [
+          "She kept pursuing the problem calmly despite the refusal."
+        ]
+      },
+      {
+        "id": "advanced-native-3156-v2-reply",
+        "type": "mc",
+        "prompt": "What stood out to you about the captain after the defeat?",
+        "answers": [
+          "She knew exactly when to give us some space.",
+          "She thanked every volunteer by name.",
+          "She was already thinking about our next game.",
+          "Her quiet strength. She faced the press and took responsibility."
+        ]
+      },
+      {
+        "id": "advanced-native-3156-v1-scene",
+        "type": "mc",
+        "prompt": "開會時人人催促阿朗簽署一份數字有誤的報告。他平靜地指出錯處，堅持等更正後才簽。你想稱讚他，哪句最合適？",
+        "answers": [
+          "It took quiet strength to stand firm under that pressure."
+        ]
+      },
+      {
+        "id": "advanced-native-3156-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個描述最不適合單憑現有資料就用來稱讚一個人沉着堅定？",
+        "answers": [
+          "He spoke softly when he read out the menu."
+        ]
+      },
+      {
+        "id": "advanced-native-3156-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我只是在大家催促時平靜地說我需要幫忙，哪算堅強？」怎樣回應既肯定她，又不把獨力硬撐當成美德？",
+        "answers": [
+          "Asking for help under pressure took quiet strength. I'm glad you spoke up."
+        ]
+      },
+      {
+        "id": "advanced-native-3156-v1-final",
+        "type": "open",
+        "prompt": "新情境：圖書館計劃取消兒童故事時間。一位義工連續幾個月平心靜氣地向館方提出替代方案，從不邀功。用一至兩句英文向其他家長說明你欣賞她甚麼。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3166",
+    "number": 2699,
+    "sourceNumber": 3166,
+    "titleZh": "雖然如此，也有其限度",
+    "titleEn": "but not endlessly so",
+    "kind": "自然英文 · Natural English",
+    "summary": "能先交代誰展現了甚麼特質，再用具體事情說明限度在哪裏。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3166",
+    "heading": "but not endlessly so",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3166-v1-audio",
+        "type": "mc",
+        "prompt": "鄰居現在提出期限，反映了甚麼？",
+        "answers": [
+          "They have put up with the noise for some time and now want an end date."
+        ]
+      },
+      {
+        "id": "advanced-native-3166-v2-reply",
+        "type": "mc",
+        "prompt": "How have the suppliers reacted to our changing orders?",
+        "answers": [
+          "They've asked us to put all changes in writing.",
+          "They want to discuss the next order in person.",
+          "They've been flexible, but not endlessly so. They need final numbers today.",
+          "They've sent a revised quote for each change."
+        ]
+      },
+      {
+        "id": "advanced-native-3166-v1-scene",
+        "type": "mc",
+        "prompt": "排練室管理員已讓你們改期三次，這次說只可以再改一次。你要向團員交代對方一向肯通融，往後卻有上限。哪句最合適？",
+        "answers": [
+          "She's been accommodating, but not endlessly so."
+        ]
+      },
+      {
+        "id": "advanced-native-3166-v1-contrast",
+        "type": "mc",
+        "prompt": "你想用 so 代替前面提過的特質，再說這份特質有其限度。哪句最不適合作為前半句？",
+        "answers": [
+          "The meeting started at nine."
+        ]
+      },
+      {
+        "id": "advanced-native-3166-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「客戶一直很體諒我們，再推遲交貨也沒問題吧？」客戶已接受兩次延期，剛要求今天確認交貨日。怎樣既承認對方的體諒，又提醒同事回覆？",
+        "answers": [
+          "They've been understanding, but not endlessly so. Let's confirm a date today."
+        ]
+      },
+      {
+        "id": "advanced-native-3166-v1-final",
+        "type": "open",
+        "prompt": "新情境：義工已接連四晚留下來收拾場地。他們一向樂意幫忙，但今晚必須準時離開。用一至兩句英文提醒活動負責人，並請他另作安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3174",
+    "number": 2700,
+    "sourceNumber": 3174,
+    "titleZh": "值得擁有的",
+    "titleEn": "worth having",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把值得擁有的事物跟實際用途連起來，並在名詞後自然使用這個短語。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3174",
+    "heading": "worth having",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3174-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣評價看樂譜這門本領？",
+        "answers": [
+          "Being able to sing with different groups makes the skill valuable."
+        ]
+      },
+      {
+        "id": "advanced-native-3174-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you decide to get a library card?",
+        "answers": [
+          "I wanted to borrow a book for my daughter.",
+          "A librarian offered to sign me up on the spot.",
+          "I needed one to reserve a study room.",
+          "It's worth having for the free access to audiobooks alone."
+        ]
+      },
+      {
+        "id": "advanced-native-3174-v1-scene",
+        "type": "mc",
+        "prompt": "急救班要上足六個星期。阿琪說學會後，遇到意外便知道怎樣求助和照顧傷者。她想強調甚麼？",
+        "answers": [
+          "First aid is a skill worth having, even if the course takes time."
+        ]
+      },
+      {
+        "id": "advanced-native-3174-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最不適合用來支持「這項額外服務值得擁有」？",
+        "answers": [
+          "It adds nothing I need and costs me extra every month."
+        ]
+      },
+      {
+        "id": "advanced-native-3174-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我用了半年才學會用手語跟妹妹聊天，進度是不是太慢了？」怎樣回應才能肯定這門本領的價值，又不判斷學習速度？",
+        "answers": [
+          "You can chat with your sister now. That's a skill worth having."
+        ]
+      },
+      {
+        "id": "advanced-native-3174-v1-final",
+        "type": "open",
+        "prompt": "新情境：你住的地方夏天經常停電，充電燈要等三星期才到貨。用一至兩句英文向家人說明，為甚麼即使要等，你仍覺得家裏值得備有一盞。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3179",
+    "number": 2701,
+    "sourceNumber": 3179,
+    "titleZh": "逐步培養耐性",
+    "titleEn": "nurture patience",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出某種安排如何讓人練習耐心等候，並避免保證一次見效。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3179",
+    "heading": "nurture patience",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3179-v1-audio",
+        "type": "mc",
+        "prompt": "教練為甚麼慢慢延長每人輪候的時間？",
+        "answers": [
+          "To help the children learn to wait a little longer at a time."
+        ]
+      },
+      {
+        "id": "advanced-native-3179-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you enjoy growing vegetables with your children?",
+        "answers": [
+          "Watching the seeds grow helps nurture patience.",
+          "It's an excuse to spend time outdoors together.",
+          "They love picking something fresh for dinner.",
+          "I get to share something my father taught me."
+        ]
+      },
+      {
+        "id": "advanced-native-3179-v1-scene",
+        "type": "mc",
+        "prompt": "陶藝老師讓學生每節課只完成一個工序，示範如何等泥坯乾到合適程度才動手。她希望學生學會不急於求成，哪句最準確？",
+        "answers": [
+          "The teacher uses each stage to nurture patience in her students."
+        ]
+      },
+      {
+        "id": "advanced-native-3179-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合用來說明有人在有意識地培養耐性？",
+        "answers": [
+          "A broken ticket machine left us waiting for an hour with no explanation."
+        ]
+      },
+      {
+        "id": "advanced-native-3179-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「孩子學琴彈錯就想放棄。是不是應該叫他一次練足兩小時？」怎樣提出較循序漸進的建議？",
+        "answers": [
+          "Short, regular sessions might nurture patience. Why not start with a few bars?"
+        ]
+      },
+      {
+        "id": "advanced-native-3179-v1-final",
+        "type": "open",
+        "prompt": "新情境：讀書會裏，孩子常常搶着發言。你想安排他們輪流講故事，由每人半分鐘起，慢慢延長。用一至兩句英文向家長解釋安排和目的。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3181",
+    "number": 2702,
+    "sourceNumber": 3181,
+    "titleZh": "激發創新",
+    "titleEn": "spark innovation",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把引發創新的因素與開始發展的新做法連起來，不誇大後來的成果。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3181",
+    "heading": "spark innovation",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3181-v1-audio",
+        "type": "mc",
+        "prompt": "投訴帶來了甚麼直接改變？",
+        "answers": [
+          "The team started trying out a different lid design."
+        ]
+      },
+      {
+        "id": "advanced-native-3181-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you invite apprentices to the design meetings?",
+        "answers": [
+          "They can tell us which instructions are hard to follow.",
+          "Their questions can spark innovation in ways we don't expect.",
+          "They get to see how we make decisions.",
+          "It saves us a separate briefing later."
+        ]
+      },
+      {
+        "id": "advanced-native-3181-v1-scene",
+        "type": "mc",
+        "prompt": "農場遇上缺水，工人開始設計一套收集屋頂雨水灌溉的新系統，目前仍在畫圖。哪句既指出起因，又符合進度？",
+        "answers": [
+          "The water shortage has sparked innovation on the farm."
+        ]
+      },
+      {
+        "id": "advanced-native-3181-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪件事最不適合說成激發了創新？",
+        "answers": [
+          "After the breakdown, we ordered an identical replacement and changed nothing else."
+        ]
+      },
+      {
+        "id": "advanced-native-3181-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「那次比賽催生了三款新原型，能說它讓公司的銷量上升嗎？」你沒有銷售數字，怎樣肯定已知成果？",
+        "answers": [
+          "We can say it sparked innovation. We'd need sales figures to go further."
+        ]
+      },
+      {
+        "id": "advanced-native-3181-v1-final",
+        "type": "open",
+        "prompt": "新情境：學校飯堂每天剩下很多食物，學生於是開發一套預訂午餐的新方法，現正試行。用一至兩句英文向校長交代起因和新嘗試。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3190",
+    "number": 2703,
+    "sourceNumber": 3190,
+    "titleZh": "很切合某人的需要",
+    "titleEn": "a good fit for someone",
+    "kind": "自然英文 · Natural English",
+    "summary": "能就自己的處境評估一個選擇，說明適合或不適合的原因。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3190",
+    "heading": "a good fit for someone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3190-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為何選擇下午班？",
+        "answers": [
+          "It allows time to rest after a night shift."
+        ]
+      },
+      {
+        "id": "advanced-native-3190-v2-reply",
+        "type": "mc",
+        "prompt": "What do you think of the walking group I mentioned?",
+        "answers": [
+          "I'm still wondering how to get to the meeting point.",
+          "It's a good fit for my parents. They like a gentle pace.",
+          "I'd like to try one walk before I join.",
+          "I love the idea of exploring different districts."
+        ]
+      },
+      {
+        "id": "advanced-native-3190-v1-scene",
+        "type": "mc",
+        "prompt": "一個家庭只能在周末出外，兩個孩子都喜愛觀鳥。公園逢星期六舉辦親子觀鳥活動。哪句最能交代推薦這活動的原因？",
+        "answers": [
+          "It's a good fit for the family. The day and the activity both suit them."
+        ]
+      },
+      {
+        "id": "advanced-native-3190-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個理由最不適合單獨用來判斷某本書很適合初學的弟弟？",
+        "answers": [
+          "It won an award for its cover design."
+        ]
+      },
+      {
+        "id": "advanced-native-3190-v1-branch",
+        "type": "mc",
+        "prompt": "朋友推薦了一個每天要長途通勤的職位。你要準時去接孩子，想婉拒但又感謝他的心意，怎樣說？",
+        "answers": [
+          "Thanks for thinking of me. It isn't a good fit for me because of the school run."
+        ]
+      },
+      {
+        "id": "advanced-native-3190-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們的義工住在不同地區，平日只有午飯時有空。有人建議每星期在網上開一次十五分鐘的午間會議。用一至兩句英文向召集人解釋這安排為何合適。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3193",
+    "number": 2704,
+    "sourceNumber": 3193,
+    "titleZh": "按問題選擇合適的對策",
+    "titleEn": "match something to the problem",
+    "kind": "自然英文 · Natural English",
+    "summary": "能先指出問題所在，再解釋為何所選對策正好回應該問題。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3193",
+    "heading": "match something to the problem",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3193-v1-audio",
+        "type": "mc",
+        "prompt": "老師為甚麼提出兩個不同的建議？",
+        "answers": [
+          "The same result had different causes."
+        ]
+      },
+      {
+        "id": "advanced-native-3193-v2-reply",
+        "type": "mc",
+        "prompt": "How do you decide what to suggest to a new member?",
+        "answers": [
+          "I ask what's getting in the way so I can match my advice to the problem.",
+          "I ask what they've tried already.",
+          "I think back to my own first week.",
+          "I let them pick a topic they'd like to discuss."
+        ]
+      },
+      {
+        "id": "advanced-native-3193-v1-scene",
+        "type": "mc",
+        "prompt": "餐廳投訴增多。經理查明食物沒問題，客人是因為找不到取餐處才不滿，於是加設指示牌。哪句最貼切？",
+        "answers": [
+          "The manager matched the response to the problem by putting up signs."
+        ]
+      },
+      {
+        "id": "advanced-native-3193-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪一項最不符合按問題選擇對策的原則？",
+        "answers": [
+          "The microphone was too quiet, so we enlarged the print on the tickets."
+        ]
+      },
+      {
+        "id": "advanced-native-3193-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「有人投訴網上課堂，我們立即減價吧。」你只知道有投訴，還不知道原因，怎樣回應較周全？",
+        "answers": [
+          "Let's find out what's wrong first. Then we can match the solution to the problem."
+        ]
+      },
+      {
+        "id": "advanced-native-3193-v1-final",
+        "type": "open",
+        "prompt": "新情境：圖書館發現，部分讀者因看不清小字而放棄使用自助借書機，另一些讀者則看不懂操作次序。用一至兩句英文解釋如何分別用大字模式和圖解幫助他們。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3197",
+    "number": 2705,
+    "sourceNumber": 3197,
+    "titleZh": "溫暖與睿智",
+    "titleEn": "warmth and wisdom",
+    "kind": "自然英文 · Natural English",
+    "summary": "能分別以待人的細節和處事的判斷，支持對一個人的雙重讚賞。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3197",
+    "heading": "warmth and wisdom",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3197-v1-audio",
+        "type": "mc",
+        "prompt": "說話者欣賞老師哪兩方面的表現？",
+        "answers": [
+          "She made the student feel cared for and suggested a sensible pause."
+        ]
+      },
+      {
+        "id": "advanced-native-3197-v2-reply",
+        "type": "mc",
+        "prompt": "What will you miss about your old coach?",
+        "answers": [
+          "I'll miss the warmth and wisdom he brought to our team meetings.",
+          "I'll miss his stories about his first season.",
+          "I'll miss our early morning runs together.",
+          "I'll miss the way he remembered everyone's birthday."
+        ]
+      },
+      {
+        "id": "advanced-native-3197-v1-scene",
+        "type": "mc",
+        "prompt": "兩個孩子為玩具爭執。外婆先蹲下安慰兩人，再請他們一起訂輪流玩的規則。你想同時稱讚她體貼和處理得宜，哪句最合適？",
+        "answers": [
+          "She handled the argument with warmth and wisdom."
+        ]
+      },
+      {
+        "id": "advanced-native-3197-v1-contrast",
+        "type": "mc",
+        "prompt": "哪段描寫最不適合同時用來支持「體貼」和「明智」這兩方面的讚賞？",
+        "answers": [
+          "He greeted everyone with a friendly smile, then left before the discussion."
+        ]
+      },
+      {
+        "id": "advanced-native-3197-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你為甚麼要特別感謝導師？」導師在你失落時耐心聆聽，也提醒你接受工作前先核對合約。怎樣回應能同時交代兩點？",
+        "answers": [
+          "I valued her warmth and wisdom. She listened and reminded me to check the contract."
+        ]
+      },
+      {
+        "id": "advanced-native-3197-v1-final",
+        "type": "open",
+        "prompt": "新情境：你在義工中心犯錯，主管私下安慰你，並建議用核對表防止再犯。用一至兩句英文寫一張感謝卡，讚賞她這兩方面的表現。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0064-9bf46be31e25d974.mjs"
+  },
+  {
+    "id": "advanced-native-3212",
+    "number": 2706,
+    "sourceNumber": 3212,
+    "titleZh": "沉着掌舵的人",
+    "titleEn": "a steady hand on the wheel",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以具體的帶領行動讚賞掌舵者如何在不明朗時穩住團隊。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3212",
+    "heading": "a steady hand on the wheel",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3212-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼讚賞露絲？",
+        "answers": [
+          "She guided the team calmly through a sudden change."
+        ]
+      },
+      {
+        "id": "advanced-native-3212-v2-reply",
+        "type": "mc",
+        "prompt": "What kind of person do we need to lead the merger?",
+        "answers": [
+          "I'd choose someone who's good at explaining figures.",
+          "I'd like a leader who's willing to visit every branch.",
+          "We need a steady hand on the wheel while the teams adjust.",
+          "Someone who understands both companies would help."
+        ]
+      },
+      {
+        "id": "advanced-native-3212-v1-scene",
+        "type": "mc",
+        "prompt": "球會換班後，贊助突然減少。新主席冷靜地排出開支先後，保留青少年訓練，又每星期向家長交代進度。哪句最能讚賞他的領導表現？",
+        "answers": [
+          "He's been a steady hand on the wheel since taking over."
+        ]
+      },
+      {
+        "id": "advanced-native-3212-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個描述最不適合用來稱讚一位負責人能沉着掌舵？",
+        "answers": [
+          "She changed our priorities with every rumour and left us guessing."
+        ]
+      },
+      {
+        "id": "advanced-native-3212-v1-branch",
+        "type": "mc",
+        "prompt": "同事擔心部門搬遷會一片混亂。你記得黃經理上次搬遷時每日交代安排，遇到延誤也有後備方案。怎樣安慰同事而不保證萬無一失？",
+        "answers": [
+          "We had a steady hand on the wheel last time. Remember how she handled the delays?"
+        ]
+      },
+      {
+        "id": "advanced-native-3212-v1-final",
+        "type": "open",
+        "prompt": "新情境：暴雨打亂戶外市集的安排，統籌立即把攤位移到室內，逐一通知檔主。用一至兩句英文向義工讚賞統籌的領導表現，並舉出實例。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0065-47e03bfcf9f2a88b.mjs"
+  },
+  {
+    "id": "advanced-native-3225",
+    "number": 2707,
+    "sourceNumber": 3225,
+    "titleZh": "鼓起勇氣堅持立場",
+    "titleEn": "grow a backbone",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能描述自己由退讓到堅持的轉變，並判斷直接對別人說這句話會否傷人。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3225",
+    "heading": "grow a backbone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3225-v1-audio",
+        "type": "mc",
+        "prompt": "說話者上周末有甚麼轉變？",
+        "answers": [
+          "For once, the speaker put a personal need into words and said no."
+        ]
+      },
+      {
+        "id": "advanced-native-3225-v2-reply",
+        "type": "mc",
+        "prompt": "How did you get out of organising the whole party again?",
+        "answers": [
+          "We hired someone to handle the arrangements.",
+          "We decided to meet at a restaurant instead.",
+          "I grew a backbone and asked everyone to take a job.",
+          "My brother offered to organise it this year."
+        ]
+      },
+      {
+        "id": "advanced-native-3225-v1-scene",
+        "type": "mc",
+        "prompt": "你從前怕得罪人，鄰居每次叫你免費補習都答應。這次你平靜地說不能再做，想向好友自嘲一番。哪句最合適？",
+        "answers": [
+          "I finally grew a backbone and said I couldn't do it any more."
+        ]
+      },
+      {
+        "id": "advanced-native-3225-v1-contrast",
+        "type": "mc",
+        "prompt": "朋友第一次要向上司反映不公平的安排，正感到害怕。哪句最不適合用來溫和地鼓勵他？",
+        "answers": [
+          "Grow a backbone and just tell her."
+        ]
+      },
+      {
+        "id": "advanced-native-3225-v1-branch",
+        "type": "mc",
+        "prompt": "好友問：「你以前總讓隊友把過失推給你，這次怎樣？」你想用輕鬆自嘲的語氣，說明自己終於拿出紀錄澄清。哪句最貼切？",
+        "answers": [
+          "I finally grew a backbone and showed them the records."
+        ]
+      },
+      {
+        "id": "advanced-native-3225-v1-final",
+        "type": "open",
+        "prompt": "新情境：室友長期把所有碗碟留給你洗，你以往一直忍讓，昨晚終於提出輪流洗碗。用一至兩句英文向好友自嘲地說出這個轉變。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0065-47e03bfcf9f2a88b.mjs"
+  },
+  {
+    "id": "advanced-native-3241",
+    "number": 2708,
+    "sourceNumber": 3241,
+    "titleZh": "吃過苦頭才學懂",
+    "titleEn": "learn the hard way",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能說清楚自己碰過甚麼釘子，以及由此學懂了甚麼。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3241",
+    "heading": "learn the hard way",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3241-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣學懂妥善存放樂器的重要性？",
+        "answers": [
+          "Damage to the violin made the lesson clear."
+        ]
+      },
+      {
+        "id": "advanced-native-3241-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you always keep a spare copy of your work?",
+        "answers": [
+          "I lost a whole essay once. I learned the hard way.",
+          "My tutor asks for two copies of everything.",
+          "I like to compare the first draft with the final version.",
+          "The software saves a copy for me automatically."
+        ]
+      },
+      {
+        "id": "advanced-native-3241-v1-scene",
+        "type": "mc",
+        "prompt": "阿俊沒看退票條款，臨時不能出發才發現全費不退。此後每次買票他都先看清條款。哪句最能交代這個轉變？",
+        "answers": [
+          "He learned the hard way to check the refund policy."
+        ]
+      },
+      {
+        "id": "advanced-native-3241-v1-contrast",
+        "type": "mc",
+        "prompt": "哪位學員最不適合說自己吃過苦頭才學懂？",
+        "answers": [
+          "I followed the instructor's tip straight away and avoided the problem."
+        ]
+      },
+      {
+        "id": "advanced-native-3241-v1-branch",
+        "type": "mc",
+        "prompt": "朋友準備去露營，問你為甚麼帶防水袋。你上次遇雨後整袋衣服都濕透了。怎樣以自己的經歷友善地提醒他？",
+        "answers": [
+          "I learned the hard way. All my clothes got soaked last time, so take a bag if you can."
+        ]
+      },
+      {
+        "id": "advanced-native-3241-v1-final",
+        "type": "open",
+        "prompt": "新情境：你上星期走錯機場客運大樓，結果錯過了航班。用一至兩句英文向朋友說出這個教訓，以及現在出門前會先核對甚麼。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0065-47e03bfcf9f2a88b.mjs"
+  },
+  {
+    "id": "advanced-native-3248",
+    "number": 2709,
+    "sourceNumber": 3248,
+    "titleZh": "放下自我",
+    "titleEn": "put your ego aside",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出哪種個人考量妨礙判斷，並說明怎樣回到共同目標。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3248",
+    "heading": "put your ego aside",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3248-v1-audio",
+        "type": "mc",
+        "prompt": "說話者的判斷有甚麼改變？",
+        "answers": [
+          "Readability became more important than having a personal design chosen."
+        ]
+      },
+      {
+        "id": "advanced-native-3248-v2-reply",
+        "type": "mc",
+        "prompt": "How did you and your co-writer settle on an ending?",
+        "answers": [
+          "We asked a few readers to vote.",
+          "We tried reading both versions aloud.",
+          "We came up with a third ending together.",
+          "We put our egos aside and chose what worked best for the story."
+        ]
+      },
+      {
+        "id": "advanced-native-3248-v1-scene",
+        "type": "mc",
+        "prompt": "隊長很想在決賽主踢罰球，卻看了練習紀錄後，主動讓命中率最高的隊友上場。哪句最能解釋他的考慮？",
+        "answers": [
+          "He put his ego aside and gave the team its best chance."
+        ]
+      },
+      {
+        "id": "advanced-native-3248-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個做法最不符合放下自我、按事情本身作判斷的意思？",
+        "answers": [
+          "I rejected a useful idea because I couldn't bear to see my rival get the credit."
+        ]
+      },
+      {
+        "id": "advanced-native-3248-v1-branch",
+        "type": "mc",
+        "prompt": "兩位同事爭論誰該在簡報中先發言，時間愈來愈少。你也參與簡報，想把焦點帶回聽眾需要，怎樣說較合適？",
+        "answers": [
+          "Let's put our egos aside and start with the question the audience cares about."
+        ]
+      },
+      {
+        "id": "advanced-native-3248-v1-final",
+        "type": "open",
+        "prompt": "新情境：你策劃了一場義賣，原想親自主持，但另一位義工更熟悉參展的慈善機構。用一至兩句英文向朋友解釋為何你放下想出風頭的念頭，請她主持。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0065-47e03bfcf9f2a88b.mjs"
+  },
+  {
+    "id": "advanced-native-3255",
+    "number": 2710,
+    "sourceNumber": 3255,
+    "titleZh": "從反覆嘗試中學習",
+    "titleEn": "learn by trial and error",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以一次不成功的嘗試、隨後的調整和發現，說明學習過程。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3255",
+    "heading": "learn by trial and error",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3255-v1-audio",
+        "type": "mc",
+        "prompt": "小男孩怎樣找出令塔穩固的方法？",
+        "answers": [
+          "He changed the base and watched what happened each time."
+        ]
+      },
+      {
+        "id": "advanced-native-3255-v2-reply",
+        "type": "mc",
+        "prompt": "How did you work out the best spot for your desk?",
+        "answers": [
+          "I followed the advice of an interior designer.",
+          "I copied the layout in the flat next door.",
+          "I used a floor plan to see where it would fit.",
+          "I learned by trial and error. I moved it three times to avoid the glare."
+        ]
+      },
+      {
+        "id": "advanced-native-3255-v1-scene",
+        "type": "mc",
+        "prompt": "同學想讓紙飛機飛得遠。她每次都記下距離，再略改機翼角度，終於找到合適的摺法。哪句最能說明她的學習方法？",
+        "answers": [
+          "She learned by trial and error how to fold the wings."
+        ]
+      },
+      {
+        "id": "advanced-native-3255-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪個情況最不適合說是靠反覆嘗試學會一件事？",
+        "answers": [
+          "I followed the exact instructions and got it right on my first attempt."
+        ]
+      },
+      {
+        "id": "advanced-native-3255-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我的相片總是太暗，你怎樣學懂用這部相機？」你當初拍了很多測試照，每次只改一項設定。怎樣分享經驗最有幫助？",
+        "answers": [
+          "I learned by trial and error. Try changing one setting at a time and compare the shots."
+        ]
+      },
+      {
+        "id": "advanced-native-3255-v1-final",
+        "type": "open",
+        "prompt": "新情境：你第一次種香草時天天澆水，泥土總是太濕。試過不同間隔後，你發現隔天澆水較適合這盆香草。用一至兩句英文分享學習過程。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0066-94fb9aea6c8eafc4.mjs"
+  },
+  {
+    "id": "advanced-native-3294",
+    "number": 2711,
+    "sourceNumber": 3294,
+    "titleZh": "某事帶來的刺痛",
+    "titleEn": "the sting of something",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能分清事件和當下的感受，並說出哪次經歷引起那份刺痛。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3294",
+    "heading": "the sting of something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3294-v1-audio",
+        "type": "mc",
+        "prompt": "球員為甚麼在贏了比賽後仍提到那一球？",
+        "answers": [
+          "Missing such an easy chance had hurt, even though the team won."
+        ]
+      },
+      {
+        "id": "advanced-native-3294-v2-reply",
+        "type": "mc",
+        "prompt": "What do you remember about your first job interview?",
+        "answers": [
+          "I remember the sting of rejection when the letter came.",
+          "I remember getting there an hour early.",
+          "The manager asked me about my weekend job.",
+          "I was surprised by how informal it was."
+        ]
+      },
+      {
+        "id": "advanced-native-3294-v1-scene",
+        "type": "mc",
+        "prompt": "同學認同老師對文章的批評有道理，可是聽到自己最喜歡的一段被評為離題時，心裏還是一陣難受。哪句最貼切？",
+        "answers": [
+          "She felt the sting of criticism even though she knew it was fair."
+        ]
+      },
+      {
+        "id": "advanced-native-3294-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合用本課的說法形容內心受挫？",
+        "answers": [
+          "I came last, just as I expected, and it honestly didn't bother me."
+        ]
+      },
+      {
+        "id": "advanced-native-3294-v1-branch",
+        "type": "mc",
+        "prompt": "朋友的劇本沒有入圍，他說：「我知道評判很公正，但還是很難受。」你也曾落選，怎樣接話才體貼？",
+        "answers": [
+          "I know the sting of rejection. Would you like to talk about it?"
+        ]
+      },
+      {
+        "id": "advanced-native-3294-v1-final",
+        "type": "open",
+        "prompt": "新情境：你第一次參加校際辯論以一分之差落敗。多年後你已接受賽果，仍記得當時的難受。用一至兩句英文向學弟妹分享這兩種感受。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0066-94fb9aea6c8eafc4.mjs"
+  },
+  {
+    "id": "advanced-native-3300",
+    "number": 2712,
+    "sourceNumber": 3300,
+    "titleZh": "留意語意的細微差別",
+    "titleEn": "pay attention to nuance",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用具體的用詞或語氣差異，說明聽者為何會有不同理解。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3300",
+    "heading": "pay attention to nuance",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3300-v1-audio",
+        "type": "mc",
+        "prompt": "編輯改字時主要考慮了甚麼？",
+        "answers": [
+          "How the word would make readers feel about the reporter."
+        ]
+      },
+      {
+        "id": "advanced-native-3300-v2-reply",
+        "type": "mc",
+        "prompt": "What do you look for when you check subtitles for a comedy?",
+        "answers": [
+          "I pay attention to nuance so that gentle teasing doesn't sound cruel.",
+          "I check that each line stays on screen long enough to read.",
+          "I make sure the joke doesn't appear before the actor says it.",
+          "I look out for names that have been spelt two different ways."
+        ]
+      },
+      {
+        "id": "advanced-native-3300-v1-scene",
+        "type": "mc",
+        "prompt": "一封邀請函寫着「你一定要來」。阿朗擔心新同事會以為出席是硬性規定，便改成「很希望你能來」。哪句最能說明他改字的用意？",
+        "answers": [
+          "He paid attention to nuance so the invitation would sound warm without putting pressure on anyone."
+        ]
+      },
+      {
+        "id": "advanced-native-3300-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個做法顯示有人仔細檢查了文字，卻沒有留意語意或語氣的細微分別？",
+        "answers": [
+          "She fixed every spelling mistake but missed the sarcasm in the final line."
+        ]
+      },
+      {
+        "id": "advanced-native-3300-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「我想讚室友懂得節省，寫 stingy 好嗎？」你怎樣解釋選字會帶來的不同感受？",
+        "answers": [
+          "I'd pay attention to nuance here. 'Thrifty' sounds approving, but 'stingy' sounds critical."
+        ]
+      },
+      {
+        "id": "advanced-native-3300-v1-final",
+        "type": "open",
+        "prompt": "新情境：你和同事正為一間小咖啡店寫英文介紹。店主想突出溫馨的感覺，同事卻用了 cramped。用一至兩句英文提醒同事留意用詞，並解釋為何 cosy 較合適。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0066-94fb9aea6c8eafc4.mjs"
+  },
+  {
+    "id": "advanced-native-3302",
+    "number": 2713,
+    "sourceNumber": 3302,
+    "titleZh": "太被動，只顧事後應付",
+    "titleEn": "be too reactive",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出團隊為了應付眼前事情而忽略了哪項預防工作，並提出具體改善方法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3302",
+    "heading": "be too reactive",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3302-v1-audio",
+        "type": "mc",
+        "prompt": "說話者認為團隊最大的問題是甚麼？",
+        "answers": [
+          "It deals with complaints without preventing the same problem from recurring."
+        ]
+      },
+      {
+        "id": "advanced-native-3302-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you changing the way you plan your week?",
+        "answers": [
+          "I want to finish earlier on Fridays.",
+          "My teammates now work in different time zones.",
+          "I've become too reactive. Every new request takes over my day.",
+          "I'm starting an evening course next month."
+        ]
+      },
+      {
+        "id": "advanced-native-3302-v1-scene",
+        "type": "mc",
+        "prompt": "屋苑只在水管爆裂後才找人維修，三次水浸後仍沒有巡查計劃。哪句最能指出管理上的問題？",
+        "answers": [
+          "The maintenance plan is too reactive. It leaves no room for regular checks."
+        ]
+      },
+      {
+        "id": "advanced-native-3302-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個做法最不符合只顧應付眼前問題、忽略準備的描述？",
+        "answers": [
+          "We answer urgent calls and still set aside Friday mornings to prevent repeat faults."
+        ]
+      },
+      {
+        "id": "advanced-native-3302-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「我們這星期每天都忙着處理臨時訂單，連下星期的存貨都沒查。」怎樣提出有建設性的回應？",
+        "answers": [
+          "We're getting too reactive. Let's block out half an hour for a stock check today."
+        ]
+      },
+      {
+        "id": "advanced-native-3302-v1-final",
+        "type": "open",
+        "prompt": "新情境：校隊總是到比賽前夕才發現人手不足，每次都臨時找人頂替。用一至兩句英文提醒隊長這種做法的問題，並建議提早一星期確認人選。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0067-c18c8a4ee3d46a18.mjs"
+  },
+  {
+    "id": "advanced-native-3307",
+    "number": 2714,
+    "sourceNumber": 3307,
+    "titleZh": "把意願化為行動",
+    "titleEn": "turn intentions into action",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出計劃和實行之間的分別，舉出第一個具體行動而不誇大成效。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3307",
+    "heading": "turn intentions into action",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3307-v1-audio",
+        "type": "mc",
+        "prompt": "星期六跟之前幾個月有甚麼不同？",
+        "answers": [
+          "The neighbours finally did some of the cleaning themselves."
+        ]
+      },
+      {
+        "id": "advanced-native-3307-v2-reply",
+        "type": "mc",
+        "prompt": "What helped you start saving for the trip?",
+        "answers": [
+          "I started taking lunch to work instead of buying it.",
+          "Setting up my first transfer helped me turn my intentions into action.",
+          "My friend showed me how much the flights would cost.",
+          "I got a part-time job at a café."
+        ]
+      },
+      {
+        "id": "advanced-native-3307-v1-scene",
+        "type": "mc",
+        "prompt": "學生會一直想支援低年級同學。昨天兩名幹事第一次留下來，替三個學弟補習。哪句最能準確交代這一步？",
+        "answers": [
+          "The students turned their intentions into action by holding their first tutoring session."
+        ]
+      },
+      {
+        "id": "advanced-native-3307-v1-contrast",
+        "type": "mc",
+        "prompt": "大家都想捐書給社區中心。以下哪個情況最不適合說已經把捐書的意願付諸行動？",
+        "answers": [
+          "We keep saying that someone ought to donate a few books one day."
+        ]
+      },
+      {
+        "id": "advanced-native-3307-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我總說要探望老鄰居，今天終於上門陪她喝茶了，可是只坐了十分鐘。」怎樣肯定她踏出的一步，而不誇大？",
+        "answers": [
+          "You turned your intentions into action. Even a short visit counts."
+        ]
+      },
+      {
+        "id": "advanced-native-3307-v1-final",
+        "type": "open",
+        "prompt": "新情境：你一直想學游泳。這星期除了報名，你還上了第一課，正在練習浮水。用一至兩句英文向朋友說明自己怎樣開始實行計劃。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0067-c18c8a4ee3d46a18.mjs"
+  },
+  {
+    "id": "advanced-native-3333",
+    "number": 2715,
+    "sourceNumber": 3333,
+    "titleZh": "對事情有更清晰的了解",
+    "titleEn": "get a clearer picture of something",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能說出甚麼資料令哪一方面更清晰，並為尚未解決的部分保留空間。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3333",
+    "heading": "get a clearer picture of something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3333-v1-audio",
+        "type": "mc",
+        "prompt": "整理資料後，說話者有甚麼進展？",
+        "answers": [
+          "The monthly costs are easier to compare, although the choice is still open."
+        ]
+      },
+      {
+        "id": "advanced-native-3333-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you spend a morning with the night shift?",
+        "answers": [
+          "I wanted to get a clearer picture of what happens at handover.",
+          "I was covering for a colleague who was off sick.",
+          "We had a training session before they went home.",
+          "I needed their help to move some equipment."
+        ]
+      },
+      {
+        "id": "advanced-native-3333-v1-scene",
+        "type": "mc",
+        "prompt": "活動報名人數下跌，負責人原先只知道總數。查看分齡資料後，她發現主要是青少年報名減少，仍未查明原因。哪句最準確？",
+        "answers": [
+          "She got a clearer picture of which age group accounted for the fall."
+        ]
+      },
+      {
+        "id": "advanced-native-3333-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合說資料令你對情況有了更清晰的了解？",
+        "answers": [
+          "I received five copies of the same vague note and was just as puzzled as before."
+        ]
+      },
+      {
+        "id": "advanced-native-3333-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「看了顧客留言，現在能肯定大家都想延長營業時間嗎？」你發現晚間需求較大，但只有二十人回覆。怎樣謹慎回應？",
+        "answers": [
+          "We've got a clearer picture of evening demand, but we'd need more replies to speak for everyone."
+        ]
+      },
+      {
+        "id": "advanced-native-3333-v1-final",
+        "type": "open",
+        "prompt": "新情境：一家人正計劃旅行。你把火車和巴士的時間都寫下來，現在較清楚每條路線要花多久，但還不知道票價。用一至兩句英文向家人交代進展。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0067-c18c8a4ee3d46a18.mjs"
+  },
+  {
+    "id": "advanced-native-3335",
+    "number": 2716,
+    "sourceNumber": 3335,
+    "titleZh": "實現某個目標的藍圖",
+    "titleEn": "a blueprint for something",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能說明藍圖要達到的目標和具體安排，分清規劃、願望與保證。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3335",
+    "heading": "a blueprint for something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3335-v1-audio",
+        "type": "mc",
+        "prompt": "姐姐為甚麼感到較安心？",
+        "answers": [
+          "She had a practical plan for several parts of her new life."
+        ]
+      },
+      {
+        "id": "advanced-native-3335-v2-reply",
+        "type": "mc",
+        "prompt": "What did your team take away from the visit to the community kitchen?",
+        "answers": [
+          "We realised we'd need a bigger fridge.",
+          "We came home with a list of local suppliers.",
+          "Their rota gave us a blueprint for running our own kitchen.",
+          "We met two cooks who offered to train us."
+        ]
+      },
+      {
+        "id": "advanced-native-3335-v1-scene",
+        "type": "mc",
+        "prompt": "校方希望減少浪費。學生提交了一份文件，列出各班職責、每周收集時間和每月統計方法。哪句最能形容這份文件？",
+        "answers": [
+          "It provides a blueprint for reducing waste at school."
+        ]
+      },
+      {
+        "id": "advanced-native-3335-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪一項最不適合稱為改善社區交通的藍圖？",
+        "answers": [
+          "A poster says only that everyone deserves a better journey."
+        ]
+      },
+      {
+        "id": "advanced-native-3335-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「另一間分店的培訓安排很成功，照搬過來就一定有效吧？」你知道兩店人手不同，怎樣回應最恰當？",
+        "answers": [
+          "It could be a blueprint for our training, but we'll need to adapt it to our staffing levels."
+        ]
+      },
+      {
+        "id": "advanced-native-3335-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們要成立社區合唱團，一位朋友已列出招募方法、每周排練時間和場地預算。用一至兩句英文解釋為何這份文件有助籌辦。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0067-c18c8a4ee3d46a18.mjs"
+  },
+  {
+    "id": "advanced-native-3372",
+    "number": 2717,
+    "sourceNumber": 3372,
+    "titleZh": "被光鮮的一面迷住",
+    "titleEn": "be dazzled by the glamour of something",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能具體說出吸引人的表象，以及當時可能沒想到的實際工作。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3372",
+    "heading": "be dazzled by the glamour of something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3372-v1-audio",
+        "type": "mc",
+        "prompt": "說話者回想當初對這份工作的印象，發現自己忽略了甚麼？",
+        "answers": [
+          "The amount of routine work involved."
+        ]
+      },
+      {
+        "id": "advanced-native-3372-v2-reply",
+        "type": "mc",
+        "prompt": "What first made you want to work in television?",
+        "answers": [
+          "I used to help out in the school studio and loved mixing sound.",
+          "My aunt took me to see how an editor puts a story together.",
+          "I liked the idea of interviewing people I'd never otherwise meet.",
+          "I was dazzled by the glamour of live shows. I barely gave the night shifts a thought."
+        ]
+      },
+      {
+        "id": "advanced-native-3372-v1-scene",
+        "type": "mc",
+        "prompt": "阿明只顧想像駕駛遊艇出席派對的風光，報了船員課程才發現每天清潔甲板也要花很多時間。哪句最貼切？",
+        "answers": [
+          "He was dazzled by the glamour of life on a yacht."
+        ]
+      },
+      {
+        "id": "advanced-native-3372-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只表示欣賞舞台的魅力，並清楚顯示當事人一直了解工作實況？",
+        "answers": [
+          "I loved the excitement of opening night and knew from experience how hard rehearsals could be."
+        ]
+      },
+      {
+        "id": "advanced-native-3372-v1-branch",
+        "type": "mc",
+        "prompt": "妹妹說：「旅遊節目主持人整天住靚酒店，我也要入行！」你想提醒她先了解工作，又不打擊她的興趣。怎樣接話？",
+        "answers": [
+          "It's easy to be dazzled by the glamour of travel shows. Why not ask a presenter what a filming day is like?"
+        ]
+      },
+      {
+        "id": "advanced-native-3372-v1-final",
+        "type": "open",
+        "prompt": "新情境：當年你看見名廚上封面便想開餐廳，沒想到自己要清早去街市買餸。用一至兩句英文向學弟妹說說你當時的想法和忽略的實況。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0068-7fb7016a97ea2506.mjs"
+  },
+  {
+    "id": "advanced-native-3383",
+    "number": 2718,
+    "sourceNumber": 3383,
+    "titleZh": "一座城市靠某種支援維持運作",
+    "titleEn": "a city runs on something",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用一個具體例子，說清哪項支援令城市日常生活得以運作。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3383",
+    "heading": "a city runs on something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3383-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼提到頭班列車的時間？",
+        "answers": [
+          "Some workers need to cross town before rail services begin."
+        ]
+      },
+      {
+        "id": "advanced-native-3383-v2-reply",
+        "type": "mc",
+        "prompt": "What do you notice about living here now that you work in a bakery?",
+        "answers": [
+          "It's much easier to find a seat on the bus before sunrise.",
+          "The city runs on early deliveries. We need flour before most people wake up.",
+          "There's a surprising amount of traffic at five in the morning.",
+          "I see the same taxi drivers coming in for breakfast every day."
+        ]
+      },
+      {
+        "id": "advanced-native-3383-v1-scene",
+        "type": "mc",
+        "prompt": "居民說，如果沒有人在凌晨收走垃圾，街市檔販早上便無法開檔。他想點出一項市民很少留意的必要服務。哪句最貼切？",
+        "answers": [
+          "Our city runs on the work of its overnight refuse crews."
+        ]
+      },
+      {
+        "id": "advanced-native-3383-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只交代市政車輛的動力來源，沒有借機器運作來形容城市生活？",
+        "answers": [
+          "The city's new vans run on electricity."
+        ]
+      },
+      {
+        "id": "advanced-native-3383-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「大家把單車鎖好就繼續上班，沒人看管也沒問題。」你想從他的觀察帶出人與人之間的信任。怎樣接話？",
+        "answers": [
+          "In a way, the city runs on trust. We count on strangers to leave our bikes alone."
+        ]
+      },
+      {
+        "id": "advanced-native-3383-v1-final",
+        "type": "open",
+        "prompt": "新情境：清晨渡輪把離島的護士和教師送到市區，讓診所和學校能準時開門。用一至兩句英文向來訪的學生介紹這項服務對城市的重要性。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0068-7fb7016a97ea2506.mjs"
+  },
+  {
+    "id": "advanced-native-3389",
+    "number": 2719,
+    "sourceNumber": 3389,
+    "titleZh": "認同並嚮往某種生活方式",
+    "titleEn": "buy into a lifestyle",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能分清產品的實際用途和令人嚮往的生活形象。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3389",
+    "heading": "buy into a lifestyle",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3389-v1-audio",
+        "type": "mc",
+        "prompt": "廣告最吸引說話者的是甚麼？",
+        "answers": [
+          "The thought of starting the day at a leisurely pace."
+        ]
+      },
+      {
+        "id": "advanced-native-3389-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you end up choosing that surf brand?",
+        "answers": [
+          "The fabric felt softer than anything else I tried on.",
+          "My cousin had a discount code that was about to expire.",
+          "I liked the cut of the jacket, especially around the shoulders.",
+          "I bought into the lifestyle they were selling. I wanted my weekends to look like that."
+        ]
+      },
+      {
+        "id": "advanced-native-3389-v1-scene",
+        "type": "mc",
+        "prompt": "阿健從來不露營，卻很嚮往廣告中隨時可以背起行囊出發的自由，於是買了那款背囊。哪句最能解釋這個決定？",
+        "answers": [
+          "He bought into the lifestyle the backpack represented."
+        ]
+      },
+      {
+        "id": "advanced-native-3389-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最清楚說明買了商品，卻沒有接受品牌推銷的生活理念？",
+        "answers": [
+          "I bought the running shoes for the arch support. The whole fitness culture leaves me cold."
+        ]
+      },
+      {
+        "id": "advanced-native-3389-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「這個牌子的餐具跟普通的差不多，為甚麼我還是想要一套？我很喜歡相片裏一家人圍着長桌吃飯的感覺。」你怎樣回應她的心情？",
+        "answers": [
+          "Maybe you're buying into the lifestyle in the photos. You'd love to have everyone round for dinner."
+        ]
+      },
+      {
+        "id": "advanced-native-3389-v1-final",
+        "type": "open",
+        "prompt": "新情境：你已經有一部好用的相機，卻被新廣告裏四處旅行的攝影師吸引。用一至兩句英文向朋友解釋，新相機令你心動的真正原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0068-7fb7016a97ea2506.mjs"
+  },
+  {
+    "id": "advanced-native-3416",
+    "number": 2720,
+    "sourceNumber": 3416,
+    "titleZh": "一張錯綜相連的關係網",
+    "titleEn": "a web of connections",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用兩三項交叉的聯繫，解釋一個網絡怎樣組成。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3416",
+    "heading": "a web of connections",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3416-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼把這幾間店比作一張網？",
+        "answers": [
+          "Their arrangements overlap in several ways."
+        ]
+      },
+      {
+        "id": "advanced-native-3416-v2-reply",
+        "type": "mc",
+        "prompt": "How did you find a venue for the benefit concert so quickly?",
+        "answers": [
+          "We drew on a web of contacts among local choirs and theatre groups.",
+          "A nearby school had a cancellation and offered us its hall.",
+          "The organiser had booked the same hall for a wedding last year.",
+          "We searched the council's list of venues with weekend vacancies."
+        ]
+      },
+      {
+        "id": "advanced-native-3416-v1-scene",
+        "type": "mc",
+        "prompt": "幾家小廠各自向不同農戶買原料，有些農戶同時供貨給幾家廠，小廠之間還會互借貨車。哪句最能概括這些關係？",
+        "answers": [
+          "The factories and farms are linked by a web of relationships."
+        ]
+      },
+      {
+        "id": "advanced-native-3416-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只交代一連串先後步驟，沒有提供交叉聯繫的證據？",
+        "answers": [
+          "The form goes from the clerk to the manager and then to the archive."
+        ]
+      },
+      {
+        "id": "advanced-native-3416-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「我們有十個零件供應商，怎會同時缺貨？」你知道幾家共用同一家鑄造廠，另外幾家互相分判訂單。怎樣接話？",
+        "answers": [
+          "There's a whole web of suppliers here. Some use the same foundry and others pass orders to each other."
+        ]
+      },
+      {
+        "id": "advanced-native-3416-v1-final",
+        "type": "open",
+        "prompt": "新情境：三間圖書館共用流動書車，互借館藏，還有義工同時在幾間館服務。用一至兩句英文向區議員介紹它們之間的合作關係。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0069-a9d723db6a2cf17b.mjs"
+  },
+  {
+    "id": "advanced-native-3422",
+    "number": 2721,
+    "sourceNumber": 3422,
+    "titleZh": "岌岌可危",
+    "titleEn": "hang by a thread",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能交代有甚麼快要保不住，以及僅餘的轉機在哪裏。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3422",
+    "heading": "hang by a thread",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3422-v1-audio",
+        "type": "mc",
+        "prompt": "兩間工場面對的共同處境是甚麼？",
+        "answers": [
+          "Both may have to close if one contract falls through."
+        ]
+      },
+      {
+        "id": "advanced-native-3422-v2-reply",
+        "type": "mc",
+        "prompt": "Any news about the plan to save the old cinema?",
+        "answers": [
+          "The architect sent us a revised estimate this morning.",
+          "It's hanging by a thread. We need one last donation by noon.",
+          "The owner has agreed to give us another month to raise funds.",
+          "We've just secured enough money to sign the lease."
+        ]
+      },
+      {
+        "id": "advanced-native-3422-v1-scene",
+        "type": "mc",
+        "prompt": "球隊在淘汰邊緣，餘下一分鐘，必須再入一球才有機會晉級。哪句最貼切？",
+        "answers": [
+          "Their hopes of qualifying are hanging by a thread."
+        ]
+      },
+      {
+        "id": "advanced-native-3422-v1-contrast",
+        "type": "mc",
+        "prompt": "哪種情況用 hang by a thread 形容整項活動的前途會明顯誇大？",
+        "answers": [
+          "One banner is late, but the venue, funding and performers are all confirmed."
+        ]
+      },
+      {
+        "id": "advanced-native-3422-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「買家今晚前收不到樣辦就會退出。最後一班速遞車剛好還沒走。」你怎樣說出交易的危急程度並立即行動？",
+        "answers": [
+          "The deal is hanging by a thread. I'll take the sample down to the driver now."
+        ]
+      },
+      {
+        "id": "advanced-native-3422-v1-final",
+        "type": "open",
+        "prompt": "新情境：兩間劇團共用的排練室即將收回。若今晚找不到新場地，兩齣首演都要取消。用一至兩句英文向劇團成員說明情況。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0069-a9d723db6a2cf17b.mjs"
+  },
+  {
+    "id": "advanced-native-3425",
+    "number": 2722,
+    "sourceNumber": 3425,
+    "titleZh": "把利潤看得比人的福祉更重要",
+    "titleEn": "put profits before people",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據金錢利益和具體的人身影響，判斷這句批評是否有理據。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3425",
+    "heading": "put profits before people",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3425-v1-audio",
+        "type": "mc",
+        "prompt": "工會批評管理層作了哪個取捨？",
+        "answers": [
+          "It saved on staffing costs at the expense of workers' rest."
+        ]
+      },
+      {
+        "id": "advanced-native-3425-v2-reply",
+        "type": "mc",
+        "prompt": "Why are residents objecting to the new bus timetable?",
+        "answers": [
+          "They say the operator is putting profits before people by cutting the last bus home.",
+          "The new times clash with the end of the school day.",
+          "They were promised a public meeting before any changes were made.",
+          "The connection with the ferry now takes an extra half hour."
+        ]
+      },
+      {
+        "id": "advanced-native-3425-v1-scene",
+        "type": "mc",
+        "prompt": "工廠管理層知道隔音設備損壞，員工長時間受噪音滋擾，卻明言要保住今季的利潤，所以拒絕維修。工會可以怎樣概括這個決定？",
+        "answers": [
+          "Management has put profits before people."
+        ]
+      },
+      {
+        "id": "advanced-native-3425-v1-contrast",
+        "type": "mc",
+        "prompt": "單憑哪項資料，最不足以斷言一間公司 puts profits before people？",
+        "answers": [
+          "Profits rose after the factory reduced waste and kept all staff benefits."
+        ]
+      },
+      {
+        "id": "advanced-native-3425-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「這間診所加價，肯定只顧賺錢！」你只知道診所增聘了護士，還未了解加價原因。怎樣審慎回應？",
+        "answers": [
+          "I'd want to know what the increase pays for before saying they're putting profits before people."
+        ]
+      },
+      {
+        "id": "advanced-native-3425-v1-final",
+        "type": "open",
+        "prompt": "新情境：公司為了提高利潤，取消夜班員工的接送車，明知他們下班時已沒有公共交通。用一至兩句英文替員工代表寫一段有根據的批評。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0069-a9d723db6a2cf17b.mjs"
+  },
+  {
+    "id": "advanced-native-3426",
+    "number": 2723,
+    "sourceNumber": 3426,
+    "titleZh": "拉近兩個群體之間的關係",
+    "titleEn": "bring two groups closer together",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用前後對比說明兩個群體的關係如何變得密切。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3426",
+    "heading": "bring two groups closer together",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3426-v1-audio",
+        "type": "mc",
+        "prompt": "甚麼變化最能支持說話者的看法？",
+        "answers": [
+          "Traders now do business with each other more regularly."
+        ]
+      },
+      {
+        "id": "advanced-native-3426-v2-reply",
+        "type": "mc",
+        "prompt": "How has sharing a kitchen affected the two catering teams?",
+        "answers": [
+          "They start work half an hour earlier to get the deliveries sorted.",
+          "It's brought the teams closer together. They swap recipes and cover each other's shifts now.",
+          "They have to take turns using the big oven on Fridays.",
+          "Both teams have spent less on equipment this year."
+        ]
+      },
+      {
+        "id": "advanced-native-3426-v1-scene",
+        "type": "mc",
+        "prompt": "兩個漁村早已有往來。定期渡輪開通後，村民由一年互訪一次變成每月一起辦市集。哪句最貼切？",
+        "answers": [
+          "The ferry has brought the two villages closer together."
+        ]
+      },
+      {
+        "id": "advanced-native-3426-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的 closer together 明確指實際距離縮短，沒有說人際關係變好？",
+        "answers": [
+          "We pushed the chairs closer together to make room for a pram."
+        ]
+      },
+      {
+        "id": "advanced-native-3426-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「兩個辦事處還是相隔很遠，視像會議有甚麼用？」兩地同事以前只在年會說話，現在每星期一起處理客戶查詢。你怎樣回應？",
+        "answers": [
+          "It's brought us closer together. We used to talk once a year, and now we solve problems every week."
+        ]
+      },
+      {
+        "id": "advanced-native-3426-v1-final",
+        "type": "open",
+        "prompt": "新情境：兩間學校以前只在運動會碰面，合辦校報後，學生每星期都一起編稿。用一至兩句英文在周年報告交代兩校關係的變化。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0069-a9d723db6a2cf17b.mjs"
+  },
+  {
+    "id": "advanced-native-3427",
+    "number": 2724,
+    "sourceNumber": 3427,
+    "titleZh": "緊密交織，互相牽連",
+    "titleEn": "closely intertwined",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能追溯一方的變化怎樣影響另一方，解釋兩者為何難以分開看。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3427",
+    "heading": "closely intertwined",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3427-v1-audio",
+        "type": "mc",
+        "prompt": "說話者用車座廠的例子說明甚麼？",
+        "answers": [
+          "A drop in production in one place affected work in the other."
+        ]
+      },
+      {
+        "id": "advanced-native-3427-v2-reply",
+        "type": "mc",
+        "prompt": "Why are the hotel owners following the ferry talks so closely?",
+        "answers": [
+          "They want to know when to update the travel advice on their websites.",
+          "Some of them are considering a joint ticket deal with the operator.",
+          "Tourism here is closely intertwined with the ferry service. Fewer sailings mean fewer overnight guests.",
+          "A few of them have been asked to speak at the next meeting."
+        ]
+      },
+      {
+        "id": "advanced-native-3427-v1-scene",
+        "type": "mc",
+        "prompt": "山村裏種茶的家庭也辦採茶團，茶葉失收，賣茶和接待旅客的收入都會下跌。哪句最能概括？",
+        "answers": [
+          "Farming and tourism are closely intertwined in the village."
+        ]
+      },
+      {
+        "id": "advanced-native-3427-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只指出時間上巧合，沒有證據顯示兩件事互相牽連？",
+        "answers": [
+          "The pool and the bookshop happened to open on the same Friday."
+        ]
+      },
+      {
+        "id": "advanced-native-3427-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你寫祖父的生平，為甚麼花這麼多篇幅寫船廠？」祖父在那裏學師、認識祖母，又住在員工宿舍。怎樣回應最貼切？",
+        "answers": [
+          "His life was closely intertwined with the shipyard. He trained there, met Gran there and lived in staff quarters."
+        ]
+      },
+      {
+        "id": "advanced-native-3427-v1-final",
+        "type": "open",
+        "prompt": "新情境：海邊小鎮的餐廳向漁民買魚，遊客又為了新鮮海產而來。漁船停航時，食肆的訂座也減少。用一至兩句英文向讀者解釋這裏的漁業與餐飲業有何關係。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0069-a9d723db6a2cf17b.mjs"
+  },
+  {
+    "id": "advanced-native-3439",
+    "number": 2725,
+    "sourceNumber": 3439,
+    "titleZh": "填飽肚子",
+    "titleEn": "fill your stomach",
+    "kind": "自然英文 · Natural English",
+    "summary": "能分辨食物的分量和其他評價，按用餐人數選對單複數。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3439",
+    "heading": "fill your stomach",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3439-v1-audio",
+        "type": "mc",
+        "prompt": "說話者肯定了麵包的哪一點？",
+        "answers": [
+          "Two rolls were enough for a meal."
+        ]
+      },
+      {
+        "id": "advanced-native-3439-v2-reply",
+        "type": "mc",
+        "prompt": "What were you looking for when you stopped at the market?",
+        "answers": [
+          "A bag of fresh herbs for tonight's soup.",
+          "A quiet stall where I could sit down with a cup of tea.",
+          "The dumplings my sister keeps telling me about.",
+          "Just something cheap to fill my stomach before work."
+        ]
+      },
+      {
+        "id": "advanced-native-3439-v1-scene",
+        "type": "mc",
+        "prompt": "兩個行山客帶的食物很簡單，沒有甚麼選擇，但吃完都說飽了。要用他們自己的口吻，哪句最貼切？",
+        "answers": [
+          "We filled our stomachs with rice balls and bananas."
+        ]
+      },
+      {
+        "id": "advanced-native-3439-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句表示只暫時減輕飢餓感，仍然沒有吃飽？",
+        "answers": [
+          "A few nuts took the edge off my hunger, but I still needed lunch."
+        ]
+      },
+      {
+        "id": "advanced-native-3439-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「昨晚的自助餐值得為美食再去嗎？」你覺得分量足夠，味道卻很平淡。怎樣回答？",
+        "answers": [
+          "It filled my stomach, but I wouldn't go back for the food."
+        ]
+      },
+      {
+        "id": "advanced-native-3439-v1-final",
+        "type": "open",
+        "prompt": "新情境：你和朋友在夜市只剩一點零錢，兩人合買一大塊蔥油餅，簡單卻都能吃飽。用一至兩句英文寫一則旅行日記。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0069-a9d723db6a2cf17b.mjs"
+  },
+  {
+    "id": "advanced-native-3440",
+    "number": 2726,
+    "sourceNumber": 3440,
+    "titleZh": "暫時從日常生活中抽離",
+    "titleEn": "a brief escape from the daily routine",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出哪項活動帶來片刻放鬆，以及暫時放下了甚麼。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3440",
+    "heading": "a brief escape from the daily routine",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3440-v1-audio",
+        "type": "mc",
+        "prompt": "星期五那盤棋對爸爸有甚麼特別意義？",
+        "answers": [
+          "It gives him a little time away from thoughts of work."
+        ]
+      },
+      {
+        "id": "advanced-native-3440-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you always take your lunch up to the roof?",
+        "answers": [
+          "I like watching the ferries come in while I eat.",
+          "It's a brief escape from the noise of the office.",
+          "That's where the rest of my team usually eats.",
+          "It's the only place in the building with tables in the sun."
+        ]
+      },
+      {
+        "id": "advanced-native-3440-v1-scene",
+        "type": "mc",
+        "prompt": "照顧初生嬰兒的媽媽每天趁孩子午睡畫十分鐘水彩，這段時間她可以暫時放下餵奶和換片的事。哪句最合適？",
+        "answers": [
+          "Painting offers her a brief escape from the routine of childcare."
+        ]
+      },
+      {
+        "id": "advanced-native-3440-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一句的 escape 是從真實危險中脫身？",
+        "answers": [
+          "The crew described their narrow escape from the sinking boat."
+        ]
+      },
+      {
+        "id": "advanced-native-3440-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「今晚還要改卷，出去喝二十分鐘茶有甚麼用？」你想邀他休息一會兒，然後繼續工作。怎樣接話？",
+        "answers": [
+          "It'll give us a brief escape from the marking. We can finish the last pile when we get back."
+        ]
+      },
+      {
+        "id": "advanced-native-3440-v1-final",
+        "type": "open",
+        "prompt": "新情境：裝修期間家裏很嘈吵。你每天下午去附近圖書館看半小時雜誌，然後回家。用一至兩句英文向鄰居解釋這半小時對你的意義。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0069-a9d723db6a2cf17b.mjs"
+  },
+  {
+    "id": "advanced-native-3459",
+    "number": 2727,
+    "sourceNumber": 3459,
+    "titleZh": "在某個範圍的一端",
+    "titleEn": "at one end of the spectrum",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以同一標準比較範圍兩端的例子，並保留中間的可能性。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3459",
+    "heading": "at one end of the spectrum",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3459-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼同時提到牀位和套房？",
+        "answers": [
+          "To illustrate how widely accommodation prices vary."
+        ]
+      },
+      {
+        "id": "advanced-native-3459-v2-reply",
+        "type": "mc",
+        "prompt": "How much time do the volunteering roles take up?",
+        "answers": [
+          "The training takes a day and the first shift lasts four hours.",
+          "At one end of the spectrum there's a single afternoon. At the other, it's three days a week.",
+          "I spend about two hours a week answering calls.",
+          "Most shifts last a morning, including a short break."
+        ]
+      },
+      {
+        "id": "advanced-native-3459-v1-scene",
+        "type": "mc",
+        "prompt": "會場提供由每人三十元的茶點至每人八百元的宴席，中間還有幾款套餐。哪句最適合用來介紹收費幅度？",
+        "answers": [
+          "At one end of the spectrum are light refreshments at thirty dollars a head. At the other are banquets at eight hundred."
+        ]
+      },
+      {
+        "id": "advanced-native-3459-v1-contrast",
+        "type": "mc",
+        "prompt": "你要比較跑步課程對學員經驗的要求。哪組例子從頭到尾都用同一標準？",
+        "answers": [
+          "At one end of the spectrum are complete beginners. At the other are experienced marathon runners."
+        ]
+      },
+      {
+        "id": "advanced-native-3459-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「我只看到一對一學費每小時九百元，學琴一定負擔不起。」你知道小組班每小時只要八十元。怎樣幫他看清差距？",
+        "answers": [
+          "Private tuition is at one end of the price spectrum. At the other, group lessons cost just eighty dollars an hour."
+        ]
+      },
+      {
+        "id": "advanced-native-3459-v1-final",
+        "type": "open",
+        "prompt": "新情境：一個藝術節既有免費的街頭演出，也有票價一千元的晚會，另設多種中價節目。用一至兩句英文向旅客介紹票價幅度。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0070-f14d29b98496b979.mjs"
+  },
+  {
+    "id": "advanced-native-3464",
+    "number": 2728,
+    "sourceNumber": 3464,
+    "titleZh": "覺得自己能作主",
+    "titleEn": "a sense of control",
+    "kind": "自然英文 · Natural English",
+    "summary": "能具體說出哪個選擇使人感到能作主，並交代仍然無法改變的事。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3464",
+    "heading": "a sense of control",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3464-v1-audio",
+        "type": "mc",
+        "prompt": "選好後備路線後，說話者有甚麼感受？",
+        "answers": [
+          "I felt I had a say in how to handle the delay."
+        ]
+      },
+      {
+        "id": "advanced-native-3464-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you like choosing which piece to practise first in your piano lesson?",
+        "answers": [
+          "I can start with something easy to warm up my fingers.",
+          "I like to tackle the hardest piece while I'm fresh.",
+          "I can ask about the passage that gave me trouble at home.",
+          "It gives me a sense of control over my own learning."
+        ]
+      },
+      {
+        "id": "advanced-native-3464-v1-scene",
+        "type": "mc",
+        "prompt": "小晴搬進宿舍，不能選室友，但可以自己安排床邊的空間。她說：「至少這一角由我作主。」哪句最貼切？",
+        "answers": [
+          "Arranging her corner gave her a sense of control."
+        ]
+      },
+      {
+        "id": "advanced-native-3464-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子顯示一個人雖然有決定權，卻沒有 a sense of control？",
+        "answers": [
+          "I have the final say, but I feel helpless whenever the plans change."
+        ]
+      },
+      {
+        "id": "advanced-native-3464-v1-branch",
+        "type": "mc",
+        "prompt": "弟弟說：「轉校的事已經定了，人人都替我作決定。」你想讓他參與新安排，又不想作出做不到的承諾。怎樣回應較好？",
+        "answers": [
+          "Would choosing your own after-school activities give you a sense of control?"
+        ]
+      },
+      {
+        "id": "advanced-native-3464-v1-final",
+        "type": "open",
+        "prompt": "新情境：戶外電影會當晚可能下雨。你無法改變天氣，但已預訂室內場地作後備。用一至兩句英文告訴拍檔，這項安排如何改變你對籌辦活動的感受。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0070-f14d29b98496b979.mjs"
+  },
+  {
+    "id": "advanced-native-3465",
+    "number": 2729,
+    "sourceNumber": 3465,
+    "titleZh": "放慢節奏",
+    "titleEn": "slow the pace",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用具體安排交代甚麼令原本匆忙的步調變得從容。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3465",
+    "heading": "slow the pace",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3465-v1-audio",
+        "type": "mc",
+        "prompt": "說話者喜歡親手包餃子的甚麼效果？",
+        "answers": [
+          "It makes the morning feel less hurried."
+        ]
+      },
+      {
+        "id": "advanced-native-3465-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you leave a gap between the two workshops?",
+        "answers": [
+          "I wanted to slow the pace of the afternoon so people could chat between sessions.",
+          "The second speaker won't arrive until three.",
+          "We need to move the tables into the next room.",
+          "The technicians asked for time to test the microphones."
+        ]
+      },
+      {
+        "id": "advanced-native-3465-v1-scene",
+        "type": "mc",
+        "prompt": "導賞員沿途仍介紹同樣的六幢舊樓，卻在每個站多留幾分鐘，讓大家細看雕花。哪句最貼切？",
+        "answers": [
+          "The guide slowed the pace of the walk so we could take in the details."
+        ]
+      },
+      {
+        "id": "advanced-native-3465-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只表示開始時間推遲，活動進行時的節奏沒有放慢？",
+        "answers": [
+          "The class started late but moved just as quickly as usual."
+        ]
+      },
+      {
+        "id": "advanced-native-3465-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「晚飯每道菜接着上，大家還未說上兩句就到甜品了。」你想保留所有菜式，又讓大家在席間有時間聊天，怎樣建議？",
+        "answers": [
+          "Let's slow the pace of the evening by asking for a little time between courses."
+        ]
+      },
+      {
+        "id": "advanced-native-3465-v1-final",
+        "type": "open",
+        "prompt": "新情境：以往你們的會議總是一項議題接着一項，現在主席每討論完一項就留兩分鐘讓大家寫筆記。用一至兩句英文交代這個改動帶來的效果。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0070-f14d29b98496b979.mjs"
+  },
+  {
+    "id": "advanced-native-3474",
+    "number": 2730,
+    "sourceNumber": 3474,
+    "titleZh": "刻意讓人眼前一亮",
+    "titleEn": "designed to impress",
+    "kind": "自然英文 · Natural English",
+    "summary": "能分辨刻意營造的效果與觀眾的實際反應。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3474",
+    "heading": "designed to impress",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3474-v1-audio",
+        "type": "mc",
+        "prompt": "說話者指出玻璃升降機的設計有甚麼目的？",
+        "answers": [
+          "The hotel wanted guests to admire the view on the way up."
+        ]
+      },
+      {
+        "id": "advanced-native-3474-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you open the concert with all three choirs singing together?",
+        "answers": [
+          "The opening was designed to impress the audience with the sheer power of all those voices.",
+          "We wanted the youngest singers to feel supported by the older ones.",
+          "That was the only piece all three groups knew by heart.",
+          "One choir had to leave early to catch the last ferry."
+        ]
+      },
+      {
+        "id": "advanced-native-3474-v1-scene",
+        "type": "mc",
+        "prompt": "建築師的筆記寫着：「我要讓來賓一踏進大堂，就為那道懸空樓梯驚嘆。」大樓尚未開放。現時可以肯定甚麼？",
+        "answers": [
+          "The staircase was designed to impress visitors."
+        ]
+      },
+      {
+        "id": "advanced-native-3474-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子雖然令人讚嘆，卻沒有足夠證據說它是 designed to impress？",
+        "answers": [
+          "An unexpected frost left patterns on the windows that everyone admired."
+        ]
+      },
+      {
+        "id": "advanced-native-3474-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「我們特意用立體模型向投資者展示新車站，想讓他們眼前一亮。他們散會時一句評語也沒有。報告該怎樣寫？」哪個回應最準確？",
+        "answers": [
+          "Say the model was designed to impress investors. We don't yet know whether it did."
+        ]
+      },
+      {
+        "id": "advanced-native-3474-v1-final",
+        "type": "open",
+        "prompt": "新情境：學校在開放日安排機械人揮手迎賓，希望家長眼前一亮。事後的問卷卻顯示家長最喜歡的是學生導賞。用一至兩句英文向校刊交代原意和實際反應。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0070-f14d29b98496b979.mjs"
+  },
+  {
+    "id": "advanced-native-3478",
+    "number": 2731,
+    "sourceNumber": 3478,
+    "titleZh": "滋養心靈",
+    "titleEn": "feed the soul",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用一段具體經歷說明甚麼帶來內心的滿足或安慰。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3478",
+    "heading": "feed the soul",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3478-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼這樣形容姨母的米布甸？",
+        "answers": [
+          "It brings back a feeling of being safe and cared for."
+        ]
+      },
+      {
+        "id": "advanced-native-3478-v2-reply",
+        "type": "mc",
+        "prompt": "What keeps you going back to the community choir?",
+        "answers": [
+          "Singing in harmony feeds my soul. I come home feeling whole again.",
+          "It's the one evening I get to see my old classmates.",
+          "I'm trying to improve my breathing before an audition.",
+          "They rehearse near my office and the membership fee is low."
+        ]
+      },
+      {
+        "id": "advanced-native-3478-v1-scene",
+        "type": "mc",
+        "prompt": "畫家說她早已不靠賣畫維生，但每次在海邊畫畫都感到心靈充實，所以仍然常去。哪句最貼近她的心聲？",
+        "answers": [
+          "Painting by the sea feeds my soul."
+        ]
+      },
+      {
+        "id": "advanced-native-3478-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一句的 feed 只在說實際供應食物？",
+        "answers": [
+          "The kitchen feeds eighty people every evening."
+        ]
+      },
+      {
+        "id": "advanced-native-3478-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「你每年都搭幾小時車回鄉吃一頓飯，值得嗎？」你最珍惜一家人邊包粽邊說笑的感覺。怎樣回答？",
+        "answers": [
+          "Absolutely. The laughter as we wrap rice dumplings together feeds my soul."
+        ]
+      },
+      {
+        "id": "advanced-native-3478-v1-final",
+        "type": "open",
+        "prompt": "新情境：搬到外地後，你偶然在小店聽見家鄉的方言，坐下來喝湯，感到久違的親切和安慰。用一至兩句英文寫下這份感受。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0070-f14d29b98496b979.mjs"
+  },
+  {
+    "id": "advanced-native-3502",
+    "number": 2732,
+    "sourceNumber": 3502,
+    "titleZh": "先把重點告訴某人",
+    "titleEn": "give someone the headlines",
+    "kind": "自然英文 · Natural English",
+    "summary": "能按對方所需，扼要說出要點，並留待稍後補充細節。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3502",
+    "heading": "give someone the headlines",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3502-v1-audio",
+        "type": "mc",
+        "prompt": "早上的聽眾已經知道甚麼？",
+        "answers": [
+          "What would happen and when."
+        ]
+      },
+      {
+        "id": "advanced-native-3502-v2-reply",
+        "type": "mc",
+        "prompt": "I missed the project meeting. What did I miss?",
+        "answers": [
+          "I'll give you the headlines. The budget passed and we launch in May.",
+          "Most of the discussion was about what to put on the posters.",
+          "We spent the first half sorting out the delivery timetable.",
+          "The designer showed us two new versions of the logo."
+        ]
+      },
+      {
+        "id": "advanced-native-3502-v1-scene",
+        "type": "mc",
+        "prompt": "經理只有三十秒聽取匯報，想先知道投標結果和下一個限期，評審意見下午再談。她可以怎樣說？",
+        "answers": [
+          "Give me the headlines now. We can go through the judges' comments this afternoon."
+        ]
+      },
+      {
+        "id": "advanced-native-3502-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句明確要求對方逐字讀出一個新聞標題？",
+        "answers": [
+          "Read me the exact headline above the photograph."
+        ]
+      },
+      {
+        "id": "advanced-native-3502-v1-branch",
+        "type": "mc",
+        "prompt": "隊友說：「我快上機了，只夠時間聽賽果和下場比賽日期。」你剛知道球隊贏了，下星期日再比賽。怎樣回應？",
+        "answers": [
+          "Let me give you the headlines. We won and we play again next Sunday."
+        ]
+      },
+      {
+        "id": "advanced-native-3502-v1-final",
+        "type": "open",
+        "prompt": "新情境：同事只剩一分鐘便要上台，你要告訴她活動已改到禮堂，開場延遲十分鐘，其他安排稍後再談。用一至兩句英文向她扼要交代。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0071-0352479a654aeeac.mjs"
+  },
+  {
+    "id": "advanced-native-3503",
+    "number": 2733,
+    "sourceNumber": 3503,
+    "titleZh": "更全面的背景",
+    "titleEn": "the wider context",
+    "kind": "自然英文 · Natural English",
+    "summary": "能補充一項相關背景，說明它如何改變我們對某件事的理解。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3503",
+    "heading": "the wider context",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3503-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼提到演唱會？",
+        "answers": [
+          "It helps explain why so many people were on the ferry."
+        ]
+      },
+      {
+        "id": "advanced-native-3503-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you include a map in your talk about your grandmother’s childhood?",
+        "answers": [
+          "I wanted people to see how far apart the villages were.",
+          "It helped me explain why she had to cross the river twice.",
+          "I thought it would help people follow the route she took.",
+          "It gave the audience the wider context for her long walk to school."
+        ]
+      },
+      {
+        "id": "advanced-native-3503-v1-scene",
+        "type": "mc",
+        "prompt": "一間小劇院取消了周三的場次。記者查到同區幾間劇院也因平日觀眾減少而縮減演出。這項發現有甚麼作用？",
+        "answers": [
+          "It puts the cancellation in the wider context of falling weekday attendance across the district."
+        ]
+      },
+      {
+        "id": "advanced-native-3503-v1-contrast",
+        "type": "mc",
+        "prompt": "你在寫一篇關於街市租金上升的報道。哪項修改最不適合稱為「補充整體背景」？",
+        "answers": [
+          "Write the same stall’s new monthly rent out in words beside the figure."
+        ]
+      },
+      {
+        "id": "advanced-native-3503-v1-branch",
+        "type": "mc",
+        "prompt": "同學聽了一小段訪問後說：「校長好像反對學生參加比賽。」你記得當時談的是考試周的安排。怎樣提醒他先了解原意？",
+        "answers": [
+          "Let’s hear the question too. The wider context might change how we read that comment."
+        ]
+      },
+      {
+        "id": "advanced-native-3503-v1-final",
+        "type": "open",
+        "prompt": "校報正報道今學期數學平均分上升。今次學生首次可以重考，校方會採用較高的分數。用一至兩句英文提醒編輯交代這個背景，並說明比較成績時要注意甚麼。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0071-0352479a654aeeac.mjs"
+  },
+  {
+    "id": "advanced-native-3514",
+    "number": 2734,
+    "sourceNumber": 3514,
+    "titleZh": "查明事情的真相或根由",
+    "titleEn": "get to the bottom of something",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能分清提出假設、追查中的工作、查明原因和修復問題四個階段。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3514",
+    "heading": "get to the bottom of something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3514-v1-audio",
+        "type": "mc",
+        "prompt": "目前漏水的問題到了哪個階段？",
+        "answers": [
+          "The cause is known, but the repair is still to come."
+        ]
+      },
+      {
+        "id": "advanced-native-3514-v2-reply",
+        "type": "mc",
+        "prompt": "Any luck finding out why the tickets were printed twice?",
+        "answers": [
+          "We've ruled out a fault with the machine so far.",
+          "Yes, we got to the bottom of it. Two people sent the same file to the printer.",
+          "Not yet. I'm still waiting for the print shop to call back.",
+          "We have a theory, but we need to check the order history."
+        ]
+      },
+      {
+        "id": "advanced-native-3514-v1-scene",
+        "type": "mc",
+        "prompt": "圖書館的還書箱每天少記幾本書。職員核對錄影片段和電腦紀錄，證實掃描器會漏讀疊在一起的書。哪句最準確？",
+        "answers": [
+          "The staff got to the bottom of the discrepancy."
+        ]
+      },
+      {
+        "id": "advanced-native-3514-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句表示仍在追查，沒有聲稱已經查明原因？",
+        "answers": [
+          "We're trying to get to the bottom of the delay and have asked for the delivery logs."
+        ]
+      },
+      {
+        "id": "advanced-native-3514-v1-branch",
+        "type": "mc",
+        "prompt": "顧客說：「我只買了一張票，為甚麼收到兩張收據？」你尚未核對付款紀錄，想認真跟進，又不先斷定被重複扣款。怎樣回答？",
+        "answers": [
+          "Let me check the payment records so we can get to the bottom of this."
+        ]
+      },
+      {
+        "id": "advanced-native-3514-v1-final",
+        "type": "open",
+        "prompt": "新情境：網店顯示有貨，倉庫卻找不到貨品。你核對紀錄後發現，退貨被錯誤當成可出售的存貨。用一至兩句英文向主管交代已查明的原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0071-0352479a654aeeac.mjs"
+  },
+  {
+    "id": "advanced-native-3516",
+    "number": 2735,
+    "sourceNumber": 3516,
+    "titleZh": "不知不覺間漸漸疏遠或放下某事",
+    "titleEn": "drift away from something",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能用一段時間內的變化說明自己怎樣逐漸放下舊習慣。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3516",
+    "heading": "drift away from something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3516-v1-audio",
+        "type": "mc",
+        "prompt": "說話者的繪畫習慣有甚麼變化？",
+        "answers": [
+          "Drawing gradually dropped out of the speaker's routine."
+        ]
+      },
+      {
+        "id": "advanced-native-3516-v2-reply",
+        "type": "mc",
+        "prompt": "Why don't you play chess much these days?",
+        "answers": [
+          "My usual opponent has moved abroad.",
+          "I'm spending my evenings learning to swim.",
+          "Our club is closed for repairs this month.",
+          "I gradually drifted away from it after I left school."
+        ]
+      },
+      {
+        "id": "advanced-native-3516-v1-scene",
+        "type": "mc",
+        "prompt": "阿欣以前逢星期日都去觀鳥，近兩年去得愈來愈少，間中才去一次。她並沒有決定退出。哪句最貼切？",
+        "answers": [
+          "She's slowly drifting away from birdwatching."
+        ]
+      },
+      {
+        "id": "advanced-native-3516-v1-contrast",
+        "type": "mc",
+        "prompt": "三人回想自己寫日記的習慣。哪個經歷最不適合用本課說法？",
+        "answers": [
+          "I made a clean break on my birthday and never wrote another entry."
+        ]
+      },
+      {
+        "id": "advanced-native-3516-v1-branch",
+        "type": "mc",
+        "prompt": "舊隊友問：「你當年突然不再跑步，是因為跟教練吵架嗎？」你一直跟教練相處融洽，只是慢慢少跑了。怎樣澄清？",
+        "answers": [
+          "We got on well. I just drifted away from running over the years."
+        ]
+      },
+      {
+        "id": "advanced-native-3516-v1-final",
+        "type": "open",
+        "prompt": "新情境：你以前每星期都寫信給表姐，開始互傳語音訊息後，現在只在特別日子才寫信。用一至兩句英文形容這個轉變，讓朋友知道你們仍有聯絡。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0071-0352479a654aeeac.mjs"
+  },
+  {
+    "id": "advanced-native-3518",
+    "number": 2736,
+    "sourceNumber": 3518,
+    "titleZh": "小眾興趣",
+    "titleEn": "a niche interest",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據普及程度介紹一項興趣，避免把少人參與當作沒有人喜歡。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3518",
+    "heading": "a niche interest",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3518-v1-audio",
+        "type": "mc",
+        "prompt": "交換會的出席情況反映了甚麼？",
+        "answers": [
+          "A small group regularly exchanges tickets."
+        ]
+      },
+      {
+        "id": "advanced-native-3518-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you offering just one workshop on making model trains?",
+        "answers": [
+          "We've only got enough kits for one class.",
+          "It's a niche interest in our area.",
+          "The tutor is only free on Saturday.",
+          "We want to try out the new venue first."
+        ]
+      },
+      {
+        "id": "advanced-native-3518-v1-scene",
+        "type": "mc",
+        "prompt": "全校六百名學生中，只有八人研究古錢幣，他們每星期都聚會。哪句同時說明規模和投入程度？",
+        "answers": [
+          "It's a niche interest here, but the group meets every week."
+        ]
+      },
+      {
+        "id": "advanced-native-3518-v1-contrast",
+        "type": "mc",
+        "prompt": "要形容一項活動在某條村裏的普及程度，哪個情況最不適合用本課說法？",
+        "answers": [
+          "Nearly every family in the village takes part."
+        ]
+      },
+      {
+        "id": "advanced-native-3518-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我們的觀蛾小組只有五個人，是不是沒人喜歡？」五人都想再聚，你想鼓勵他繼續辦。怎樣回應？",
+        "answers": [
+          "It's a niche interest, but all five of us want another outing."
+        ]
+      },
+      {
+        "id": "advanced-native-3518-v1-final",
+        "type": "open",
+        "prompt": "新情境：圖書館想辦一場古地圖講座。區內只有一小群人研究古地圖，你建議用小房間。用一至兩句英文向館長說明理由和建議。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0071-0352479a654aeeac.mjs"
+  },
+  {
+    "id": "advanced-native-3563",
+    "number": 2737,
+    "sourceNumber": 3563,
+    "titleZh": "自己決定方向",
+    "titleEn": "steer your own course",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能說明誰選擇方向，並把聽取意見和交出決定權分開。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3563",
+    "heading": "steer your own course",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3563-v1-audio",
+        "type": "mc",
+        "prompt": "編輯和記者怎樣分工？",
+        "answers": [
+          "The editor offered ideas and the reporter chose the angle."
+        ]
+      },
+      {
+        "id": "advanced-native-3563-v2-reply",
+        "type": "mc",
+        "prompt": "What do you like about working for yourself?",
+        "answers": [
+          "I can take a weekday off when I need to.",
+          "I get to steer my own course.",
+          "I can work from home most days.",
+          "I spend more time with my customers."
+        ]
+      },
+      {
+        "id": "advanced-native-3563-v1-scene",
+        "type": "mc",
+        "prompt": "藝術班只規定作品要用回收物料。阿晴聽過老師的建議後，自行選定主題和做法。哪句最貼切？",
+        "answers": [
+          "She listened to her teacher and then steered her own course."
+        ]
+      },
+      {
+        "id": "advanced-native-3563-v1-contrast",
+        "type": "mc",
+        "prompt": "三位學徒都有人指導。哪位最不適合說自己能決定學習方向？",
+        "answers": [
+          "My supervisor chooses every project and every method for me."
+        ]
+      },
+      {
+        "id": "advanced-native-3563-v1-branch",
+        "type": "mc",
+        "prompt": "妹妹想自己選大學主修科，問你：「你肯陪我看看課程嗎？」你願意幫忙，也想讓她自己作主。怎樣說？",
+        "answers": [
+          "Let's look together. You can still steer your own course."
+        ]
+      },
+      {
+        "id": "advanced-native-3563-v1-final",
+        "type": "open",
+        "prompt": "新情境：你的樂隊收到唱片公司的宣傳建議，但成員想自行決定下一張專輯的曲風。用一至兩句英文向經理人表達你們的立場。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0072-2226ae6ce029e200.mjs"
+  },
+  {
+    "id": "advanced-native-3574",
+    "number": 2738,
+    "sourceNumber": 3574,
+    "titleZh": "受惠的不只某人",
+    "titleEn": "the benefits don't stop with someone",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出直接和間接受惠者，以及兩者之間的具體連繫。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3574",
+    "heading": "the benefits don't stop with someone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3574-v1-audio",
+        "type": "mc",
+        "prompt": "除了學員，還有誰怎樣受惠？",
+        "answers": [
+          "Neighbours can get a small repair done at no charge."
+        ]
+      },
+      {
+        "id": "advanced-native-3574-v2-reply",
+        "type": "mc",
+        "prompt": "Why should we support the youth orchestra?",
+        "answers": [
+          "It gives young players somewhere to rehearse.",
+          "The conductor is an excellent teacher.",
+          "It gives beginners a chance to perform.",
+          "The benefits don't stop with the musicians. Local children get free concerts too."
+        ]
+      },
+      {
+        "id": "advanced-native-3574-v1-scene",
+        "type": "mc",
+        "prompt": "球會資助球員上急救課，他們其後為學校運動日提供急救支援。哪句最能說明資助的受惠範圍？",
+        "answers": [
+          "The benefits didn't stop with the players. Schools gained extra support too."
+        ]
+      },
+      {
+        "id": "advanced-native-3574-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項只說明同一批人的好處維持得久，沒有顯示其他人也受惠？",
+        "answers": [
+          "The graduates still use those skills ten years later."
+        ]
+      },
+      {
+        "id": "advanced-native-3574-v1-branch",
+        "type": "mc",
+        "prompt": "家長問：「學校添置有聲書，只有學生用得上吧？」你知道學生可以借回家，跟弟妹一起聽。怎樣回應？",
+        "answers": [
+          "The benefits don't stop with the pupils. Their younger siblings can listen at home too."
+        ]
+      },
+      {
+        "id": "advanced-native-3574-v1-final",
+        "type": "open",
+        "prompt": "新情境：農夫學會節水灌溉，村裏其他居民因而有更多水可用。用一至兩句英文向資助者說明哪些人直接和間接受惠。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0072-2226ae6ce029e200.mjs"
+  },
+  {
+    "id": "advanced-native-3582",
+    "number": 2739,
+    "sourceNumber": 3582,
+    "titleZh": "按規矩行事，服從要求",
+    "titleEn": "toe the line",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能根據誰定下要求和誰照辦，分辨服從與真心認同。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3582",
+    "heading": "toe the line",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3582-v1-audio",
+        "type": "mc",
+        "prompt": "演員最後怎樣處理自己的想法？",
+        "answers": [
+          "The actor followed the script as instructed."
+        ]
+      },
+      {
+        "id": "advanced-native-3582-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you wear a tie to the club dinner?",
+        "answers": [
+          "It was a club rule, so I toed the line.",
+          "I wanted to try out a new tie.",
+          "It went well with my jacket.",
+          "I went straight there from a job interview."
+        ]
+      },
+      {
+        "id": "advanced-native-3582-v1-scene",
+        "type": "mc",
+        "prompt": "球隊規定賽前一晚十時回房。兩名球員想多留一會，但仍依時回房。哪句符合他們的做法？",
+        "answers": [
+          "They toed the line despite their objections."
+        ]
+      },
+      {
+        "id": "advanced-native-3582-v1-contrast",
+        "type": "mc",
+        "prompt": "三個部門準時完成工作。哪個部門的做法最不符合本課所說的服從要求？",
+        "answers": [
+          "We ignored the compulsory format and used our own."
+        ]
+      },
+      {
+        "id": "advanced-native-3582-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「你用了公司指定的開場白，看來你很喜歡那段話。」其實你嫌它太長，上司又要求照讀。怎樣回應？",
+        "answers": [
+          "I find it too long. I'm just toeing the line."
+        ]
+      },
+      {
+        "id": "advanced-native-3582-v1-final",
+        "type": "open",
+        "prompt": "新情境：烘焙比賽要求所有人使用同一款麵粉。你原想用另一款，最後也用了指定的麵粉。用一至兩句英文向朋友交代選擇。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0072-2226ae6ce029e200.mjs"
+  },
+  {
+    "id": "advanced-native-3585",
+    "number": 2740,
+    "sourceNumber": 3585,
+    "titleZh": "持續專注於某事",
+    "titleEn": "stay focused on something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明要持續專注的事情，以及甚麼令自己難以維持專注。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3585",
+    "heading": "stay focused on something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3585-v1-audio",
+        "type": "mc",
+        "prompt": "說話者遇到甚麼困難？",
+        "answers": [
+          "The conversation made it hard to keep watching attentively."
+        ]
+      },
+      {
+        "id": "advanced-native-3585-v2-reply",
+        "type": "mc",
+        "prompt": "What helps you get through a long rehearsal?",
+        "answers": [
+          "I practise the hardest parts at home first.",
+          "Short breaks help me stay focused on the music.",
+          "I bring a snack for the interval.",
+          "I wear comfortable shoes."
+        ]
+      },
+      {
+        "id": "advanced-native-3585-v1-scene",
+        "type": "mc",
+        "prompt": "小安要核對一百個地址。她關掉聊天視窗，想由頭到尾專心核對。哪句說出她的目的？",
+        "answers": [
+          "She wants to stay focused on checking the addresses."
+        ]
+      },
+      {
+        "id": "advanced-native-3585-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況不適合用來說明一個人整段時間都專心聽講？",
+        "answers": [
+          "Halfway through, I stopped listening and started planning dinner."
+        ]
+      },
+      {
+        "id": "advanced-native-3585-v1-branch",
+        "type": "mc",
+        "prompt": "室友問：「我在這裏看短片會騷擾你嗎？」你正在學一段舞，短片的聲音令你分心。怎樣有禮地提出需要？",
+        "answers": [
+          "Could you use headphones? I'm finding it hard to stay focused on the steps."
+        ]
+      },
+      {
+        "id": "advanced-native-3585-v1-final",
+        "type": "open",
+        "prompt": "新情境：你在家看網上示範學摺紙，家人不時走過螢幕前。用一至兩句英文向家人說明困難，並提出一個方便你繼續學習的安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0072-2226ae6ce029e200.mjs"
+  },
+  {
+    "id": "advanced-native-3593",
+    "number": 2741,
+    "sourceNumber": 3593,
+    "titleZh": "擅長應試的人",
+    "titleEn": "a good test-taker",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用具體考試技巧形容應試能力，避免單憑成績推斷一個人的才智。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3593",
+    "heading": "a good test-taker",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3593-v1-audio",
+        "type": "mc",
+        "prompt": "說話者特別欣賞阿美哪方面的能力？",
+        "answers": [
+          "She plans how to use her time in an exam."
+        ]
+      },
+      {
+        "id": "advanced-native-3593-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you ask Ben for exam advice?",
+        "answers": [
+          "He's a good test-taker and knows how to pace himself.",
+          "He took this course last year.",
+          "He keeps a useful set of revision notes.",
+          "He knows where to find past papers."
+        ]
+      },
+      {
+        "id": "advanced-native-3593-v1-scene",
+        "type": "mc",
+        "prompt": "阿怡懂得先看清題目要求，留意字數限制，也會預留時間檢查。哪句最符合這些觀察？",
+        "answers": [
+          "She's a good test-taker."
+        ]
+      },
+      {
+        "id": "advanced-native-3593-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項觀察最不適合單獨用來說明某人擅長應試？",
+        "answers": [
+          "He raises original questions in group discussions."
+        ]
+      },
+      {
+        "id": "advanced-native-3593-v1-branch",
+        "type": "mc",
+        "prompt": "家長問：「女兒每次都很快完成試卷，這證明她分析能力最強嗎？」你見過她分配時間，沒有比較過全班的分析能力。怎樣回應？",
+        "answers": [
+          "She's a good test-taker, but we'd need to see how she explains her reasoning."
+        ]
+      },
+      {
+        "id": "advanced-native-3593-v1-final",
+        "type": "open",
+        "prompt": "新情境：弟弟懂得解數學題，但常花太多時間在第一題。用一至兩句英文鼓勵他練習看鐘和分配時間，改善應試技巧。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0072-2226ae6ce029e200.mjs"
+  },
+  {
+    "id": "advanced-native-3598",
+    "number": 2742,
+    "sourceNumber": 3598,
+    "titleZh": "把某事再推進一步",
+    "titleEn": "take something a step further",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能交代原有工作，並指出怎樣進一步發展。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3598",
+    "heading": "take something a step further",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3598-v1-audio",
+        "type": "mc",
+        "prompt": "調查有甚麼新發展？",
+        "answers": [
+          "It now explores the reasons behind route choices."
+        ]
+      },
+      {
+        "id": "advanced-native-3598-v2-reply",
+        "type": "mc",
+        "prompt": "What would you do with the winning poster design?",
+        "answers": [
+          "I'd feature it on the cover of our magazine.",
+          "I'd take the design a step further and turn it into an animation.",
+          "I'd put it up at every station.",
+          "I'd keep a copy in the school archive."
+        ]
+      },
+      {
+        "id": "advanced-native-3598-v1-scene",
+        "type": "mc",
+        "prompt": "社區中心原本只收集剩菜，現在還教街坊用剩菜做新菜式。哪句最貼切？",
+        "answers": [
+          "The centre has taken the scheme a step further by offering cooking classes."
+        ]
+      },
+      {
+        "id": "advanced-native-3598-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪項最不符合把一份現有的街道地圖再改進一步？",
+        "answers": [
+          "We printed more copies without changing a thing."
+        ]
+      },
+      {
+        "id": "advanced-native-3598-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「我們已把顧客常見的問題列好了。」你認同這個開始，想建議每題附上簡短答案。怎樣接話？",
+        "answers": [
+          "Great. Could we take it a step further and add a short answer to each one?"
+        ]
+      },
+      {
+        "id": "advanced-native-3598-v1-final",
+        "type": "open",
+        "prompt": "新情境：班上已為校園樹木掛上名牌。用一至兩句英文向老師建議再加上二維碼，讓同學掃描後聽到樹木介紹。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0072-2226ae6ce029e200.mjs"
+  },
+  {
+    "id": "advanced-native-3603",
+    "number": 2743,
+    "sourceNumber": 3603,
+    "titleZh": "把重任或傳統交給接班人",
+    "titleEn": "pass the torch",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能交代誰把甚麼責任交給誰延續。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3603",
+    "heading": "pass the torch",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3603-v1-audio",
+        "type": "mc",
+        "prompt": "合唱團有甚麼轉變？",
+        "answers": [
+          "The aunt took over the grandmother's teaching role."
+        ]
+      },
+      {
+        "id": "advanced-native-3603-v2-reply",
+        "type": "mc",
+        "prompt": "What are your plans for the club next year?",
+        "answers": [
+          "I'm hoping to find a larger venue.",
+          "I'd like to bring back our summer tournament.",
+          "I'm ready to pass the torch to our vice-chair.",
+          "I'd like to start a junior team."
+        ]
+      },
+      {
+        "id": "advanced-native-3603-v1-scene",
+        "type": "mc",
+        "prompt": "校報主編即將畢業。她把編輯工作正式交給副主編，以後由副主編決定每期內容。哪句最貼切？",
+        "answers": [
+          "She's passing the torch to her deputy."
+        ]
+      },
+      {
+        "id": "advanced-native-3603-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合形容為交棒？",
+        "answers": [
+          "I showed an apprentice one technique and kept running every class myself."
+        ]
+      },
+      {
+        "id": "advanced-native-3603-v1-branch",
+        "type": "mc",
+        "prompt": "新任籌款主任問：「你交棒後，我還可以向你請教嗎？」你願意提供意見，日後由她作決定。怎樣回應？",
+        "answers": [
+          "Of course. I've passed the torch to you, but I'm happy to offer advice."
+        ]
+      },
+      {
+        "id": "advanced-native-3603-v1-final",
+        "type": "open",
+        "prompt": "新情境：叔叔辦了多年街坊龍舟賽，明年起由一班年輕義工接手籌辦。用一至兩句英文為社區通訊介紹這次交接。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0073-64ae62fc48bb7882.mjs"
+  },
+  {
+    "id": "advanced-native-3606",
+    "number": 2744,
+    "sourceNumber": 3606,
+    "titleZh": "拓展知識的疆界",
+    "titleEn": "push back the frontiers of knowledge",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能分辨學界的新發現和個人學習，並按證據區分研究抱負與成果。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3606",
+    "heading": "push back the frontiers of knowledge",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3606-v1-audio",
+        "type": "mc",
+        "prompt": "講者對望遠鏡有甚麼期望？",
+        "answers": [
+          "It may reveal stars beyond the reach of current instruments."
+        ]
+      },
+      {
+        "id": "advanced-native-3606-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you applying for a research fellowship?",
+        "answers": [
+          "I'd like to learn a new research method.",
+          "I'd love to help push back the frontiers of knowledge.",
+          "I'd like time to finish my fieldwork.",
+          "I want to work with the team in Leeds."
+        ]
+      },
+      {
+        "id": "advanced-native-3606-v1-scene",
+        "type": "mc",
+        "prompt": "考古隊首次找到可辨認的文字紀錄，令學界能研究一段以往全無文字資料的歷史。哪句最能表達這次發現的學術意義？",
+        "answers": [
+          "The discovery has pushed back the frontiers of archaeology."
+        ]
+      },
+      {
+        "id": "advanced-native-3606-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪項最不適合形容為開拓科學新知？",
+        "answers": [
+          "I learnt at school today how a rainbow forms."
+        ]
+      },
+      {
+        "id": "advanced-native-3606-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「深海探測還未開始，簡介可以怎樣寫得有抱負，又不會誇大成果？」哪句合適？",
+        "answers": [
+          "We hope to push back the frontiers of marine science."
+        ]
+      },
+      {
+        "id": "advanced-native-3606-v1-final",
+        "type": "open",
+        "prompt": "新情境：植物研究所計劃觀察從未有人拍到的根部活動。用一至兩句英文向參觀者介紹研究目標和可能的貢獻。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0073-64ae62fc48bb7882.mjs"
+  },
+  {
+    "id": "advanced-native-3633",
+    "number": 2745,
+    "sourceNumber": 3633,
+    "titleZh": "承擔某事的費用",
+    "titleEn": "bear the cost of something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說清楚費用由誰負擔、負擔哪部分及有沒有資助。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3633",
+    "heading": "bear the cost of something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3633-v1-audio",
+        "type": "mc",
+        "prompt": "最後誰負擔搬屋費？",
+        "answers": [
+          "The employer covered the whole bill."
+        ]
+      },
+      {
+        "id": "advanced-native-3633-v2-reply",
+        "type": "mc",
+        "prompt": "How will you pay for the school trip?",
+        "answers": [
+          "We're holding a cake sale next week.",
+          "A local firm has offered to sponsor us.",
+          "We've saved up enough from our weekend jobs.",
+          "The school will bear the cost of transport, and we'll pay for lunch."
+        ]
+      },
+      {
+        "id": "advanced-native-3633-v1-scene",
+        "type": "mc",
+        "prompt": "主辦單位付八成場租，其餘兩成由合唱團負責。哪句正確？",
+        "answers": [
+          "The organisers bear most of the cost of hiring the hall."
+        ]
+      },
+      {
+        "id": "advanced-native-3633-v1-contrast",
+        "type": "mc",
+        "prompt": "哪位住戶最不適合說自己最終負擔了維修費？",
+        "answers": [
+          "I paid first, but the landlord gave me all the money back."
+        ]
+      },
+      {
+        "id": "advanced-native-3633-v1-branch",
+        "type": "mc",
+        "prompt": "客人問：「寄來的杯子破了，補寄要我付運費嗎？」店方已決定全數負擔運費。怎樣回覆？",
+        "answers": [
+          "We'll bear the cost of sending a replacement. You won't be charged."
+        ]
+      },
+      {
+        "id": "advanced-native-3633-v1-final",
+        "type": "open",
+        "prompt": "新情境：獎學金會支付一半學費，餘下一半由你家負責。用一至兩句英文向親戚說明這筆資助怎樣減輕家人的負擔。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0073-64ae62fc48bb7882.mjs"
+  },
+  {
+    "id": "advanced-native-3634",
+    "number": 2746,
+    "sourceNumber": 3634,
+    "titleZh": "在過程中一步步指導某人",
+    "titleEn": "hold someone's hand through something",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能描述逐步指導的過程，並因應對象選用尊重的語氣。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3634",
+    "heading": "hold someone's hand through something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3634-v1-audio",
+        "type": "mc",
+        "prompt": "安娜怎樣協助主持人？",
+        "answers": [
+          "She guided the presenter at each stage."
+        ]
+      },
+      {
+        "id": "advanced-native-3634-v2-reply",
+        "type": "mc",
+        "prompt": "How did you manage your first online application?",
+        "answers": [
+          "I took my time and checked each page twice.",
+          "I used a sample form from the website.",
+          "My sister held my hand through the whole process.",
+          "I followed a video guide."
+        ]
+      },
+      {
+        "id": "advanced-native-3634-v1-scene",
+        "type": "mc",
+        "prompt": "新店員第一次結帳，自己操作收銀機，主管一直在旁提示每個步驟。店員怎樣向朋友形容？",
+        "answers": [
+          "My supervisor held my hand through my first sale."
+        ]
+      },
+      {
+        "id": "advanced-native-3634-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只表示安慰，最不符合本課所說的逐步指導？",
+        "answers": [
+          "She sat beside me after the bad news and let me cry."
+        ]
+      },
+      {
+        "id": "advanced-native-3634-v1-branch",
+        "type": "mc",
+        "prompt": "同事全程教你處理第一次預訂。你想向他道謝，也想下次自己試。怎樣說？",
+        "answers": [
+          "Thanks for holding my hand through that first booking. I'll try the next one myself."
+        ]
+      },
+      {
+        "id": "advanced-native-3634-v1-final",
+        "type": "open",
+        "prompt": "新情境：你第一次用衣車做布袋，舅父在旁逐步教你穿線，之後你自己完成了布袋。用一至兩句英文向朋友說明誰幫了甚麼忙。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0073-64ae62fc48bb7882.mjs"
+  },
+  {
+    "id": "advanced-native-3639",
+    "number": 2747,
+    "sourceNumber": 3639,
+    "titleZh": "突然被迫肩負責任",
+    "titleEn": "have responsibility thrust upon you",
+    "kind": "自然英文 · Natural English",
+    "summary": "能交代某人怎樣在缺乏選擇下接手工作，並避免把未有準備當成沒有能力。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3639",
+    "heading": "have responsibility thrust upon you",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3639-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼感到突然？",
+        "answers": [
+          "The role was assigned without checking first."
+        ]
+      },
+      {
+        "id": "advanced-native-3639-v2-reply",
+        "type": "mc",
+        "prompt": "How did you end up as team captain?",
+        "answers": [
+          "The coach asked me and I agreed.",
+          "I had the captaincy thrust upon me when Jo left.",
+          "My teammates voted for me.",
+          "I volunteered at the first practice."
+        ]
+      },
+      {
+        "id": "advanced-native-3639-v1-scene",
+        "type": "mc",
+        "prompt": "主任請假，辦公室沒有問過文員的意願，就要她決定是否搬舖。哪句最貼切？",
+        "answers": [
+          "She had the decision thrust upon her."
+        ]
+      },
+      {
+        "id": "advanced-native-3639-v1-contrast",
+        "type": "mc",
+        "prompt": "誰最不適合說這項責任是突然被人加在自己身上的？",
+        "answers": [
+          "I applied twice and was delighted to get the job."
+        ]
+      },
+      {
+        "id": "advanced-native-3639-v1-branch",
+        "type": "mc",
+        "prompt": "有人批評新班長：「她怎麼連議程都沒準備？」她剛在開會前被臨時指定接任。你想替她解釋並提出協助。怎樣說？",
+        "answers": [
+          "She had the role thrust upon her five minutes ago. Let's help her put an agenda together."
+        ]
+      },
+      {
+        "id": "advanced-native-3639-v1-final",
+        "type": "open",
+        "prompt": "新情境：社區義賣的司庫突然退出，大家沒問過你就把管錢的工作交給你。用一至兩句英文向朋友交代情況，並請他幫你核對帳目。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0073-64ae62fc48bb7882.mjs"
+  },
+  {
+    "id": "advanced-native-3666",
+    "number": 2748,
+    "sourceNumber": 3666,
+    "titleZh": "開始令人覺得像是某回事",
+    "titleEn": "start to feel like something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用具體轉變解釋新感受，避免替別人的動機下定論。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3666",
+    "heading": "start to feel like something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3666-v1-audio",
+        "type": "mc",
+        "prompt": "說話者的感受有甚麼改變？",
+        "answers": [
+          "A pleasure began to seem like a duty."
+        ]
+      },
+      {
+        "id": "advanced-native-3666-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you take a break from your travel blog?",
+        "answers": [
+          "I ran out of photos to share.",
+          "I wanted a holiday away from screens.",
+          "My laptop needed repairs.",
+          "Posting every day started to feel like homework."
+        ]
+      },
+      {
+        "id": "advanced-native-3666-v1-scene",
+        "type": "mc",
+        "prompt": "導師起初每週關心一次進度，後來每小時都追問。你開始覺得受監視，但不肯定他的原意。哪句準確？",
+        "answers": [
+          "The check-ins are starting to feel like surveillance."
+        ]
+      },
+      {
+        "id": "advanced-native-3666-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的 feel like 表達想做某事，並非本課所教的用法？",
+        "answers": [
+          "I feel like going for a walk after lunch."
+        ]
+      },
+      {
+        "id": "advanced-native-3666-v1-branch",
+        "type": "mc",
+        "prompt": "爸爸問：「我每天替你檢查時間表，你覺得有用嗎？」你知道他關心你，但想改為每週一起看一次。怎樣回應？",
+        "answers": [
+          "I know you care, but daily checks are starting to feel like pressure. Could we try once a week?"
+        ]
+      },
+      {
+        "id": "advanced-native-3666-v1-final",
+        "type": "open",
+        "prompt": "新情境：你本來與朋友輕鬆行山，最近每次都有人計時，令你覺得像在比賽。用一至兩句英文說出感受，提議下次不計時。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0074-00d23a1cb641facb.mjs"
+  },
+  {
+    "id": "advanced-native-3672",
+    "number": 2749,
+    "sourceNumber": 3672,
+    "titleZh": "向某人封閉自己，不再敞開心扉",
+    "titleEn": "close yourself off from someone",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能描述一段時間內對某人的情感疏離，並尊重對方是否願意傾訴。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3672",
+    "heading": "close yourself off from someone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3672-v1-audio",
+        "type": "mc",
+        "prompt": "說話者跟爸爸之間有甚麼改變？",
+        "answers": [
+          "They still chatted, but personal topics disappeared."
+        ]
+      },
+      {
+        "id": "advanced-native-3672-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you find it hard to talk to your old friends now?",
+        "answers": [
+          "I closed myself off from them after they shared my secret.",
+          "We have very different schedules now.",
+          "I've been away for so long that I feel awkward.",
+          "We don't have much in common these days."
+        ]
+      },
+      {
+        "id": "advanced-native-3672-v1-scene",
+        "type": "mc",
+        "prompt": "小晴仍跟室友分工做家務，但自從一次爭執後，幾個月來都避談自己的感受。哪句最能描述這個變化？",
+        "answers": [
+          "She's closed herself off from her flatmate."
+        ]
+      },
+      {
+        "id": "advanced-native-3672-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合用來判斷一個人逐漸封閉自己？",
+        "answers": [
+          "I asked for ten minutes to think, then told her how I felt."
+        ]
+      },
+      {
+        "id": "advanced-native-3672-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我怕再被批評，所以近來甚麼也不敢跟家人說。」你想體諒他的反應，讓他自己決定是否多談。怎樣說？",
+        "answers": [
+          "I can see why you've closed yourself off from them. I'm here if you want to talk."
+        ]
+      },
+      {
+        "id": "advanced-native-3672-v1-final",
+        "type": "open",
+        "prompt": "新情境：你落選後一直避談感受，連隊友也不知道你有多失望。用一至兩句英文告訴隊長這個轉變，並表示現在願意私下談談。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0074-00d23a1cb641facb.mjs"
+  },
+  {
+    "id": "advanced-native-3686",
+    "number": 2750,
+    "sourceNumber": 3686,
+    "titleZh": "推動進步的動力",
+    "titleEn": "an engine of progress",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用連續改進的事例說明某項做法怎樣推動進步。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3686",
+    "heading": "an engine of progress",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3686-v1-audio",
+        "type": "mc",
+        "prompt": "分享失敗經驗發揮了甚麼作用？",
+        "answers": [
+          "It helped successive groups improve their methods."
+        ]
+      },
+      {
+        "id": "advanced-native-3686-v2-reply",
+        "type": "mc",
+        "prompt": "Why does your school encourage teachers to visit each other's classes?",
+        "answers": [
+          "It gives us a chance to discuss classroom routines.",
+          "Sharing ideas can be an engine of progress in teaching.",
+          "New staff get to know their colleagues.",
+          "It helps teachers understand the other subjects."
+        ]
+      },
+      {
+        "id": "advanced-native-3686-v1-scene",
+        "type": "mc",
+        "prompt": "公共圖書館每季收集讀者意見，先後改善書架標示、借書程序和搜尋功能。哪句最能概括讀者意見的作用？",
+        "answers": [
+          "Reader feedback has become an engine of progress."
+        ]
+      },
+      {
+        "id": "advanced-native-3686-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子最不適合支持某項安排推動了持續進步？",
+        "answers": [
+          "The payment covered our rent for one month and nothing changed."
+        ]
+      },
+      {
+        "id": "advanced-native-3686-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「新研究基金還未批出，簡介怎樣寫才不會把期望說成成果？」你想強調它有望推動持續改良。怎樣說？",
+        "answers": [
+          "The fund could become an engine of progress by supporting long-term trials."
+        ]
+      },
+      {
+        "id": "advanced-native-3686-v1-final",
+        "type": "open",
+        "prompt": "新情境：工場每月讓學徒提出改善工具的建議，工具因而一代比一代易用。用一至兩句英文向訪客說明這項安排的作用。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0074-00d23a1cb641facb.mjs"
+  },
+  {
+    "id": "advanced-native-3696",
+    "number": 2751,
+    "sourceNumber": 3696,
+    "titleZh": "改變日常生活的細節和感受",
+    "titleEn": "change the texture of everyday life",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用前後比較說明一件小事怎樣改變日常生活的感覺。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3696",
+    "heading": "change the texture of everyday life",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3696-v1-audio",
+        "type": "mc",
+        "prompt": "說話者最懷念甚麼？",
+        "answers": [
+          "The familiar smells and greetings of the market."
+        ]
+      },
+      {
+        "id": "advanced-native-3696-v2-reply",
+        "type": "mc",
+        "prompt": "What difference has the new footbridge made?",
+        "answers": [
+          "It's easier to get to the station.",
+          "We can cross the road without waiting for the lights.",
+          "It's changed the texture of everyday life. We meet neighbours on the way to work now.",
+          "My walk to school is shorter."
+        ]
+      },
+      {
+        "id": "advanced-native-3696-v1-scene",
+        "type": "mc",
+        "prompt": "街坊照舊每天早上買報紙，但報攤換成自動售賣機後，大家少了跟檔主閒談的機會。哪句最貼切？",
+        "answers": [
+          "The machine has changed the texture of everyday life here."
+        ]
+      },
+      {
+        "id": "advanced-native-3696-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合用來說明街道行人專用區改變了生活氣息？",
+        "answers": [
+          "The proposed zone exists only on a plan and nothing has changed yet."
+        ]
+      },
+      {
+        "id": "advanced-native-3696-v1-branch",
+        "type": "mc",
+        "prompt": "鄰居說：「你仍是每天乘渡輪上班，新船有甚麼不同？」現在甲板開放了，你想說明每天吹海風的感受。怎樣說？",
+        "answers": [
+          "It's changed the texture of everyday life. I get to feel the sea breeze on deck now."
+        ]
+      },
+      {
+        "id": "advanced-native-3696-v1-final",
+        "type": "open",
+        "prompt": "新情境：舊茶樓搬走後，你家樓下再沒有清早的茶杯聲和熟客的笑聲。用一至兩句英文寫出這些細節如何改變了你對生活的感受。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0074-00d23a1cb641facb.mjs"
+  },
+  {
+    "id": "advanced-native-3704",
+    "number": 2752,
+    "sourceNumber": 3704,
+    "titleZh": "憑實際價值贏得一席之地",
+    "titleEn": "earn a place in something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明一件事物有甚麼用處，因而獲得長期採用。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3704",
+    "heading": "earn a place in something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3704-v1-audio",
+        "type": "mc",
+        "prompt": "為甚麼只有一個程式留下來？",
+        "answers": [
+          "It proved useful enough to use regularly."
+        ]
+      },
+      {
+        "id": "advanced-native-3704-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you still carry a notebook?",
+        "answers": [
+          "It's earned a place in my bag because it works anywhere.",
+          "It was a gift from my daughter.",
+          "I like the feel of pen on paper.",
+          "I'm trying to spend less time on my phone."
+        ]
+      },
+      {
+        "id": "advanced-native-3704-v1-scene",
+        "type": "mc",
+        "prompt": "老師試行每課最後兩分鐘讓學生提問，發現有助及早澄清誤解，決定以後每課都保留。哪句最貼切？",
+        "answers": [
+          "The question time has earned a place in every lesson."
+        ]
+      },
+      {
+        "id": "advanced-native-3704-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合說新工具憑用途成為日常工作的一部分？",
+        "answers": [
+          "It's still in its box. None of us has tried it."
+        ]
+      },
+      {
+        "id": "advanced-native-3704-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你只試了新相機一天，就打算以後每次旅行都帶着嗎？」你還想試夜拍才決定。怎樣回應？",
+        "answers": [
+          "I'll try it at night before I decide whether it's earned a place in my travel kit."
+        ]
+      },
+      {
+        "id": "advanced-native-3704-v1-final",
+        "type": "open",
+        "prompt": "新情境：樂隊試用節拍器後，每次排練都更容易一起起奏，決定以後都用。用一至兩句英文向新團員解釋這個安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0075-6afa380ca3066a97.mjs"
+  },
+  {
+    "id": "advanced-native-3709",
+    "number": 2753,
+    "sourceNumber": 3709,
+    "titleZh": "逐漸被人淡忘",
+    "titleEn": "fade into obscurity",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用前後的關注程度說明一件事物怎樣逐漸淡出視線。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3709",
+    "heading": "fade into obscurity",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3709-v1-audio",
+        "type": "mc",
+        "prompt": "這款玩具經歷了甚麼轉變？",
+        "answers": [
+          "It went from widespread popularity to being largely forgotten."
+        ]
+      },
+      {
+        "id": "advanced-native-3709-v2-reply",
+        "type": "mc",
+        "prompt": "What happened to the bands that played at your college?",
+        "answers": [
+          "Two of them still tour together.",
+          "Most split up after graduation.",
+          "A few now play at weddings.",
+          "One had a big hit and then faded into obscurity."
+        ]
+      },
+      {
+        "id": "advanced-native-3709-v1-scene",
+        "type": "mc",
+        "prompt": "一位作家出道時每本書都大賣，二十年後很少人再提起她，書店卻仍買到她的書。哪句最貼切？",
+        "answers": [
+          "She gradually faded into obscurity."
+        ]
+      },
+      {
+        "id": "advanced-native-3709-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子最不符合由盛而衰、逐漸被人淡忘的情況？",
+        "answers": [
+          "The film opened to empty cinemas and never drew a crowd."
+        ]
+      },
+      {
+        "id": "advanced-native-3709-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「沒有人再提那個電台節目，一定是停播了吧？」你知道節目仍每週播出，只是人氣不復當年。怎樣回應？",
+        "answers": [
+          "It's faded into obscurity, but it's still on every week."
+        ]
+      },
+      {
+        "id": "advanced-native-3709-v1-final",
+        "type": "open",
+        "prompt": "新情境：一種舞步曾在全校舞會流行，幾年後幾乎沒人記得。用一至兩句英文為校刊寫下這段變化。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0075-6afa380ca3066a97.mjs"
+  },
+  {
+    "id": "advanced-native-3720",
+    "number": 2754,
+    "sourceNumber": 3720,
+    "titleZh": "把某物丟在一旁，不再理會",
+    "titleEn": "throw something aside",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能區分隨手棄用、暫時妥善收好和真正丟掉，並把代詞放在正確位置。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3720",
+    "heading": "throw something aside",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3720-v1-audio",
+        "type": "mc",
+        "prompt": "說話者起初怎樣處理說明書？",
+        "answers": [
+          "The speaker stopped using it but kept it nearby."
+        ]
+      },
+      {
+        "id": "advanced-native-3720-v2-reply",
+        "type": "mc",
+        "prompt": "What did you do with your old headphones?",
+        "answers": [
+          "I keep them in my desk as a spare pair.",
+          "I took them to a recycling point.",
+          "I threw them aside as soon as the new ones arrived.",
+          "I gave them to my brother."
+        ]
+      },
+      {
+        "id": "advanced-native-3720-v1-scene",
+        "type": "mc",
+        "prompt": "阿朗找到新相機後，隨手把舊的放在梳化上，再沒碰過，舊機至今還在。哪句最貼切？",
+        "answers": [
+          "He threw the old one aside."
+        ]
+      },
+      {
+        "id": "advanced-native-3720-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最明確表示已把物品當垃圾棄置，超出了隨手擱在一旁的意思？",
+        "answers": [
+          "I put the torn bag in the rubbish bin for collection."
+        ]
+      },
+      {
+        "id": "advanced-native-3720-v1-branch",
+        "type": "mc",
+        "prompt": "朋友一見新畫筆就把舊的隨手一放。你想提醒他舊筆還可以畫背景。怎樣說？",
+        "answers": [
+          "Don't throw them aside just yet. They're still useful for backgrounds."
+        ]
+      },
+      {
+        "id": "advanced-native-3720-v1-final",
+        "type": "open",
+        "prompt": "新情境：你用手機導航後就把紙地圖擱在一旁。到了山上手機沒有訊號，你才重新打開地圖。用一至兩句英文描述經過。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0075-6afa380ca3066a97.mjs"
+  },
+  {
+    "id": "advanced-native-3724",
+    "number": 2755,
+    "sourceNumber": 3724,
+    "titleZh": "就最基本的層面而言",
+    "titleEn": "at its most basic level",
+    "kind": "自然英文 · Natural English",
+    "summary": "能從多項功能中選出最根本的一項，作為解說起點。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3724",
+    "heading": "at its most basic level",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3724-v1-audio",
+        "type": "mc",
+        "prompt": "講者認為鎖最根本的作用是甚麼？",
+        "answers": [
+          "It controls access."
+        ]
+      },
+      {
+        "id": "advanced-native-3724-v2-reply",
+        "type": "mc",
+        "prompt": "How would you introduce budgeting to a teenager?",
+        "answers": [
+          "I'd show them my shopping list.",
+          "I'd ask them to plan a day out.",
+          "At its most basic level, budgeting means planning how to spend your money.",
+          "I'd start with a week's pocket money."
+        ]
+      },
+      {
+        "id": "advanced-native-3724-v1-scene",
+        "type": "mc",
+        "prompt": "設計師向小朋友介紹橋樑，想先說跨過障礙的基本用途，稍後才談外觀。哪句適合開場？",
+        "answers": [
+          "At its most basic level, a bridge gets people across a gap."
+        ]
+      },
+      {
+        "id": "advanced-native-3724-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪項描述的是產品的入門版本，而非本課所指的核心功能？",
+        "answers": [
+          "The basic model comes without a camera."
+        ]
+      },
+      {
+        "id": "advanced-native-3724-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「投票系統聽起來很複雜，可以先說它用來做甚麼嗎？」怎樣回應？",
+        "answers": [
+          "At its most basic level, it gives each member a way to express a choice."
+        ]
+      },
+      {
+        "id": "advanced-native-3724-v1-final",
+        "type": "open",
+        "prompt": "新情境：學弟妹看到校園廣播室的混音器和錄音設備，想知道校園電台最基本的用途。用一至兩句英文介紹它如何向同學傳達消息，再提一項額外功能。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0075-6afa380ca3066a97.mjs"
+  },
+  {
+    "id": "advanced-native-3727",
+    "number": 2756,
+    "sourceNumber": 3727,
+    "titleZh": "改變日常生活的面貌",
+    "titleEn": "reshape everyday life",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用前後兩種生活習慣交代一項持續而明顯的轉變。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3727",
+    "heading": "reshape everyday life",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3727-v1-audio",
+        "type": "mc",
+        "prompt": "居民的習慣有何改變？",
+        "answers": [
+          "They started travelling home after work each day."
+        ]
+      },
+      {
+        "id": "advanced-native-3727-v2-reply",
+        "type": "mc",
+        "prompt": "What difference did working from home make to your family?",
+        "answers": [
+          "We saved quite a bit on train fares.",
+          "We turned the spare room into an office.",
+          "We had to agree on quiet hours.",
+          "It reshaped everyday life for us. We now eat lunch together."
+        ]
+      },
+      {
+        "id": "advanced-native-3727-v1-scene",
+        "type": "mc",
+        "prompt": "村內終於接通自來水，居民從此毋須每天花兩小時取水。村史作者可怎樣概括？",
+        "answers": [
+          "Running water reshaped everyday life in the village."
+        ]
+      },
+      {
+        "id": "advanced-native-3727-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項資料最能支持一間圖書館改變了居民的日常生活？",
+        "answers": [
+          "Families now spend most evenings there instead of travelling across town to study."
+        ]
+      },
+      {
+        "id": "advanced-native-3727-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「夜班巴士怎樣改變了你們的生活？」你以前下班後要等天亮才回家，現在每晚都能回家休息。怎樣回答？",
+        "answers": [
+          "It’s reshaped everyday life for us. We can get home and sleep after each shift."
+        ]
+      },
+      {
+        "id": "advanced-native-3727-v1-final",
+        "type": "open",
+        "prompt": "你家樓下開了街市。家人由每周開車買一次菜，改為每天早上步行買新鮮食材。用一至兩句英文描述這個轉變。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0075-6afa380ca3066a97.mjs"
+  },
+  {
+    "id": "advanced-native-3731",
+    "number": 2757,
+    "sourceNumber": 3731,
+    "titleZh": "有不利的一面",
+    "titleEn": "have a downside",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出方便之處背後的具體問題，並交代問題何時出現。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3731",
+    "heading": "have a downside",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3731-v1-audio",
+        "type": "mc",
+        "prompt": "甚麼情況下會產生問題？",
+        "answers": [
+          "Old information goes out when staff miss an update."
+        ]
+      },
+      {
+        "id": "advanced-native-3731-v2-reply",
+        "type": "mc",
+        "prompt": "How do you feel about living above a restaurant?",
+        "answers": [
+          "It’s quieter than I expected.",
+          "The smell of fresh bread is lovely.",
+          "It does have a downside. The deliveries wake me up early.",
+          "I love being able to pick up dinner downstairs."
+        ]
+      },
+      {
+        "id": "advanced-native-3731-v1-scene",
+        "type": "mc",
+        "prompt": "新辦公室租金便宜，但離車站多走二十分鐘。你只想提醒同事交通方面的代價。怎樣說？",
+        "answers": [
+          "The new office has a downside. It’s a much longer walk from the station."
+        ]
+      },
+      {
+        "id": "advanced-native-3731-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一句同時承認缺點和保留採用方案的意願？",
+        "answers": [
+          "Storage is limited, but I’d still take the smaller flat."
+        ]
+      },
+      {
+        "id": "advanced-native-3731-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你說群組購物有問題，是叫我取消訂單嗎？」你只想提醒對方退貨要經團長處理。怎樣澄清？",
+        "answers": [
+          "No, it just has a downside. Returns have to go through the organiser."
+        ]
+      },
+      {
+        "id": "advanced-native-3731-v1-final",
+        "type": "open",
+        "prompt": "即時翻譯工具方便交流，但遇上人名可能譯錯。用一至兩句英文提醒接待員核對名字。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0075-6afa380ca3066a97.mjs"
+  },
+  {
+    "id": "advanced-native-3761",
+    "number": 2758,
+    "sourceNumber": 3761,
+    "titleZh": "兩者奇妙的結合",
+    "titleEn": "a curious mix of",
+    "kind": "自然英文 · Natural English",
+    "summary": "能點明兩種同時出現的特質和這個組合出人意表之處。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3761",
+    "heading": "a curious mix of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3761-v1-audio",
+        "type": "mc",
+        "prompt": "說話者交出鎖匙時有甚麼感受？",
+        "answers": [
+          "Two different feelings came together."
+        ]
+      },
+      {
+        "id": "advanced-native-3761-v2-reply",
+        "type": "mc",
+        "prompt": "How would you describe the music at the festival?",
+        "answers": [
+          "The quieter pieces stood out for me.",
+          "It was a curious mix of opera and street drumming.",
+          "The rhythms were easy to dance to.",
+          "It sounded better outdoors than I’d expected."
+        ]
+      },
+      {
+        "id": "advanced-native-3761-v1-scene",
+        "type": "mc",
+        "prompt": "酒店保留古老石牆，配以太空艙般的銀色家具。哪句最能捕捉設計的意外組合？",
+        "answers": [
+          "The lobby is a curious mix of old stonework and futuristic furniture."
+        ]
+      },
+      {
+        "id": "advanced-native-3761-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的 curious 表示想知道更多？",
+        "answers": [
+          "I was curious about who designed the costumes."
+        ]
+      },
+      {
+        "id": "advanced-native-3761-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「第一次當導演，你是興奮還是害怕？」你當時兩種感覺都有。怎樣回應？",
+        "answers": [
+          "It was a curious mix of excitement and fear. I felt both at once."
+        ]
+      },
+      {
+        "id": "advanced-native-3761-v1-final",
+        "type": "open",
+        "prompt": "一位老師平時要求嚴格，卻常以笑話解釋難題。用一至兩句英文向新生形容這種出人意表的教學風格。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0076-8f079e5a856ed816.mjs"
+  },
+  {
+    "id": "advanced-native-3781",
+    "number": 2759,
+    "sourceNumber": 3781,
+    "titleZh": "雙向流動",
+    "titleEn": "move in both directions",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用兩組相反的例子說明雙向流動，並保留數量上的差異。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3781",
+    "heading": "move in both directions",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3781-v1-audio",
+        "type": "mc",
+        "prompt": "兩家分店的人員調動有甚麼特點？",
+        "answers": [
+          "Transfers took place both ways, in unequal numbers."
+        ]
+      },
+      {
+        "id": "advanced-native-3781-v2-reply",
+        "type": "mc",
+        "prompt": "How do ideas pass between the two design teams?",
+        "answers": [
+          "They hold a joint workshop every month.",
+          "They share sketches in a group chat.",
+          "A designer visits the other office every Friday.",
+          "Ideas move in both directions. Each team borrows from the other."
+        ]
+      },
+      {
+        "id": "advanced-native-3781-v1-scene",
+        "type": "mc",
+        "prompt": "有些讀者由紙本轉看電子書，也有些電子書讀者改看紙本。哪句最能概括？",
+        "answers": [
+          "Readers are moving in both directions between print and digital formats."
+        ]
+      },
+      {
+        "id": "advanced-native-3781-v1-contrast",
+        "type": "mc",
+        "prompt": "哪組資料足以證明兩所學校之間的轉校是雙向的？",
+        "answers": [
+          "Four pupils moved from East to West and one from West to East."
+        ]
+      },
+      {
+        "id": "advanced-native-3781-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「那麼多顧客改用網上訂購，還有人由網上轉回門市嗎？」你見過兩種轉變，卻沒有統計數字。怎樣回答？",
+        "answers": [
+          "Yes, customers move in both directions, though I don’t know the numbers."
+        ]
+      },
+      {
+        "id": "advanced-native-3781-v1-final",
+        "type": "open",
+        "prompt": "市區有人搬到鄉郊，鄉郊也有人因工作搬進市區。用一至兩句英文為地理報告概括這種遷居情況。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0076-8f079e5a856ed816.mjs"
+  },
+  {
+    "id": "advanced-native-3786",
+    "number": 2760,
+    "sourceNumber": 3786,
+    "titleZh": "某事物令人產生的聯想",
+    "titleEn": "the associations attached to something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能分清物件本身的特點和人們賦予它的情感意義。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3786",
+    "heading": "the associations attached to something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3786-v1-audio",
+        "type": "mc",
+        "prompt": "究竟是甚麼改變了？",
+        "answers": [
+          "The memories brought back by the smell."
+        ]
+      },
+      {
+        "id": "advanced-native-3786-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you keep the old name for your café?",
+        "answers": [
+          "It was easy to pronounce.",
+          "Our regulars asked us to keep it.",
+          "I liked the local associations attached to it.",
+          "The sign was still in good condition."
+        ]
+      },
+      {
+        "id": "advanced-native-3786-v1-scene",
+        "type": "mc",
+        "prompt": "兩款旅行袋用料相同，阿瑩偏愛有舊航線標誌的一款，因為令她想起兒時跟家人去旅行。哪句最貼切？",
+        "answers": [
+          "She likes the associations attached to the logo."
+        ]
+      },
+      {
+        "id": "advanced-native-3786-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句只說明物件的實際特性，沒有交代任何聯想？",
+        "answers": [
+          "The mug holds three hundred millilitres."
+        ]
+      },
+      {
+        "id": "advanced-native-3786-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「金色一定讓所有客人覺得高貴吧？」你知道有些客人覺得俗氣，想提醒他先問目標顧客。怎樣回應？",
+        "answers": [
+          "The associations attached to gold can vary. Let's ask our customers."
+        ]
+      },
+      {
+        "id": "advanced-native-3786-v1-final",
+        "type": "open",
+        "prompt": "新情境：學校打算換掉舊校徽，校友想到昔日比賽和同學情誼，希望保留。用一至兩句英文向校方解釋校友的想法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0076-8f079e5a856ed816.mjs"
+  },
+  {
+    "id": "advanced-native-3815",
+    "number": 2761,
+    "sourceNumber": 3815,
+    "titleZh": "着手處理問題的根本成因",
+    "titleEn": "tackle the root cause of a problem",
+    "kind": "自然英文 · Natural English",
+    "summary": "能提出兼顧即時需要和根本成因的兩項措施，分清行動與成效。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3815",
+    "heading": "tackle the root cause of a problem",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3815-v1-audio",
+        "type": "mc",
+        "prompt": "哪項行動針對漏水的源頭？",
+        "answers": [
+          "Fixing the damaged tiles."
+        ]
+      },
+      {
+        "id": "advanced-native-3815-v2-reply",
+        "type": "mc",
+        "prompt": "How could we reduce mistakes on the booking form?",
+        "answers": [
+          "We could offer help over the phone.",
+          "We could tackle the root cause of the errors by rewriting the confusing instructions.",
+          "We could add a completed example.",
+          "We could let users check their answers before submitting."
+        ]
+      },
+      {
+        "id": "advanced-native-3815-v1-scene",
+        "type": "mc",
+        "prompt": "學校查明學生經常遲到是因為校巴太遲開出。校方先准受影響學生補課，再把開車時間提前。哪句準確分辨兩項措施？",
+        "answers": [
+          "Moving the departure time forward tackles the root cause of the delays."
+        ]
+      },
+      {
+        "id": "advanced-native-3815-v1-contrast",
+        "type": "mc",
+        "prompt": "店員查明錯寄貨物是由過期地址造成的。哪項只補救今次的錯誤，沒有處理根本成因？",
+        "answers": [
+          "We sent this parcel again but left the old address on file."
+        ]
+      },
+      {
+        "id": "advanced-native-3815-v1-branch",
+        "type": "mc",
+        "prompt": "鄰居說：「樓梯燈因為時間掣設定錯誤，天未亮就熄了。今晚先請管理員手動開燈吧。」你想贊成立即安排，也提出治本方法。怎樣說？",
+        "answers": [
+          "Good idea. Let's also reset the timer to tackle the root cause of the problem."
+        ]
+      },
+      {
+        "id": "advanced-native-3815-v1-final",
+        "type": "open",
+        "prompt": "新情境：食物銀行發現不少家庭因欠缺託兒服務而無法上班。用一至兩句英文提議先派發食物，再協助安排託兒，解釋兩項措施的不同作用。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0077-aef4d030d04c993f.mjs"
+  },
+  {
+    "id": "advanced-native-3846",
+    "number": 2762,
+    "sourceNumber": 3846,
+    "titleZh": "把資源分得太散，以致各處都不足",
+    "titleEn": "spread resources too thinly",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能比較資源總量、分配對象和每處需要，說明為何要調整分配。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3846",
+    "heading": "spread resources too thinly",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3846-v1-audio",
+        "type": "mc",
+        "prompt": "這次分配出了甚麼問題？",
+        "answers": [
+          "Each playground received too little for the repairs it needed."
+        ]
+      },
+      {
+        "id": "advanced-native-3846-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you opening only two centres this year?",
+        "answers": [
+          "We haven't found a third suitable building.",
+          "We want to test two different designs.",
+          "The other sites won't be ready until March.",
+          "We don't want to spread our resources too thinly."
+        ]
+      },
+      {
+        "id": "advanced-native-3846-v1-scene",
+        "type": "mc",
+        "prompt": "每支救生示範隊至少要四人。目前有十二人，若分成六隊，每隊只有兩人。哪句最能說明風險？",
+        "answers": [
+          "Six teams would spread our staff too thinly."
+        ]
+      },
+      {
+        "id": "advanced-native-3846-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項不符合資源分得太散的情況？",
+        "answers": [
+          "Each class received enough books for every pupil."
+        ]
+      },
+      {
+        "id": "advanced-native-3846-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「不如把小額津貼分給全校二十個學會？」你算過這樣每會連基本材料都買不起。怎樣委婉建議先資助幾個項目？",
+        "answers": [
+          "That might spread the money too thinly. Could we fund a few projects first?"
+        ]
+      },
+      {
+        "id": "advanced-native-3846-v1-final",
+        "type": "open",
+        "prompt": "新情境：社區劇團只有六套戲服。若同晚演出三齣戲，每齣都不夠用。用一至兩句英文向導演解釋問題，建議分晚演出。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0077-aef4d030d04c993f.mjs"
+  },
+  {
+    "id": "advanced-native-3847",
+    "number": 2763,
+    "sourceNumber": 3847,
+    "titleZh": "勉強才容得下",
+    "titleEn": "a tight squeeze",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據是否放得下和剩餘空間來選擇合適的形容。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3847",
+    "heading": "a tight squeeze",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3847-v1-audio",
+        "type": "mc",
+        "prompt": "大提琴最後放得進去嗎？",
+        "answers": [
+          "Yes, but it left very little space."
+        ]
+      },
+      {
+        "id": "advanced-native-3847-v2-reply",
+        "type": "mc",
+        "prompt": "How was the ferry ride this morning?",
+        "answers": [
+          "It was a tight squeeze on the upper deck.",
+          "The sea was surprisingly calm.",
+          "I had a lovely view of the harbour.",
+          "The crossing took longer than usual."
+        ]
+      },
+      {
+        "id": "advanced-native-3847-v1-scene",
+        "type": "mc",
+        "prompt": "六個人圍着一張小圓桌吃飯，大家都坐下了，但手肘經常碰到旁邊的人。哪句貼切？",
+        "answers": [
+          "It's a tight squeeze for six."
+        ]
+      },
+      {
+        "id": "advanced-native-3847-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪個情況明確表示物件根本放不進去，最不符合本課用法？",
+        "answers": [
+          "The bookshelf was wider than the gap, so we put it elsewhere."
+        ]
+      },
+      {
+        "id": "advanced-native-3847-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「我們三個都可以坐你的梳化嗎？」你知道可以，但不太舒服，旁邊還有椅子。怎樣回應？",
+        "answers": [
+          "We can, but it'll be a tight squeeze. I'll take the chair."
+        ]
+      },
+      {
+        "id": "advanced-native-3847-v1-final",
+        "type": "open",
+        "prompt": "新情境：旅行回程，你終於把手信全放進行李箱，拉鏈差點拉不上。用一至兩句英文告訴朋友行李箱有多滿。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0077-aef4d030d04c993f.mjs"
+  },
+  {
+    "id": "advanced-native-3886",
+    "number": 2764,
+    "sourceNumber": 3886,
+    "titleZh": "把貨品加入網上購物車",
+    "titleEn": "add something to your cart",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說清楚選貨和下單的先後，避免把購物車內的商品當作已購買。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3886",
+    "heading": "add something to your cart",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3886-v1-audio",
+        "type": "mc",
+        "prompt": "說話者做到了哪一步？",
+        "answers": [
+          "The speaker selected the scarf but didn't place an order."
+        ]
+      },
+      {
+        "id": "advanced-native-3886-v2-reply",
+        "type": "mc",
+        "prompt": "What did you do when you saw the shoes on sale?",
+        "answers": [
+          "I checked the size guide.",
+          "I sent the link to a friend.",
+          "I read a few customer reviews.",
+          "I added them to my cart to check the discount."
+        ]
+      },
+      {
+        "id": "advanced-native-3886-v1-scene",
+        "type": "mc",
+        "prompt": "阿傑選好耳筒，網站的購物車圖示由零變成一。他還在比較其他店的價錢。哪句準確？",
+        "answers": [
+          "He's added the headphones to his cart."
+        ]
+      },
+      {
+        "id": "advanced-native-3886-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最清楚表示顧客已完成購買，超出了只選好貨品的階段？",
+        "answers": [
+          "I paid and received an order confirmation."
+        ]
+      },
+      {
+        "id": "advanced-native-3886-v1-branch",
+        "type": "mc",
+        "prompt": "店員問：「你有訂單編號嗎？」你只是選了燈，還沒結帳就發現顏色選錯了。怎樣回答？",
+        "answers": [
+          "No, I've only added the lamp to my cart. Can I change the colour?"
+        ]
+      },
+      {
+        "id": "advanced-native-3886-v1-final",
+        "type": "open",
+        "prompt": "新情境：你本來只想買一本書，看到特價文具又把幾支筆放進購物車，結帳前才移除。用一至兩句英文說明最後只買了甚麼。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0078-815bab943290d180.mjs"
+  },
+  {
+    "id": "advanced-native-3898",
+    "number": 2765,
+    "sourceNumber": 3898,
+    "titleZh": "令某事更加誘人",
+    "titleEn": "make something all the more tempting",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出原有吸引力和新增誘因，同時保留決定尚未作出的可能。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3898",
+    "heading": "make something all the more tempting",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3898-v1-audio",
+        "type": "mc",
+        "prompt": "直航帶來了甚麼影響？",
+        "answers": [
+          "It added to the speaker's interest in the trip."
+        ]
+      },
+      {
+        "id": "advanced-native-3898-v2-reply",
+        "type": "mc",
+        "prompt": "What do you think of the job offer?",
+        "answers": [
+          "The commute worries me a bit.",
+          "The salary is higher than I expected.",
+          "The flexible hours make it all the more tempting.",
+          "I'd like to know more about the team."
+        ]
+      },
+      {
+        "id": "advanced-native-3898-v1-scene",
+        "type": "mc",
+        "prompt": "你很喜歡一個單位的間隔，又發現它有海景，尚未決定是否租住。哪句最貼切？",
+        "answers": [
+          "The sea view makes the flat all the more tempting."
+        ]
+      },
+      {
+        "id": "advanced-native-3898-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不符合原本已經吸引、現在更加心動的意思？",
+        "answers": [
+          "I liked the coat until I found out it had to be dry-cleaned."
+        ]
+      },
+      {
+        "id": "advanced-native-3898-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「這個攝影課程本來就合你心意，現在還包借相機。你報名了嗎？」你更心動，但要先查更表。怎樣回答？",
+        "answers": [
+          "The loan makes the course all the more tempting, but I need to check my shifts first."
+        ]
+      },
+      {
+        "id": "advanced-native-3898-v1-final",
+        "type": "open",
+        "prompt": "新情境：你本來就想看一齣舞台劇，現在有學生折扣，更加心動，但要先問朋友哪天有空。用一至兩句英文回覆同學。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0078-815bab943290d180.mjs"
+  },
+  {
+    "id": "advanced-native-3905",
+    "number": 2766,
+    "sourceNumber": 3905,
+    "titleZh": "某個環境的運作規則",
+    "titleEn": "the rules of the game",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能說清楚在某個環境要掌握甚麼慣例，以及轉變怎樣影響新手。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3905",
+    "heading": "the rules of the game",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3905-v1-audio",
+        "type": "mc",
+        "prompt": "說話者還在學甚麼？",
+        "answers": [
+          "How people in that workplace actually make decisions."
+        ]
+      },
+      {
+        "id": "advanced-native-3905-v2-reply",
+        "type": "mc",
+        "prompt": "What's been difficult about selling your work online?",
+        "answers": [
+          "I haven't found suitable packaging yet.",
+          "The rules of the game keep changing as I learn them.",
+          "Taking clear photos takes me ages.",
+          "I find it hard to set prices."
+        ]
+      },
+      {
+        "id": "advanced-native-3905-v1-scene",
+        "type": "mc",
+        "prompt": "畫廊沒有明文規定，但當地藝術家都知道，展覽前要先約負責人看作品。新人請教這項慣例。哪句最自然？",
+        "answers": [
+          "Could you explain the rules of the game here?"
+        ]
+      },
+      {
+        "id": "advanced-native-3905-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句說的是真正的遊戲規則，並非本課的比喻用法？",
+        "answers": [
+          "The rules of the game say you must roll a six to start."
+        ]
+      },
+      {
+        "id": "advanced-native-3905-v1-branch",
+        "type": "mc",
+        "prompt": "新義工說：「我剛學會怎樣報更，系統又換了。我是不是學得太慢？」你知道程序已改了三次。怎樣回應？",
+        "answers": [
+          "The rules of the game keep changing. Let me show you the latest steps."
+        ]
+      },
+      {
+        "id": "advanced-native-3905-v1-final",
+        "type": "open",
+        "prompt": "新情境：你剛加入舊物交換群組，以為留言就算留貨，原來要先私訊確認。用一至兩句英文向朋友說明你仍在摸索甚麼，並舉出這個例子。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0079-473533d0d57b3e6c.mjs"
+  },
+  {
+    "id": "advanced-native-3906",
+    "number": 2767,
+    "sourceNumber": 3906,
+    "titleZh": "跟前者的關係比後者更大",
+    "titleEn": "have more to do with one thing than another",
+    "kind": "自然英文 · Natural English",
+    "summary": "能按證據比較兩個解釋，將較有力的一項放在前面，並保留不確定性。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3906",
+    "heading": "have more to do with one thing than another",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3906-v1-audio",
+        "type": "mc",
+        "prompt": "講者認為哪個解釋較有力？",
+        "answers": [
+          "Experience probably mattered more."
+        ]
+      },
+      {
+        "id": "advanced-native-3906-v2-reply",
+        "type": "mc",
+        "prompt": "Why did your second photo turn out better?",
+        "answers": [
+          "It had more to do with the lighting than the camera.",
+          "I moved a little closer.",
+          "The bird finally stood still.",
+          "I used a tripod this time."
+        ]
+      },
+      {
+        "id": "advanced-native-3906-v1-scene",
+        "type": "mc",
+        "prompt": "兩家餐廳供應同樣的菜式，車站旁那家午市較旺。調查顯示多數客人按路程遠近選店。哪句最有根據？",
+        "answers": [
+          "The difference has more to do with location than the food."
+        ]
+      },
+      {
+        "id": "advanced-native-3906-v1-contrast",
+        "type": "mc",
+        "prompt": "你想說練習的影響大於天分，同時保留天分也有作用。哪句把主次倒轉了？",
+        "answers": [
+          "Success has more to do with talent than practice."
+        ]
+      },
+      {
+        "id": "advanced-native-3906-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「長者學得慢，一定是年齡問題。」你發現熟習舊版程式的人，不論年齡都學得較快。怎樣回應才審慎？",
+        "answers": [
+          "It may have more to do with familiarity than age. Let's check who's used the old version."
+        ]
+      },
+      {
+        "id": "advanced-native-3906-v1-final",
+        "type": "open",
+        "prompt": "新情境：同一位講者在小房間演講時人人聽得清楚，換到有回音的大禮堂後，後排便聽不清楚。用一至兩句英文向主辦人比較環境和講者兩個因素，提出較可能的原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0079-473533d0d57b3e6c.mjs"
+  },
+  {
+    "id": "advanced-native-3913",
+    "number": 2768,
+    "sourceNumber": 3913,
+    "titleZh": "很適合某種環境或用途",
+    "titleEn": "be well suited to something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把物件或活動的特點跟環境限制連起來，說明兩者為何配合。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3913",
+    "heading": "be well suited to something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3913-v1-audio",
+        "type": "mc",
+        "prompt": "桌子哪個特點切合課室的需要？",
+        "answers": [
+          "They can be cleared away to make room for rehearsals."
+        ]
+      },
+      {
+        "id": "advanced-native-3913-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you choose this bag for the trip?",
+        "answers": [
+          "It's light and well suited to walking long distances.",
+          "It was the only one I could borrow.",
+          "I liked the bright orange colour.",
+          "It came free with my suitcase."
+        ]
+      },
+      {
+        "id": "advanced-native-3913-v1-scene",
+        "type": "mc",
+        "prompt": "露台很小，只能擺放幾個花盆。這種香草在小盆裏也能長得好。哪句最有根據？",
+        "answers": [
+          "This herb is well suited to growing in small pots."
+        ]
+      },
+      {
+        "id": "advanced-native-3913-v1-contrast",
+        "type": "mc",
+        "prompt": "要判斷一款遊戲是否適合在安靜的候車室玩，哪項最不能說明它切合場地需要？",
+        "answers": [
+          "It won a national sales award last year."
+        ]
+      },
+      {
+        "id": "advanced-native-3913-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我家沒有地方放大單車，附近又有單車徑。」你想介紹一款摺起來可放在書桌下的單車。怎樣說？",
+        "answers": [
+          "This model is well suited to small flats. It folds up under a desk."
+        ]
+      },
+      {
+        "id": "advanced-native-3913-v1-final",
+        "type": "open",
+        "prompt": "新情境：校園午間活動只有十五分鐘，場地只得一張小桌。你想推薦一款只需十分鐘就玩完的紙牌遊戲。用一至兩句英文解釋它為何合適。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0079-473533d0d57b3e6c.mjs"
+  },
+  {
+    "id": "advanced-native-3917",
+    "number": 2769,
+    "sourceNumber": 3917,
+    "titleZh": "特別日子才有的隆重氣氛",
+    "titleEn": "a sense of occasion",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用一項具體安排說明活動為何令人覺得格外重要。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3917",
+    "heading": "a sense of occasion",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3917-v1-audio",
+        "type": "mc",
+        "prompt": "旗幟和樂隊帶來了甚麼效果？",
+        "answers": [
+          "They made the race feel like a special event."
+        ]
+      },
+      {
+        "id": "advanced-native-3917-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you ask the choir to open the ceremony?",
+        "answers": [
+          "We wanted to create a sense of occasion.",
+          "It was the choir's tenth anniversary.",
+          "The pupils had written a song for us.",
+          "We wanted the new members to perform together."
+        ]
+      },
+      {
+        "id": "advanced-native-3917-v1-scene",
+        "type": "mc",
+        "prompt": "社區中心只辦一場小型畢業禮，但逐一讀出每位畢業生的名字，並由校長親自頒證書。哪句最能說明這些安排帶來的氣氛？",
+        "answers": [
+          "The personal touches gave the day a sense of occasion."
+        ]
+      },
+      {
+        "id": "advanced-native-3917-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個場面只有日常的嘈雜感，最不適合用本課說法？",
+        "answers": [
+          "The station was as noisy as usual during the morning rush."
+        ]
+      },
+      {
+        "id": "advanced-native-3917-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「頒獎禮預算有限，怎樣令得獎同學感到這一刻特別？」你想建議親手寫邀請卡。怎樣說？",
+        "answers": [
+          "Handwritten invitations could give it a sense of occasion without costing much."
+        ]
+      },
+      {
+        "id": "advanced-native-3917-v1-final",
+        "type": "open",
+        "prompt": "新情境：祖父八十大壽，一家人只在家吃飯。你把他年輕時的照片放上餐桌，令平常的晚飯顯得特別。用一至兩句英文寫出這個安排帶來的感受。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0079-473533d0d57b3e6c.mjs"
+  },
+  {
+    "id": "advanced-native-3940",
+    "number": 2770,
+    "sourceNumber": 3940,
+    "titleZh": "磨練某人，使其更堅強",
+    "titleEn": "toughen someone up",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能以遇上挫折時前後不同的反應，說明一段經歷如何磨練了自己。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3940",
+    "heading": "toughen someone up",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3940-v1-audio",
+        "type": "mc",
+        "prompt": "這份暑期工令說話者有甚麼轉變？",
+        "answers": [
+          "Complaints are easier to handle now."
+        ]
+      },
+      {
+        "id": "advanced-native-3940-v2-reply",
+        "type": "mc",
+        "prompt": "What did you get out of entering so many auditions?",
+        "answers": [
+          "I made friends with other actors.",
+          "I learnt to prepare at short notice.",
+          "Hearing so many noes toughened me up.",
+          "I found out which roles suit me."
+        ]
+      },
+      {
+        "id": "advanced-native-3940-v1-scene",
+        "type": "mc",
+        "prompt": "阿欣以前一輸棋就整晚睡不着。參加了半年的聯賽，現在即使落敗也能平靜地覆盤。哪句最貼切？",
+        "answers": [
+          "The league has toughened her up."
+        ]
+      },
+      {
+        "id": "advanced-native-3940-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個經歷最不適合用本課說法形容心理上的轉變？",
+        "answers": [
+          "The heavy bags made my arms stronger, but criticism still leaves me in tears."
+        ]
+      },
+      {
+        "id": "advanced-native-3940-v1-branch",
+        "type": "mc",
+        "prompt": "朋友剛被退稿，很難過。他問你：「你以前也會這麼失落嗎？」你想分享自己慢慢學會接受退稿的經歷，又給他一點空間。怎樣回答？",
+        "answers": [
+          "I did. It took a few rejections to toughen me up. Take your time."
+        ]
+      },
+      {
+        "id": "advanced-native-3940-v1-final",
+        "type": "open",
+        "prompt": "新情境：你以前在辯論中一被打斷就會忘詞。經過一季的校際比賽，現在你能鎮定地接着說。用一至兩句英文告訴新隊員這段經歷如何改變了你。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0079-473533d0d57b3e6c.mjs"
+  },
+  {
+    "id": "advanced-native-3943",
+    "number": 2771,
+    "sourceNumber": 3943,
+    "titleZh": "找到共通點",
+    "titleEn": "find common ground",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能指出原本疏遠的兩方在哪一點上有共鳴。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3943",
+    "heading": "find common ground",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3943-v1-audio",
+        "type": "mc",
+        "prompt": "甚麼讓兩人有了話題？",
+        "answers": [
+          "They discovered a hobby they shared."
+        ]
+      },
+      {
+        "id": "advanced-native-3943-v2-reply",
+        "type": "mc",
+        "prompt": "How did you get to know your new flatmate?",
+        "answers": [
+          "We cooked dinner together most nights.",
+          "She showed me round the neighbourhood.",
+          "I helped her put up some shelves.",
+          "We found common ground in our love of jazz."
+        ]
+      },
+      {
+        "id": "advanced-native-3943-v1-scene",
+        "type": "mc",
+        "prompt": "街坊想把空地改成花園，店主想建停車場，但雙方都主張保留老樹。哪句準確概括進展？",
+        "answers": [
+          "They've found common ground on saving the trees."
+        ]
+      },
+      {
+        "id": "advanced-native-3943-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一組人仍然沒有找到任何共通點？",
+        "answers": [
+          "They compared their plans but couldn't agree on a single aim."
+        ]
+      },
+      {
+        "id": "advanced-native-3943-v1-branch",
+        "type": "mc",
+        "prompt": "妹妹擔心跟來自外地的交換生沒話題。你知道她愛看偵探小說，但不清楚對方的喜好。怎樣鼓勵她試探一下？",
+        "answers": [
+          "Ask what she likes reading. You might find common ground there."
+        ]
+      },
+      {
+        "id": "advanced-native-3943-v1-final",
+        "type": "open",
+        "prompt": "新情境：校方想提早開課，家長希望延遲，但雙方都想縮短學生早上等校巴的時間。用一至兩句英文向家長會報告雙方哪一點看法一致。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0079-473533d0d57b3e6c.mjs"
+  },
+  {
+    "id": "advanced-native-3949",
+    "number": 2772,
+    "sourceNumber": 3949,
+    "titleZh": "建立感情",
+    "titleEn": "build a bond",
+    "kind": "自然英文 · Natural English",
+    "summary": "能交代哪段共同經歷令彼此變得親近。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3949",
+    "heading": "build a bond",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3949-v1-audio",
+        "type": "mc",
+        "prompt": "兩人一起照顧兔子後有甚麼變化？",
+        "answers": [
+          "They grew close enough to share personal things."
+        ]
+      },
+      {
+        "id": "advanced-native-3949-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you still visit your old piano teacher?",
+        "answers": [
+          "She gives me advice on teaching.",
+          "We built a bond over ten years of lessons.",
+          "She lets me use her grand piano.",
+          "I help her organise student concerts."
+        ]
+      },
+      {
+        "id": "advanced-native-3949-v1-scene",
+        "type": "mc",
+        "prompt": "新來的護老院義工每星期陪陳伯看舊照片。幾個月後，陳伯開始跟她談年輕時的心事。哪句最合適？",
+        "answers": [
+          "The volunteer has built a bond with Mr Chan."
+        ]
+      },
+      {
+        "id": "advanced-native-3949-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項資料最不足以說明兩人已建立感情？",
+        "answers": [
+          "We sign in at the same desk but have never spoken."
+        ]
+      },
+      {
+        "id": "advanced-native-3949-v1-branch",
+        "type": "mc",
+        "prompt": "朋友剛領養小狗，第一天牠還不肯靠近。怎樣安慰朋友，讓他明白親近需要時間？",
+        "answers": [
+          "Give it time. Little daily routines can help you build a bond."
+        ]
+      },
+      {
+        "id": "advanced-native-3949-v1-final",
+        "type": "open",
+        "prompt": "新情境：你和表弟以前很少見面。去年夏天你們每天一起修理爺爺的舊單車，現在經常互訴心事。用一至兩句英文說明這段經歷對你們的關係有何影響。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0079-473533d0d57b3e6c.mjs"
+  },
+  {
+    "id": "advanced-native-3951",
+    "number": 2773,
+    "sourceNumber": 3951,
+    "titleZh": "令某人成為支持者",
+    "titleEn": "turn someone into a supporter",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明哪段經歷使旁觀者開始支持一項計劃。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3951",
+    "heading": "turn someone into a supporter",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3951-v1-audio",
+        "type": "mc",
+        "prompt": "這次到訪怎樣改變了說話者？",
+        "answers": [
+          "A curious visitor became a regular donor."
+        ]
+      },
+      {
+        "id": "advanced-native-3951-v2-reply",
+        "type": "mc",
+        "prompt": "What happened after the public meeting about the new park?",
+        "answers": [
+          "The council published a revised map.",
+          "Several residents wrote to the paper.",
+          "The plans for better access turned some critics into supporters.",
+          "We asked for a second meeting."
+        ]
+      },
+      {
+        "id": "advanced-native-3951-v1-scene",
+        "type": "mc",
+        "prompt": "兩名街坊原本只來看維修工作坊，體驗後卻主動替工作坊籌款。哪句最貼切？",
+        "answers": [
+          "The workshop turned them into supporters."
+        ]
+      },
+      {
+        "id": "advanced-native-3951-v1-contrast",
+        "type": "mc",
+        "prompt": "哪種反應最不足以說明展覽令參觀者成為保育計劃的支持者？",
+        "answers": [
+          "They took a leaflet but remained opposed to the plan."
+        ]
+      },
+      {
+        "id": "advanced-native-3951-v1-branch",
+        "type": "mc",
+        "prompt": "同伴說：「今晚有三百人聽簡介，大家都支持我們了！」你只知道有二十人願意幫忙。怎樣肯定成果又避免誇大？",
+        "answers": [
+          "It turned some visitors into supporters. Twenty offered to help."
+        ]
+      },
+      {
+        "id": "advanced-native-3951-v1-final",
+        "type": "open",
+        "prompt": "新情境：你起初懷疑流動圖書館有甚麼用，看到偏遠村落的小朋友排隊借書後，便加入了支持計劃的聯署。用一至兩句英文說出轉變的原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0080-8aa9d7aa39f5a9a3.mjs"
+  },
+  {
+    "id": "advanced-native-3955",
+    "number": 2774,
+    "sourceNumber": 3955,
+    "titleZh": "純粹為了事情本身",
+    "titleEn": "for its own sake",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能分清事情本身的吸引力和做這件事另有所求的情況。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3955",
+    "heading": "for its own sake",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3955-v1-audio",
+        "type": "mc",
+        "prompt": "現在甚麼驅使說話者畫畫？",
+        "answers": [
+          "The pleasure of painting itself."
+        ]
+      },
+      {
+        "id": "advanced-native-3955-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you studying astronomy?",
+        "answers": [
+          "I need another credit this term.",
+          "I'd like to understand my new telescope better.",
+          "I enjoy learning for its own sake.",
+          "I want to teach science one day."
+        ]
+      },
+      {
+        "id": "advanced-native-3955-v1-scene",
+        "type": "mc",
+        "prompt": "公司的舊標誌一直很受歡迎。主管只因為太久沒改，便堅持換掉它。設計師想質疑這個動機。哪句最貼切？",
+        "answers": [
+          "This feels like change for its own sake."
+        ]
+      },
+      {
+        "id": "advanced-native-3955-v1-contrast",
+        "type": "mc",
+        "prompt": "哪位跑手最不適合說自己純粹為了跑步本身而跑？",
+        "answers": [
+          "I only run to qualify for the team."
+        ]
+      },
+      {
+        "id": "advanced-native-3955-v1-branch",
+        "type": "mc",
+        "prompt": "隊友問：「你反對提高排練難度嗎？」你願意挑戰難度，但希望每次都有具體學習目標。怎樣說？",
+        "answers": [
+          "I'm happy to stretch us, but let's avoid difficulty for its own sake."
+        ]
+      },
+      {
+        "id": "advanced-native-3955-v1-final",
+        "type": "open",
+        "prompt": "新情境：朋友問你為何沒有演出、也不打算考試，卻仍然每晚跳舞。用一至兩句英文解釋你的樂趣所在。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0080-8aa9d7aa39f5a9a3.mjs"
+  },
+  {
+    "id": "advanced-native-3956",
+    "number": 2775,
+    "sourceNumber": 3956,
+    "titleZh": "過分逼迫自己",
+    "titleEn": "push yourself too hard",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據負荷過重的跡象表達關心，並分清誰在施壓。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3956",
+    "heading": "push yourself too hard",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3956-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣看待這次出錯？",
+        "answers": [
+          "They took on more work than they could handle."
+        ]
+      },
+      {
+        "id": "advanced-native-3956-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you cut your rehearsal short?",
+        "answers": [
+          "Someone else had booked the room.",
+          "My lift arrived early.",
+          "I'd already worked through the tricky bits.",
+          "I could tell I was pushing myself too hard."
+        ]
+      },
+      {
+        "id": "advanced-native-3956-v1-scene",
+        "type": "mc",
+        "prompt": "阿朗自己決定每晚溫習到凌晨三時。現在他上課常打瞌睡，連筆記也抄錯。哪句最能說明問題？",
+        "answers": [
+          "He's pushing himself too hard."
+        ]
+      },
+      {
+        "id": "advanced-native-3956-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最不適合用來說明自己用力過度？",
+        "answers": [
+          "I set a demanding target, but I still have plenty of energy afterwards."
+        ]
+      },
+      {
+        "id": "advanced-native-3956-v1-branch",
+        "type": "mc",
+        "prompt": "朋友為市集趕製手工袋，已連續兩晚通宵。你想表達關心，並主動分擔包裝工作。怎樣說？",
+        "answers": [
+          "You're pushing yourself too hard. Let me pack the bags."
+        ]
+      },
+      {
+        "id": "advanced-native-3956-v1-final",
+        "type": "open",
+        "prompt": "新情境：你為攝影展每天放工後都修圖至深夜，開始連選過哪些相片也記不清。用一至兩句英文向拍檔反省自己的做法，並提出今晚的調整。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0080-8aa9d7aa39f5a9a3.mjs"
+  },
+  {
+    "id": "advanced-native-3966",
+    "number": 2776,
+    "sourceNumber": 3966,
+    "titleZh": "銜接進階訓練的培育計劃",
+    "titleEn": "feeder programme",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出一項培育計劃銜接哪個隊伍或課程，並說清楚入選條件。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3966",
+    "heading": "feeder programme",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3966-v1-audio",
+        "type": "mc",
+        "prompt": "球會跟區隊有甚麼關係？",
+        "answers": [
+          "The club prepares players who may go on to join the district team."
+        ]
+      },
+      {
+        "id": "advanced-native-3966-v2-reply",
+        "type": "mc",
+        "prompt": "How did you get into the city youth orchestra?",
+        "answers": [
+          "I sent in a recording and got invited to a second round.",
+          "I first played with them as a substitute and later won a permanent place.",
+          "I came through its feeder programme for young string players.",
+          "My violin teacher encouraged me to audition last year."
+        ]
+      },
+      {
+        "id": "advanced-native-3966-v1-scene",
+        "type": "mc",
+        "prompt": "青年劇團開辦基礎表演班。導師會跟進學員的進度，推薦合適人選參加劇團的正式選角。怎樣向家長介紹這個班？",
+        "answers": [
+          "The class serves as a feeder programme for the youth theatre company."
+        ]
+      },
+      {
+        "id": "advanced-native-3966-v1-contrast",
+        "type": "mc",
+        "prompt": "以下三項活動都有教練指導。哪一項最不適合稱為 feeder programme？",
+        "answers": [
+          "A holiday sailing course is purely for fun and has no link to a racing team."
+        ]
+      },
+      {
+        "id": "advanced-native-3966-v1-branch",
+        "type": "mc",
+        "prompt": "家長問：「女兒完成羽毛球基礎訓練，就一定入到精英隊嗎？」精英隊每年只挑選少數學員。教練怎樣回答最清楚？",
+        "answers": [
+          "It’s a feeder programme for the squad, but she’ll still need to earn a place at the trials."
+        ]
+      },
+      {
+        "id": "advanced-native-3966-v1-final",
+        "type": "open",
+        "prompt": "校園電台辦了一個新人工作坊，教學生訪問技巧，再邀請表現出色的學員試做午間節目主持。用一至兩句英文向同學介紹工作坊的作用和試做安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0080-8aa9d7aa39f5a9a3.mjs"
+  },
+  {
+    "id": "advanced-native-3973",
+    "number": 2777,
+    "sourceNumber": 3973,
+    "titleZh": "……的寫照",
+    "titleEn": "a mirror of",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以看得見的細節說明較大環境的變化。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3973",
+    "heading": "a mirror of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3973-v1-audio",
+        "type": "mc",
+        "prompt": "說話者如何理解名冊上的人數變化？",
+        "answers": [
+          "It reflects how much the town has grown."
+        ]
+      },
+      {
+        "id": "advanced-native-3973-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you collect old restaurant menus?",
+        "answers": [
+          "I use them to plan themed dinners.",
+          "My grandparents ran a restaurant.",
+          "They're a mirror of changing tastes.",
+          "I love the hand-drawn illustrations."
+        ]
+      },
+      {
+        "id": "advanced-native-3973-v1-scene",
+        "type": "mc",
+        "prompt": "區內愈來愈多人輪班，巴士公司因而增設多班通宵車。你想以時間表說明居民作息的變化。哪句最貼切？",
+        "answers": [
+          "The timetable is a mirror of changing work patterns."
+        ]
+      },
+      {
+        "id": "advanced-native-3973-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的鏡子沒有「寫照」的意思？",
+        "answers": [
+          "The mirror above the counter lets the cashier see the door."
+        ]
+      },
+      {
+        "id": "advanced-native-3973-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「單憑這本相簿就知道當年全港家庭怎樣過節了！」裏面只有你家三代的照片。怎樣肯定價值又收窄範圍？",
+        "answers": [
+          "It's a mirror of our own family traditions, at least."
+        ]
+      },
+      {
+        "id": "advanced-native-3973-v1-final",
+        "type": "open",
+        "prompt": "新情境：區內小家庭增加，超市貨架上的小包裝食品也愈來愈多。用一至兩句英文向訪客說明貨架如何反映這個轉變。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0080-8aa9d7aa39f5a9a3.mjs"
+  },
+  {
+    "id": "advanced-native-3983",
+    "number": 2778,
+    "sourceNumber": 3983,
+    "titleZh": "剛好嵌入定位",
+    "titleEn": "slot into place",
+    "kind": "自然英文 · Natural English",
+    "summary": "能描述零件如何嵌入指定位置，並分清對準和裝妥兩個階段。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3983",
+    "heading": "slot into place",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3983-v1-audio",
+        "type": "mc",
+        "prompt": "把紙盤調轉後，情況有甚麼改變？",
+        "answers": [
+          "The tray fitted neatly where it belonged."
+        ]
+      },
+      {
+        "id": "advanced-native-3983-v2-reply",
+        "type": "mc",
+        "prompt": "How did you get the shelf to fit inside that narrow cabinet?",
+        "answers": [
+          "I took the door off so I had room to turn the shelf.",
+          "I asked a friend to guide the far end in.",
+          "I moved the supports down a little to give myself more room.",
+          "I tipped it slightly and it slotted into place."
+        ]
+      },
+      {
+        "id": "advanced-native-3983-v1-scene",
+        "type": "mc",
+        "prompt": "你在組裝模型屋。屋頂兩邊的凸片順着牆身的凹槽滑到底，屋頂平貼牆頂，沒有空隙。怎樣描述這個結果？",
+        "answers": [
+          "Both tabs have slotted into place and the roof sits flat."
+        ]
+      },
+      {
+        "id": "advanced-native-3983-v1-contrast",
+        "type": "mc",
+        "prompt": "有人說電筒的電池蓋已經嵌好了。以下哪個觀察最能推翻這個說法？",
+        "answers": [
+          "One edge is caught on the rim and the cover is sticking up."
+        ]
+      },
+      {
+        "id": "advanced-native-3983-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「我看見收納盒內有兩條槽，但這塊分隔板只入了一半，是否要大力拍下去？」你剛發現一邊放歪了，怎樣回應最有幫助？",
+        "answers": [
+          "Lift it out and line up both edges. It should slot into place quite easily."
+        ]
+      },
+      {
+        "id": "advanced-native-3983-v1-final",
+        "type": "open",
+        "prompt": "你替棋會寫摺疊棋盤的使用說明。棋盤中央有一塊可拆下的木條，窄的一端要先放進槽內，裝好後木條會跟棋盤表面齊平。用一至兩句英文交代做法和怎樣確認已裝妥。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0080-8aa9d7aa39f5a9a3.mjs"
+  },
+  {
+    "id": "advanced-native-3996",
+    "number": 2779,
+    "sourceNumber": 3996,
+    "titleZh": "以某種外在形式呈現",
+    "titleEn": "come wrapped in",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能分清傳達的內容和用來傳達它的形式。",
+    "course": "advanced-native",
+    "slug": "advanced-native-3996",
+    "heading": "come wrapped in",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-3996-v1-audio",
+        "type": "mc",
+        "prompt": "爸爸怎樣提醒孩子？",
+        "answers": [
+          "He used humour to get a serious point across."
+        ]
+      },
+      {
+        "id": "advanced-native-3996-v2-reply",
+        "type": "mc",
+        "prompt": "What do you like about that cartoon?",
+        "answers": [
+          "The characters sound like my friends.",
+          "Each episode is only ten minutes long.",
+          "I like drawing the animals in it.",
+          "The science comes wrapped in adventure."
+        ]
+      },
+      {
+        "id": "advanced-native-3996-v1-scene",
+        "type": "mc",
+        "prompt": "戲劇講述兩位鄰居爭一個車位，觀眾笑過後才發現劇本在批評貪心。哪句最能交代手法？",
+        "answers": [
+          "The criticism comes wrapped in comedy."
+        ]
+      },
+      {
+        "id": "advanced-native-3996-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句不屬於本課的比喻用法？",
+        "answers": [
+          "The vase came wrapped in newspaper."
+        ]
+      },
+      {
+        "id": "advanced-native-3996-v1-branch",
+        "type": "mc",
+        "prompt": "朋友收到一句「你真勇敢，竟然穿這件衣服出門」，不肯定對方是否挖苦她。你沒聽見語氣。怎樣回應較周全？",
+        "answers": [
+          "Sometimes criticism comes wrapped in a compliment. How did they say it?"
+        ]
+      },
+      {
+        "id": "advanced-native-3996-v1-final",
+        "type": "open",
+        "prompt": "新情境：學校的音樂劇用朗朗上口的歌曲提醒同學減少浪費食物。用一至兩句英文為校刊介紹這個表達手法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0080-8aa9d7aa39f5a9a3.mjs"
+  },
+  {
+    "id": "advanced-native-4022",
+    "number": 2780,
+    "sourceNumber": 4022,
+    "titleZh": "應付……的要求",
+    "titleEn": "meet the demands of",
+    "kind": "自然英文 · Natural English",
+    "summary": "能列出一項實際負擔，再說明如何應付。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4022",
+    "heading": "meet the demands of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4022-v1-audio",
+        "type": "mc",
+        "prompt": "說話者需要解決甚麼問題？",
+        "answers": [
+          "Arranging childcare to fit the working hours."
+        ]
+      },
+      {
+        "id": "advanced-native-4022-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you move closer to the theatre?",
+        "answers": [
+          "It helps me meet the demands of touring season.",
+          "My old flat was too small.",
+          "Two friends needed a flatmate.",
+          "I wanted to walk home after shows."
+        ]
+      },
+      {
+        "id": "advanced-native-4022-v1-scene",
+        "type": "mc",
+        "prompt": "麵包店平日兩人當值。接下連續一個月每天清晨送貨的訂單後，店主增聘一人輪班。哪句最能解釋增聘的目的？",
+        "answers": [
+          "The extra baker will help meet the demands of the new contract."
+        ]
+      },
+      {
+        "id": "advanced-native-4022-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最不足以證明小梅能應付寄宿學校舍監的實際工作？",
+        "answers": [
+          "She passed the interview but hasn't started yet."
+        ]
+      },
+      {
+        "id": "advanced-native-4022-v1-branch",
+        "type": "mc",
+        "prompt": "同事擔心未能兼顧新主管職務和原本的前線工作。你有權分配更表。怎樣提出實際支援？",
+        "answers": [
+          "To help you meet the demands of the new role, I can give two of your shifts to Ben."
+        ]
+      },
+      {
+        "id": "advanced-native-4022-v1-final",
+        "type": "open",
+        "prompt": "新情境：樂團每週要排練四晚。為了應付演出季的安排，你把大部分功課移到午飯時間做。用一至兩句英文向同學解釋。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0081-5d5cd956ccbfd5f7.mjs"
+  },
+  {
+    "id": "advanced-native-4044",
+    "number": 2781,
+    "sourceNumber": 4044,
+    "titleZh": "有明確目標地訓練",
+    "titleEn": "train with purpose",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出想改善的項目和配合該目標的操練。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4044",
+    "heading": "train with purpose",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4044-v1-audio",
+        "type": "mc",
+        "prompt": "泳手怎樣改變了練習方式？",
+        "answers": [
+          "Each drill now targets a particular weakness."
+        ]
+      },
+      {
+        "id": "advanced-native-4044-v2-reply",
+        "type": "mc",
+        "prompt": "What has your new coach taught you?",
+        "answers": [
+          "She's taught me to train with purpose.",
+          "I can pace myself better now.",
+          "I've learnt a new way to serve.",
+          "She showed me how to read an opponent's movements."
+        ]
+      },
+      {
+        "id": "advanced-native-4044-v1-scene",
+        "type": "mc",
+        "prompt": "阿晴接高球時經常判斷錯落點。她請拍檔從不同角度打高球，逐次記錄自己站位是否準確。哪句最貼切？",
+        "answers": [
+          "She's training with purpose."
+        ]
+      },
+      {
+        "id": "advanced-native-4044-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個做法最不符合本課所說的訓練方式？",
+        "answers": [
+          "I copy a random routine without knowing what it's for."
+        ]
+      },
+      {
+        "id": "advanced-native-4044-v1-branch",
+        "type": "mc",
+        "prompt": "隊員說：「今天只有十五分鐘，不如取消吧。」你想利用這段時間改善交棒。怎樣回應？",
+        "answers": [
+          "We can still train with purpose. Let's work on handovers."
+        ]
+      },
+      {
+        "id": "advanced-native-4044-v1-final",
+        "type": "open",
+        "prompt": "新情境：你射箭時最後幾箭總是偏左，於是決定每輪記下最後三箭的落點。用一至兩句英文說明你打算如何有目標地訓練。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0081-5d5cd956ccbfd5f7.mjs"
+  },
+  {
+    "id": "advanced-native-4056",
+    "number": 2782,
+    "sourceNumber": 4056,
+    "titleZh": "在兩者之間優先選擇其一",
+    "titleEn": "choose one thing over another",
+    "kind": "自然英文 · Natural English",
+    "summary": "能按正確次序交代取捨。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4056",
+    "heading": "choose one thing over another",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4056-v1-audio",
+        "type": "mc",
+        "prompt": "說話者最終怎樣選？",
+        "answers": [
+          "Feeling comfortable mattered more than looking stylish."
+        ]
+      },
+      {
+        "id": "advanced-native-4056-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you send the parcel by courier?",
+        "answers": [
+          "I wanted proof of delivery.",
+          "I chose speed over cost this time.",
+          "They collect parcels from my office.",
+          "The post office was closed."
+        ]
+      },
+      {
+        "id": "advanced-native-4056-v1-scene",
+        "type": "mc",
+        "prompt": "宿舍有兩個選擇。阿文放棄寬敞的雙人房，選了狹小的單人房，因為想獨處。哪句最準確？",
+        "answers": [
+          "He chose privacy over space."
+        ]
+      },
+      {
+        "id": "advanced-native-4056-v1-contrast",
+        "type": "mc",
+        "prompt": "哪位最不適合說自己把質素看得比數量重要？",
+        "answers": [
+          "I took ten flimsy folders instead of two sturdy ones because I needed ten."
+        ]
+      },
+      {
+        "id": "advanced-native-4056-v1-branch",
+        "type": "mc",
+        "prompt": "拍檔想趕在午飯前刊出訪問，但有兩個人名仍未核實。你主張先查清楚。怎樣說？",
+        "answers": [
+          "Let's choose accuracy over speed and check both names."
+        ]
+      },
+      {
+        "id": "advanced-native-4056-v1-final",
+        "type": "open",
+        "prompt": "新情境：回程有兩條路，近路照明不足，遠路有街燈。你寧願多走十分鐘。用一至兩句英文向同行朋友說明取捨。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0082-d55be6334cd3b3b7.mjs"
+  },
+  {
+    "id": "advanced-native-4059",
+    "number": 2783,
+    "sourceNumber": 4059,
+    "titleZh": "未到時候就已經如此",
+    "titleEn": "before their time",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能以預期年期作比較，指出人或物為何過早出現老化或損耗。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4059",
+    "heading": "before their time",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4059-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣看這雙靴的損耗？",
+        "answers": [
+          "The boots wore out sooner than the speaker expected."
+        ]
+      },
+      {
+        "id": "advanced-native-4059-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you keep the outdoor cushions under cover when it rains?",
+        "answers": [
+          "I don’t want them to wear out before their time.",
+          "They take ages to dry once they get wet.",
+          "I like having somewhere dry to sit after a shower.",
+          "It saves me having to wash off the mud afterwards."
+        ]
+      },
+      {
+        "id": "advanced-native-4059-v1-scene",
+        "type": "mc",
+        "prompt": "學校買了一批預計可用八年的平板電腦。用了兩年後，所需軟件已不再支援這個型號，校方只好讓它們退役。哪句最能表達惋惜之情？",
+        "answers": [
+          "We had to retire the tablets well before their time."
+        ]
+      },
+      {
+        "id": "advanced-native-4059-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪句的 before my time 表示某件事發生時，說話者還沒有加入那個團體？",
+        "answers": [
+          "That was the club’s first match, years before my time there."
+        ]
+      },
+      {
+        "id": "advanced-native-4059-v1-branch",
+        "type": "mc",
+        "prompt": "隊友說：「這些網球拍還很好用，有了新款就要把舊的全換掉嗎？」你打算先換線，讓球拍多用一段時間。怎樣回答最貼切？",
+        "answers": [
+          "Let’s get them restrung. There’s no need to retire them before their time."
+        ]
+      },
+      {
+        "id": "advanced-native-4059-v1-final",
+        "type": "open",
+        "prompt": "戲劇學會的一批戲服本可用上好幾季，現在才穿了一季，卻因每次排練後都用力刷洗而磨薄。用一至兩句英文向學會指出問題，並建議較溫和的清潔方法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0082-d55be6334cd3b3b7.mjs"
+  },
+  {
+    "id": "advanced-native-4071",
+    "number": 2784,
+    "sourceNumber": 4071,
+    "titleZh": "某事背後的原因",
+    "titleEn": "the reason behind something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能分清事情本身、背後原因和後來的影響。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4071",
+    "heading": "the reason behind something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4071-v1-audio",
+        "type": "mc",
+        "prompt": "哪件事促成圖書館改動開放時間？",
+        "answers": [
+          "Two employees had left."
+        ]
+      },
+      {
+        "id": "advanced-native-4071-v2-reply",
+        "type": "mc",
+        "prompt": "What would you like to know about the school trip being cancelled?",
+        "answers": [
+          "Could we go next term instead?",
+          "Has anyone told the parents yet?",
+          "I'd like to know the reason behind the cancellation.",
+          "Will we get our money back?"
+        ]
+      },
+      {
+        "id": "advanced-native-4071-v1-scene",
+        "type": "mc",
+        "prompt": "公司突然搬遷。主管已給你新地址和搬遷日期，你仍想知道是甚麼促使公司搬走。怎樣問？",
+        "answers": [
+          "What's the reason behind the move?"
+        ]
+      },
+      {
+        "id": "advanced-native-4071-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句不適合用來回答「為何改用電子門票」？",
+        "answers": [
+          "After the switch, queues got shorter."
+        ]
+      },
+      {
+        "id": "advanced-native-4071-v1-branch",
+        "type": "mc",
+        "prompt": "同事突然不再出席午餐聚會。有人斷言她對大家不滿，你其實並不知情。怎樣制止猜測？",
+        "answers": [
+          "We don't know the reason behind it. Let's ask her privately."
+        ]
+      },
+      {
+        "id": "advanced-native-4071-v1-final",
+        "type": "open",
+        "prompt": "新情境：你把合唱團排練由星期五改到星期四，因為禮堂星期五要維修。用一至兩句英文向團員解釋調動的原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0082-d55be6334cd3b3b7.mjs"
+  },
+  {
+    "id": "advanced-native-4076",
+    "number": 2785,
+    "sourceNumber": 4076,
+    "titleZh": "……的基本日常工作",
+    "titleEn": "the bread and butter of",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能用一項常做且重要的工作說明某行業或活動的日常核心。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4076",
+    "heading": "the bread and butter of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4076-v1-audio",
+        "type": "mc",
+        "prompt": "說話者想讓新人明白甚麼？",
+        "answers": [
+          "Routine animal care is central to the work."
+        ]
+      },
+      {
+        "id": "advanced-native-4076-v2-reply",
+        "type": "mc",
+        "prompt": "What do trainee reporters spend their time doing?",
+        "answers": [
+          "They practise interviewing people.",
+          "They go to local meetings.",
+          "They rewrite stories with an editor.",
+          "Checking facts is the bread and butter of reporting."
+        ]
+      },
+      {
+        "id": "advanced-native-4076-v1-scene",
+        "type": "mc",
+        "prompt": "社區戲院每年辦一次首映禮，但每天都要安排場次和檢查放映器材。哪句說明日常營運的核心？",
+        "answers": [
+          "Scheduling and equipment checks are the bread and butter of running the cinema."
+        ]
+      },
+      {
+        "id": "advanced-native-4076-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合形容為圖書館借閱部的日常核心工作？",
+        "answers": [
+          "Hosting a royal visit once in fifty years."
+        ]
+      },
+      {
+        "id": "advanced-native-4076-v1-branch",
+        "type": "mc",
+        "prompt": "新隊員嫌音階練習單調。你想承認感受，再說明這是學琴的基本功。怎樣說？",
+        "answers": [
+          "I know it gets repetitive, but scales are the bread and butter of piano practice."
+        ]
+      },
+      {
+        "id": "advanced-native-4076-v1-final",
+        "type": "open",
+        "prompt": "新情境：你是遠足會義工，朋友以為你只負責帶隊看風景。用一至兩句英文告訴他，查核路線和點算人數才是每次帶隊的基本工作。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0082-d55be6334cd3b3b7.mjs"
+  },
+  {
+    "id": "advanced-native-4085",
+    "number": 2786,
+    "sourceNumber": 4085,
+    "titleZh": "學會如何學習",
+    "titleEn": "learn how to learn",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出自己試過哪些方法，以及怎樣判斷哪種較有效。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4085",
+    "heading": "learn how to learn",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4085-v1-audio",
+        "type": "mc",
+        "prompt": "比較結果有甚麼作用？",
+        "answers": [
+          "It helped the students judge which study methods worked for them."
+        ]
+      },
+      {
+        "id": "advanced-native-4085-v2-reply",
+        "type": "mc",
+        "prompt": "What did you gain from going back to college?",
+        "answers": [
+          "I made friends from different trades.",
+          "I became more confident speaking in public.",
+          "I earned a qualification in design.",
+          "I learnt how to learn on my own."
+        ]
+      },
+      {
+        "id": "advanced-native-4085-v1-scene",
+        "type": "mc",
+        "prompt": "嘉敏試過畫圖、錄音和寫摘要，再按每次小測的表現調整讀書方式。哪句最能概括她在培養的能力？",
+        "answers": [
+          "She's learning how to learn."
+        ]
+      },
+      {
+        "id": "advanced-native-4085-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子最不能說明學生掌握了學習方法？",
+        "answers": [
+          "He copied the answers once and couldn't explain how to tackle the next exercise."
+        ]
+      },
+      {
+        "id": "advanced-native-4085-v1-branch",
+        "type": "mc",
+        "prompt": "家長問：「這堂導修課沒有派額外練習，孩子學到甚麼？」你想以學生比較兩種筆記方法為例。怎樣說？",
+        "answers": [
+          "They're learning how to learn by comparing two ways of taking notes."
+        ]
+      },
+      {
+        "id": "advanced-native-4085-v1-final",
+        "type": "open",
+        "prompt": "新情境：你學結他時比較了兩種練習方法，發現分段練習比每次從頭彈到尾更適合自己。用一至兩句英文向朋友解釋你在音樂以外的收穫。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0082-d55be6334cd3b3b7.mjs"
+  },
+  {
+    "id": "advanced-native-4102",
+    "number": 2787,
+    "sourceNumber": 4102,
+    "titleZh": "踏出學習……的第一步",
+    "titleEn": "take your first steps in",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出入門時親自做過的事，避免誇大熟練程度。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4102",
+    "heading": "take your first steps in",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4102-v1-audio",
+        "type": "mc",
+        "prompt": "說話者在回憶甚麼？",
+        "answers": [
+          "An early attempt at using a camera."
+        ]
+      },
+      {
+        "id": "advanced-native-4102-v2-reply",
+        "type": "mc",
+        "prompt": "How did you get started in radio?",
+        "answers": [
+          "I joined a weekend course for presenters.",
+          "I took my first steps in broadcasting at school.",
+          "I read the weather for a local station.",
+          "I helped my aunt record interviews."
+        ]
+      },
+      {
+        "id": "advanced-native-4102-v1-scene",
+        "type": "mc",
+        "prompt": "小恩剛在工作坊第一次親手縫好一個布袋，仍需導師逐步指導。哪句最貼切？",
+        "answers": [
+          "She's taken her first steps in sewing."
+        ]
+      },
+      {
+        "id": "advanced-native-4102-v1-contrast",
+        "type": "mc",
+        "prompt": "誰最不適合說自己已踏出學習木工的第一步？",
+        "answers": [
+          "I'm thinking about trying it, but I haven't started."
+        ]
+      },
+      {
+        "id": "advanced-native-4102-v1-branch",
+        "type": "mc",
+        "prompt": "朋友第一次試寫劇本，只寫成一幕就很氣餒。怎樣肯定他的起步，又不誇大成果？",
+        "answers": [
+          "You've taken your first steps in playwriting. Shall we read the scene together?"
+        ]
+      },
+      {
+        "id": "advanced-native-4102-v1-final",
+        "type": "open",
+        "prompt": "新情境：去年暑假你在舅父的餅店第一次學做麵包，幫忙量材料和搓麵糰。用一至兩句英文介紹這段入門經歷。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0083-5b9d70550e632799.mjs"
+  },
+  {
+    "id": "advanced-native-4109",
+    "number": 2788,
+    "sourceNumber": 4109,
+    "titleZh": "匆忙地",
+    "titleEn": "in a rush",
+    "kind": "自然英文 · Natural English",
+    "summary": "能分清因時間緊迫而匆忙和因熟練而迅速。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4109",
+    "heading": "in a rush",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4109-v1-audio",
+        "type": "mc",
+        "prompt": "說話者當時怎樣收拾行李？",
+        "answers": [
+          "There was little time because the taxi was waiting."
+        ]
+      },
+      {
+        "id": "advanced-native-4109-v2-reply",
+        "type": "mc",
+        "prompt": "Why is the handwriting so hard to read?",
+        "answers": [
+          "I wrote it in a rush before the bell.",
+          "My pen was running out of ink.",
+          "I was writing on a moving bus.",
+          "I had to use my left hand."
+        ]
+      },
+      {
+        "id": "advanced-native-4109-v1-scene",
+        "type": "mc",
+        "prompt": "離直播只餘兩分鐘，主持人匆匆掃過剛收到的稿件，沒時間細看。哪句最準確？",
+        "answers": [
+          "She read the script in a rush."
+        ]
+      },
+      {
+        "id": "advanced-native-4109-v1-contrast",
+        "type": "mc",
+        "prompt": "誰最不適合用本課說法形容自己當時的狀態？",
+        "answers": [
+          "I finished quickly because I know the routine. I had all morning."
+        ]
+      },
+      {
+        "id": "advanced-native-4109-v1-branch",
+        "type": "mc",
+        "prompt": "同事正要趕尾班車，你想請他仔細看一份長報告，但可以明天才交。怎樣說較體貼？",
+        "answers": [
+          "You're in a rush. Let's go through it tomorrow."
+        ]
+      },
+      {
+        "id": "advanced-native-4109-v1-final",
+        "type": "open",
+        "prompt": "新情境：你早上起晚了，趕着上學，帶錯了課本。用一至兩句英文向同桌說明經過。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0083-5b9d70550e632799.mjs"
+  },
+  {
+    "id": "advanced-native-4148",
+    "number": 2789,
+    "sourceNumber": 4148,
+    "titleZh": "回頭再看先前的內容",
+    "titleEn": "go back to something",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能指明要回看哪份資料，以及想核對甚麼。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4148",
+    "heading": "go back to something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4148-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為何保留指示？",
+        "answers": [
+          "To check the baking time again."
+        ]
+      },
+      {
+        "id": "advanced-native-4148-v2-reply",
+        "type": "mc",
+        "prompt": "How did you check the spelling of the guest's name?",
+        "answers": [
+          "I phoned her assistant.",
+          "I checked the name on her website.",
+          "I asked her to spell it for me.",
+          "I went back to the original email."
+        ]
+      },
+      {
+        "id": "advanced-native-4148-v1-scene",
+        "type": "mc",
+        "prompt": "討論來到第十張投影片，你記得第一張有一幅地圖，想再看一次。怎樣提議？",
+        "answers": [
+          "Can we go back to the first slide?"
+        ]
+      },
+      {
+        "id": "advanced-native-4148-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句不屬於重看或重聽資料的意思？",
+        "answers": [
+          "I went back to the café to collect my umbrella."
+        ]
+      },
+      {
+        "id": "advanced-native-4148-v1-branch",
+        "type": "mc",
+        "prompt": "拍檔記得訪問對象說星期六，你記得是星期日。你們有原聲錄音。怎樣客氣地提出核實？",
+        "answers": [
+          "Shall we go back to the recording and check?"
+        ]
+      },
+      {
+        "id": "advanced-native-4148-v1-final",
+        "type": "open",
+        "prompt": "新情境：讀書會討論小說結局時，你記起第一頁有一個線索。用一至兩句英文邀請組員重看，找出誰有鎖匙。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0083-5b9d70550e632799.mjs"
+  },
+  {
+    "id": "advanced-native-4152",
+    "number": 2790,
+    "sourceNumber": 4152,
+    "titleZh": "輔助而非取代",
+    "titleEn": "support rather than replace",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明工具可幫哪一部分，以及哪一步仍由人負責。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4152",
+    "heading": "support rather than replace",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4152-v1-audio",
+        "type": "mc",
+        "prompt": "編輯和軟件怎樣分工？",
+        "answers": [
+          "The software draws attention to figures for the editor to review."
+        ]
+      },
+      {
+        "id": "advanced-native-4152-v2-reply",
+        "type": "mc",
+        "prompt": "How should we use videos in music lessons?",
+        "answers": [
+          "Let's show one short clip per lesson.",
+          "We can film our own performances for review.",
+          "They should support rather than replace live demonstrations.",
+          "We could pause them to discuss technique."
+        ]
+      },
+      {
+        "id": "advanced-native-4152-v1-scene",
+        "type": "mc",
+        "prompt": "長者中心用短訊提示覆診日期，義工仍會打電話了解長者有沒有交通需要。哪句最能表達短訊的定位？",
+        "answers": [
+          "Texts support rather than replace personal calls."
+        ]
+      },
+      {
+        "id": "advanced-native-4152-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項安排不符合輔助原有服務的原則？",
+        "answers": [
+          "The help desk has closed and a chatbot now handles every enquiry."
+        ]
+      },
+      {
+        "id": "advanced-native-4152-v1-branch",
+        "type": "mc",
+        "prompt": "家長擔心學生有了翻譯工具就不用自己練習。老師要求每人先譯一遍，才可用工具比較。怎樣回應？",
+        "answers": [
+          "The tool should support rather than replace practice. Everyone drafts a translation first."
+        ]
+      },
+      {
+        "id": "advanced-native-4152-v1-final",
+        "type": "open",
+        "prompt": "新情境：劇團想用錄音讓演員在家熟習對白，但仍會保留每週的集體排練。用一至兩句英文向演員說明錄音的用途和界限。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4157",
+    "number": 2791,
+    "sourceNumber": 4157,
+    "titleZh": "分成容易處理的小部分",
+    "titleEn": "in manageable chunks",
+    "kind": "自然英文 · Natural English",
+    "summary": "能按對方的需要建議每次處理多少內容。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4157",
+    "heading": "in manageable chunks",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4157-v1-audio",
+        "type": "mc",
+        "prompt": "導賞員如何安排內容？",
+        "answers": [
+          "Visitors hear a little at a time."
+        ]
+      },
+      {
+        "id": "advanced-native-4157-v2-reply",
+        "type": "mc",
+        "prompt": "How did you get through such a long novel?",
+        "answers": [
+          "I saved it for a long holiday.",
+          "I read it in manageable chunks on the train.",
+          "I listened to the audiobook while cooking.",
+          "A friend read it with me."
+        ]
+      },
+      {
+        "id": "advanced-native-4157-v1-scene",
+        "type": "mc",
+        "prompt": "新同事一天內記不住所有產品資料。主管每天只介紹一個系列，待大家熟習才繼續。哪句最貼切？",
+        "answers": [
+          "She presents the information in manageable chunks."
+        ]
+      },
+      {
+        "id": "advanced-native-4157-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個做法最不符合本課的意思？",
+        "answers": [
+          "I sent the whole manual in one dense message that nobody could follow."
+        ]
+      },
+      {
+        "id": "advanced-native-4157-v1-branch",
+        "type": "mc",
+        "prompt": "朋友怕一次過核對二百張收據會出錯。你想建議每批核對二十張，直至全部核對完。怎樣說？",
+        "answers": [
+          "Let's do it in manageable chunks, twenty receipts at a time."
+        ]
+      },
+      {
+        "id": "advanced-native-4157-v1-final",
+        "type": "open",
+        "prompt": "新情境：你要為祖母整理數百張舊相片。你打算每晚只整理一本相簿，避免太累。用一至兩句英文向家人說明計劃。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4160",
+    "number": 2792,
+    "sourceNumber": 4160,
+    "titleZh": "孤立地看待或運作",
+    "titleEn": "in isolation",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出單看一項資料會漏掉甚麼相關因素。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4160",
+    "heading": "in isolation",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4160-v1-audio",
+        "type": "mc",
+        "prompt": "說話者提醒大家考慮甚麼？",
+        "answers": [
+          "The number of performances also changed."
+        ]
+      },
+      {
+        "id": "advanced-native-4160-v2-reply",
+        "type": "mc",
+        "prompt": "What worries you about the school report?",
+        "answers": [
+          "Some of the charts are hard to read.",
+          "It looks at exam marks in isolation.",
+          "It leaves out the arts programme.",
+          "The attendance figures look out of date."
+        ]
+      },
+      {
+        "id": "advanced-native-4160-v1-scene",
+        "type": "mc",
+        "prompt": "比較兩間舖位，甲租金便宜但要大裝修，乙租金高卻可即用。你想提醒拍檔考慮總開支。怎樣說？",
+        "answers": [
+          "We can't judge the rent in isolation from renovation costs."
+        ]
+      },
+      {
+        "id": "advanced-native-4160-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子不屬於把某項數據孤立看待？",
+        "answers": [
+          "We compared each player's goals with the minutes they played."
+        ]
+      },
+      {
+        "id": "advanced-native-4160-v1-branch",
+        "type": "mc",
+        "prompt": "同學因一次測驗低分就說自己毫無進步。你知道這次題目較難，想邀他一起看過往表現。怎樣回應？",
+        "answers": [
+          "Let's not take one mark in isolation. How did you do on the harder questions last time?"
+        ]
+      },
+      {
+        "id": "advanced-native-4160-v1-final",
+        "type": "open",
+        "prompt": "新情境：朋友只按月薪選工作。甲公司薪金較高，但每天通勤多花兩小時。用一至兩句英文提醒朋友還要考慮甚麼。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4162",
+    "number": 2793,
+    "sourceNumber": 4162,
+    "titleZh": "長期在壓力下生活",
+    "titleEn": "live under constant stress",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以一段時間和反覆出現的憂慮交代生活狀況。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4162",
+    "heading": "live under constant stress",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4162-v1-audio",
+        "type": "mc",
+        "prompt": "這家人的壓力有甚麼特點？",
+        "answers": [
+          "Uncertainty weighed on them for months."
+        ]
+      },
+      {
+        "id": "advanced-native-4162-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you leave your last job?",
+        "answers": [
+          "I wanted to work closer to home.",
+          "My contract came to an end.",
+          "I decided to study full-time.",
+          "I was living under constant stress, even on days off."
+        ]
+      },
+      {
+        "id": "advanced-native-4162-v1-scene",
+        "type": "mc",
+        "prompt": "阿強的收入每週不同，過去一年每晚都擔心下個月能否交租。哪句最貼切？",
+        "answers": [
+          "He's been living under constant stress."
+        ]
+      },
+      {
+        "id": "advanced-native-4162-v1-contrast",
+        "type": "mc",
+        "prompt": "誰最不適合用本課說法形容自己的處境？",
+        "answers": [
+          "I was tense for ten minutes before my speech, then completely relaxed."
+        ]
+      },
+      {
+        "id": "advanced-native-4162-v1-branch",
+        "type": "mc",
+        "prompt": "姐姐連月來日間上班，晚上獨力照顧家人。她說再沒時間喘息。你想體諒她，並提出今晚接手。怎樣說？",
+        "answers": [
+          "You've been living under constant stress. Let me take over tonight."
+        ]
+      },
+      {
+        "id": "advanced-native-4162-v1-final",
+        "type": "open",
+        "prompt": "新情境：你等候宿位結果三個月，每天都擔心開學後沒地方住。用一至兩句英文向朋友形容那段日子。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4165",
+    "number": 2794,
+    "sourceNumber": 4165,
+    "titleZh": "分成一段段時間",
+    "titleEn": "in blocks of twenty minutes",
+    "kind": "自然英文 · Natural English",
+    "summary": "能清楚交代每段工作時間和段與段之間的安排。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4165",
+    "heading": "in blocks of twenty minutes",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4165-v1-audio",
+        "type": "mc",
+        "prompt": "二十分鐘指甚麼？",
+        "answers": [
+          "Each stretch of editing."
+        ]
+      },
+      {
+        "id": "advanced-native-4165-v2-reply",
+        "type": "mc",
+        "prompt": "How do you fit piano practice into your day?",
+        "answers": [
+          "I use the music room at lunchtime.",
+          "I practise while my brother cooks.",
+          "I practise in blocks of fifteen minutes.",
+          "I play just before breakfast."
+        ]
+      },
+      {
+        "id": "advanced-native-4165-v1-scene",
+        "type": "mc",
+        "prompt": "工作坊每段教學三十分鐘，共有三段，每段之間休息五分鐘。哪句形容教學時間？",
+        "answers": [
+          "Teaching is organised in blocks of thirty minutes."
+        ]
+      },
+      {
+        "id": "advanced-native-4165-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個安排不符合每段專注工作二十分鐘的做法？",
+        "answers": [
+          "I work for ten minutes, rest, then work for another ten."
+        ]
+      },
+      {
+        "id": "advanced-native-4165-v1-branch",
+        "type": "mc",
+        "prompt": "拍檔問：「編舞排練兩小時都不停嗎？」你打算每次排四十分鐘，段與段之間休息。怎樣答？",
+        "answers": [
+          "We'll rehearse in blocks of forty minutes with breaks in between."
+        ]
+      },
+      {
+        "id": "advanced-native-4165-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們兩人輪流在小販攤檔當值，每人每次看檔三十分鐘，然後換人。用一至兩句英文向新拍檔說明安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4178",
+    "number": 2795,
+    "sourceNumber": 4178,
+    "titleZh": "在場發言最強勢的人",
+    "titleEn": "the loudest person in the room",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出誰主導發言，並把這點與專業知識或決策權分開。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4178",
+    "heading": "the loudest person in the room",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4178-v1-audio",
+        "type": "mc",
+        "prompt": "Ben 在會上有甚麼表現？",
+        "answers": [
+          "He dominated the discussion."
+        ]
+      },
+      {
+        "id": "advanced-native-4178-v2-reply",
+        "type": "mc",
+        "prompt": "What surprised you about the new chair?",
+        "answers": [
+          "She starts every meeting with a joke.",
+          "She takes her own minutes.",
+          "She's rarely the loudest person in the room.",
+          "She remembers everyone's name."
+        ]
+      },
+      {
+        "id": "advanced-native-4178-v1-scene",
+        "type": "mc",
+        "prompt": "選角會議上，導演安靜地聽，助手不斷插嘴，堅持每個角色都要由他提名的人演。誰主導發言？",
+        "answers": [
+          "The assistant was the loudest person in the room."
+        ]
+      },
+      {
+        "id": "advanced-native-4178-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以說明某人在討論中發言強勢？",
+        "answers": [
+          "His microphone was set too high for his one brief comment."
+        ]
+      },
+      {
+        "id": "advanced-native-4178-v1-branch",
+        "type": "mc",
+        "prompt": "同伴提議直接採納說話最強勢的組員的方案。你想先聽其餘三人的想法。怎樣回應較公平？",
+        "answers": [
+          "Let's hear the other three before deciding whether to go with the loudest person in the room."
+        ]
+      },
+      {
+        "id": "advanced-native-4178-v1-final",
+        "type": "open",
+        "prompt": "新情境：讀書會裏阿明常搶着回應每段發言，但最精彩的問題來自只說過一次話的阿慧。用一至兩句英文描述兩人的反差。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4185",
+    "number": 2796,
+    "sourceNumber": 4185,
+    "titleZh": "理論與實踐結合之處",
+    "titleEn": "where theory meets practice",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出哪一環節讓人把某項原理付諸實踐。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4185",
+    "heading": "where theory meets practice",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4185-v1-audio",
+        "type": "mc",
+        "prompt": "花園對學生有何作用？",
+        "answers": [
+          "It lets them apply what they studied."
+        ]
+      },
+      {
+        "id": "advanced-native-4185-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you look forward to your teaching placement?",
+        "answers": [
+          "It's where theory meets practice for me.",
+          "I want to get to know the pupils.",
+          "My mentor gives useful feedback.",
+          "I enjoy planning lessons with a partner."
+        ]
+      },
+      {
+        "id": "advanced-native-4185-v1-scene",
+        "type": "mc",
+        "prompt": "學生上課學過槓桿原理，現在要用木條和支點把重箱抬起。哪句最能形容這一環節？",
+        "answers": [
+          "This is where theory meets practice."
+        ]
+      },
+      {
+        "id": "advanced-native-4185-v1-contrast",
+        "type": "mc",
+        "prompt": "哪節課最不符合本課所說的理論與實踐結合？",
+        "answers": [
+          "We copied definitions without using them in any task."
+        ]
+      },
+      {
+        "id": "advanced-native-4185-v1-branch",
+        "type": "mc",
+        "prompt": "新同學問：「學了聲學原理，為何還要自己擺放喇叭？」你想說明課堂目的。怎樣答？",
+        "answers": [
+          "This is where theory meets practice. Try moving a speaker and listen for the difference."
+        ]
+      },
+      {
+        "id": "advanced-native-4185-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們在校園義賣會用課堂上學過的成本計算方法，為自製曲奇定價。用一至兩句英文介紹這個學習機會。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4197",
+    "number": 2797,
+    "sourceNumber": 4197,
+    "titleZh": "在……的中段",
+    "titleEn": "in the middle stages of",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據已完成及尚待進行的工序指出目前階段。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4197",
+    "heading": "in the middle stages of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4197-v1-audio",
+        "type": "mc",
+        "prompt": "修復工程進展如何？",
+        "answers": [
+          "It's well under way with major work still ahead."
+        ]
+      },
+      {
+        "id": "advanced-native-4197-v2-reply",
+        "type": "mc",
+        "prompt": "When did you find the writing most difficult?",
+        "answers": [
+          "Just before I sent the draft to my editor.",
+          "In the middle stages of the novel, when I had to connect the two plots.",
+          "Right at the start, before I knew the characters.",
+          "When I had to cut the final chapter."
+        ]
+      },
+      {
+        "id": "advanced-native-4197-v1-scene",
+        "type": "mc",
+        "prompt": "合唱團已選曲及分部練習，現正合練，距離綵排還有幾星期。哪句最合適？",
+        "answers": [
+          "We're in the middle stages of preparing for the concert."
+        ]
+      },
+      {
+        "id": "advanced-native-4197-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合形容為課程中段？",
+        "answers": [
+          "It's the final assessment and all teaching has ended."
+        ]
+      },
+      {
+        "id": "advanced-native-4197-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「計劃進入中段，是不是代表剛好完成五成？」你沒有百分比數據。怎樣回答？",
+        "answers": [
+          "We're in the middle stages of the project, but I can't give you an exact percentage."
+        ]
+      },
+      {
+        "id": "advanced-native-4197-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們拍攝紀錄片，訪問已完成，現正剪片，之後還要配旁白。用一至兩句英文向校長報告進度。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0084-7588a9b9855236bf.mjs"
+  },
+  {
+    "id": "advanced-native-4227",
+    "number": 2798,
+    "sourceNumber": 4227,
+    "titleZh": "責任的全部分量",
+    "titleEn": "the full weight of responsibility",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出誰要為甚麼後果負責，說明為何這份職責分量重大。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4227",
+    "heading": "the full weight of responsibility",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4227-v1-audio",
+        "type": "mc",
+        "prompt": "說話者認為定薪時要考慮甚麼？",
+        "answers": [
+          "Who must answer for a consequential decision."
+        ]
+      },
+      {
+        "id": "advanced-native-4227-v2-reply",
+        "type": "mc",
+        "prompt": "What changed when you became the expedition leader?",
+        "answers": [
+          "I had to get to know everyone’s strengths.",
+          "I felt the full weight of responsibility when I had to decide whether to turn back.",
+          "I spent more time checking route maps.",
+          "I started running the evening briefings."
+        ]
+      },
+      {
+        "id": "advanced-native-4227-v1-scene",
+        "type": "mc",
+        "prompt": "編輯仍有同事協助核對，但是否公開帶有敏感資料的報道，最後由她決定。哪句最能表達她接任後的體會？",
+        "answers": [
+          "She felt the full weight of responsibility for what went into print."
+        ]
+      },
+      {
+        "id": "advanced-native-4227-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最能說明職責的分量可以很大，即使實際操作只需片刻？",
+        "answers": [
+          "Signing takes seconds, but I feel the full weight of responsibility for releasing those funds."
+        ]
+      },
+      {
+        "id": "advanced-native-4227-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說當球證只需吹哨子。你想解釋一個判決可能左右決賽結果。怎樣回應？",
+        "answers": [
+          "You feel the full weight of responsibility when one call could decide the final."
+        ]
+      },
+      {
+        "id": "advanced-native-4227-v1-final",
+        "type": "open",
+        "prompt": "你負責頒發唯一一份獎學金。委員會幫忙篩選，最後一票卻在你手上。用一至兩句英文寫下你對這份責任的感受。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0085-ce92cef8a7b8c65f.mjs"
+  },
+  {
+    "id": "advanced-native-4247",
+    "number": 2799,
+    "sourceNumber": 4247,
+    "titleZh": "封存起來，別人難以取用",
+    "titleEn": "locked away",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能指出知識存在哪裏、誰難以取用，以及可以如何分享。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4247",
+    "heading": "locked away",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4247-v1-audio",
+        "type": "mc",
+        "prompt": "影片改變了甚麼？",
+        "answers": [
+          "It made one person’s know-how available to others."
+        ]
+      },
+      {
+        "id": "advanced-native-4247-v2-reply",
+        "type": "mc",
+        "prompt": "Why put the town records online?",
+        "answers": [
+          "Families overseas keep asking for copies.",
+          "We want people to help identify faces in old photos.",
+          "Students could search by street name.",
+          "Too much local history is locked away in boxes that visitors can’t open."
+        ]
+      },
+      {
+        "id": "advanced-native-4247-v1-scene",
+        "type": "mc",
+        "prompt": "研究結果已公開，卻埋在幾百頁艱深的術語中，前線員工無從應用。哪句最能指出問題？",
+        "answers": [
+          "The findings are effectively locked away in technical language."
+        ]
+      },
+      {
+        "id": "advanced-native-4247-v1-contrast",
+        "type": "mc",
+        "prompt": "交接時發現只有一人熟悉訂貨程序。你未知道原因，哪句可以指出風險，又沒有指控對方有意隱瞞？",
+        "answers": [
+          "The details are still locked away in one person’s head."
+        ]
+      },
+      {
+        "id": "advanced-native-4247-v1-branch",
+        "type": "mc",
+        "prompt": "同事說維修經驗都寫在個人筆記裏。你想建議他整理成共用指南。怎樣說？",
+        "answers": [
+          "Let’s put together a guide so those tips don’t stay locked away in your notebook."
+        ]
+      },
+      {
+        "id": "advanced-native-4247-v1-final",
+        "type": "open",
+        "prompt": "樂團有不少演奏心得，只散見於歷年排練錄音。用一至兩句英文建議把錄音按曲目整理，方便新團員查找。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0085-ce92cef8a7b8c65f.mjs"
+  },
+  {
+    "id": "advanced-native-4249",
+    "number": 2800,
+    "sourceNumber": 4249,
+    "titleZh": "把困惑化為信心",
+    "titleEn": "turn confusion into confidence",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以原來的疑惑、有效的幫助及後來敢做的事說明轉變。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4249",
+    "heading": "turn confusion into confidence",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4249-v1-audio",
+        "type": "mc",
+        "prompt": "示範帶來了甚麼轉變？",
+        "answers": [
+          "The learner felt ready to try a previously puzzling task."
+        ]
+      },
+      {
+        "id": "advanced-native-4249-v2-reply",
+        "type": "mc",
+        "prompt": "How did the new station signs help you?",
+        "answers": [
+          "The map showed me a shorter route home.",
+          "The colour coding turned confusion into confidence. I finally knew which exit to take.",
+          "The larger print was easier to read.",
+          "I spotted the lift straight away."
+        ]
+      },
+      {
+        "id": "advanced-native-4249-v1-scene",
+        "type": "mc",
+        "prompt": "新手原先看不懂編織圖，導師標出第一行的方向後，她敢自己起針了。怎樣評價這個提示？",
+        "answers": [
+          "One small arrow turned confusion into confidence."
+        ]
+      },
+      {
+        "id": "advanced-native-4249-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句明確顯示當事人從不懂怎樣做，到有信心自己動手？",
+        "answers": [
+          "The checklist turned confusion into confidence. At last I knew how to set up the lights myself."
+        ]
+      },
+      {
+        "id": "advanced-native-4249-v1-branch",
+        "type": "mc",
+        "prompt": "導師問分步照片是否有用。你原先讀不懂摺紙說明，現在想自己試摺紙鶴。怎樣答？",
+        "answers": [
+          "Those photos turned confusion into confidence. I’m ready to fold a crane on my own."
+        ]
+      },
+      {
+        "id": "advanced-native-4249-v1-final",
+        "type": "open",
+        "prompt": "你原先不懂如何把聲音片段接起來。師兄示範一次後，你有信心自行剪輯第一集節目。用一至兩句英文向他致謝。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0085-ce92cef8a7b8c65f.mjs"
+  },
+  {
+    "id": "advanced-native-4270",
+    "number": 2801,
+    "sourceNumber": 4270,
+    "titleZh": "提問背後的顧慮",
+    "titleEn": "the concern behind the question",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據線索提出可能的顧慮，再向對方核實。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4270",
+    "heading": "the concern behind the question",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4270-v1-audio",
+        "type": "mc",
+        "prompt": "Sam 真正擔心甚麼？",
+        "answers": [
+          "Whether his father could reach the upper floor."
+        ]
+      },
+      {
+        "id": "advanced-native-4270-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you ask the parent to stay after the meeting?",
+        "answers": [
+          "She'd offered to help at the fair.",
+          "I had some forms for her to sign.",
+          "We needed to arrange another visit.",
+          "I wanted to understand the concern behind her question."
+        ]
+      },
+      {
+        "id": "advanced-native-4270-v1-scene",
+        "type": "mc",
+        "prompt": "新同事問幾點下班，後來解釋自己怕趕不上尾班船。哪句把表面問題和顧慮分清楚？",
+        "answers": [
+          "The concern behind the question was missing the last ferry."
+        ]
+      },
+      {
+        "id": "advanced-native-4270-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合當作已確定的提問顧慮？",
+        "answers": [
+          "She asked the price, so I assumed she couldn't afford it."
+        ]
+      },
+      {
+        "id": "advanced-native-4270-v1-branch",
+        "type": "mc",
+        "prompt": "學員問可否重看課堂錄影。你猜他怕跟不上進度，想先核實。怎樣回應最體貼？",
+        "answers": [
+          "Can I check the concern behind your question? Are you worried about keeping up?"
+        ]
+      },
+      {
+        "id": "advanced-native-4270-v1-final",
+        "type": "open",
+        "prompt": "新情境：有孩子問夏令營可否自選室友，後來告訴你他怕跟陌生人同房。用一至兩句英文向營長說明他問話背後的顧慮。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0086-200aa510e2545dd3.mjs"
+  },
+  {
+    "id": "advanced-native-4275",
+    "number": 2802,
+    "sourceNumber": 4275,
+    "titleZh": "世界彷彿變小了",
+    "titleEn": "the world feels smaller",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能說明哪種聯繫令遙遠的人或地方感覺近了。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4275",
+    "heading": "the world feels smaller",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4275-v1-audio",
+        "type": "mc",
+        "prompt": "說話者有甚麼感受？",
+        "answers": [
+          "Everyday sounds make a distant sister seem close."
+        ]
+      },
+      {
+        "id": "advanced-native-4275-v2-reply",
+        "type": "mc",
+        "prompt": "What's changed since the direct flights began?",
+        "answers": [
+          "The world feels smaller now I can visit Dad for a weekend.",
+          "I no longer have to change planes.",
+          "I can take a later flight home.",
+          "More relatives come to stay."
+        ]
+      },
+      {
+        "id": "advanced-native-4275-v1-scene",
+        "type": "mc",
+        "prompt": "三地學生每星期在網上一起寫故事。阿怡說，以前覺得外國同學很遙遠，現在卻像同班同學。哪句最貼切？",
+        "answers": [
+          "For her, the world feels smaller now."
+        ]
+      },
+      {
+        "id": "advanced-native-4275-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子最不符合本課中距離感縮短的意思？",
+        "answers": [
+          "I bumped into my neighbour at a market abroad. What a coincidence!"
+        ]
+      },
+      {
+        "id": "advanced-native-4275-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我跟海外的孫兒每晚隔着屏幕一起看書，有時覺得他就在身旁。」怎樣回應這份感受？",
+        "answers": [
+          "The world feels a little smaller when you can share bedtime stories."
+        ]
+      },
+      {
+        "id": "advanced-native-4275-v1-final",
+        "type": "open",
+        "prompt": "新情境：你在香港學小提琴，現在每星期都能跟身在倫敦的老師網上合奏練習。用一至兩句英文形容這種跨地域學習帶來的親近感。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0086-200aa510e2545dd3.mjs"
+  },
+  {
+    "id": "advanced-native-4281",
+    "number": 2803,
+    "sourceNumber": 4281,
+    "titleZh": "提高……的機會",
+    "titleEn": "improve the odds of",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明甚麼行動提高哪個結果的機會，並保留不確定性。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4281",
+    "heading": "improve the odds of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4281-v1-audio",
+        "type": "mc",
+        "prompt": "照片可能有甚麼作用？",
+        "answers": [
+          "It could make a successful search more likely."
+        ]
+      },
+      {
+        "id": "advanced-native-4281-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you apply to several drama schools?",
+        "answers": [
+          "I wanted more audition experience.",
+          "I wanted to improve the odds of getting a place.",
+          "Each school offers a different specialism.",
+          "I hadn't decided where to live."
+        ]
+      },
+      {
+        "id": "advanced-native-4281-v1-scene",
+        "type": "mc",
+        "prompt": "區內居民多在晚上回家。店主打算把問卷訪問改在晚上，希望多接觸居民。哪句準確表達預期？",
+        "answers": [
+          "Evening visits may improve the odds of reaching residents."
+        ]
+      },
+      {
+        "id": "advanced-native-4281-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項變化不代表成功機會提高？",
+        "answers": [
+          "The chance stayed at one in four."
+        ]
+      },
+      {
+        "id": "advanced-native-4281-v1-branch",
+        "type": "mc",
+        "prompt": "隊友問：「加練十二碼就肯定會贏嗎？」你想鼓勵練習但避免保證賽果。怎樣答？",
+        "answers": [
+          "It could improve the odds of scoring, but the result's still open."
+        ]
+      },
+      {
+        "id": "advanced-native-4281-v1-final",
+        "type": "open",
+        "prompt": "新情境：你想拍翠鳥，朋友說清晨河邊較寧靜，較易遇到牠。用一至兩句英文說明提早到達的好處，但不要保證一定拍到。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0086-200aa510e2545dd3.mjs"
+  },
+  {
+    "id": "advanced-native-4285",
+    "number": 2804,
+    "sourceNumber": 4285,
+    "titleZh": "把電力供應引到……",
+    "titleEn": "bring electricity to",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出甚麼工程讓哪個地方開始有電可用。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4285",
+    "heading": "bring electricity to",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4285-v1-audio",
+        "type": "mc",
+        "prompt": "這項裝置讓學校有了甚麼改變？",
+        "answers": [
+          "The school gained a source of electrical power."
+        ]
+      },
+      {
+        "id": "advanced-native-4285-v2-reply",
+        "type": "mc",
+        "prompt": "What did the village development fund pay for?",
+        "answers": [
+          "It funded a weekly bus service.",
+          "It helped bring electricity to the market.",
+          "It paid for a new footbridge.",
+          "It covered repairs to the well."
+        ]
+      },
+      {
+        "id": "advanced-native-4285-v1-scene",
+        "type": "mc",
+        "prompt": "本來沒有電的山區小屋裝上太陽能板，住客終於能在屋內充電。哪句最準確？",
+        "answers": [
+          "The panels brought electricity to the cabins."
+        ]
+      },
+      {
+        "id": "advanced-native-4285-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項工程最不適合用本課說法描述？",
+        "answers": [
+          "Workers repainted lamp posts on a street that already had power."
+        ]
+      },
+      {
+        "id": "advanced-native-4285-v1-branch",
+        "type": "mc",
+        "prompt": "導賞員說：「這條電纜令全區都有電。」你查過紀錄，第一期只接駁了碼頭，其他地方後來才有電。怎樣補充？",
+        "answers": [
+          "The first phase brought electricity to the pier. Other areas came later."
+        ]
+      },
+      {
+        "id": "advanced-native-4285-v1-final",
+        "type": "open",
+        "prompt": "新情境：一座小型水力發電站去年首次為山谷內二十戶人家供電。用一至兩句英文為村史展覽寫圖說，提及居民晚上終於可以用電燈。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0086-200aa510e2545dd3.mjs"
+  },
+  {
+    "id": "advanced-native-4298",
+    "number": 2805,
+    "sourceNumber": 4298,
+    "titleZh": "與某人並肩工作",
+    "titleEn": "work alongside someone",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出合作對象及各自對同一項工作的貢獻。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4298",
+    "heading": "work alongside someone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4298-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣參與繪畫？",
+        "answers": [
+          "They helped paint the same mural as the artists."
+        ]
+      },
+      {
+        "id": "advanced-native-4298-v2-reply",
+        "type": "mc",
+        "prompt": "What did you enjoy about your kitchen placement?",
+        "answers": [
+          "I could try dishes I'd never tasted before.",
+          "I got to work alongside the chef.",
+          "I learnt to bake bread.",
+          "I liked the early starts."
+        ]
+      },
+      {
+        "id": "advanced-native-4298-v1-scene",
+        "type": "mc",
+        "prompt": "學生和工程師共同製作一座模型橋。工程師設計支架，學生負責測試承重量。哪句最貼切？",
+        "answers": [
+          "The students worked alongside engineers."
+        ]
+      },
+      {
+        "id": "advanced-native-4298-v1-contrast",
+        "type": "mc",
+        "prompt": "誰最不適合說自己跟展覽策劃人並肩工作？",
+        "answers": [
+          "I bought a ticket and visited the finished exhibition."
+        ]
+      },
+      {
+        "id": "advanced-native-4298-v1-branch",
+        "type": "mc",
+        "prompt": "朋友擔心劇團只讓學生坐在觀眾席。你知道學生會跟職業演員一起綵排和演出。怎樣說？",
+        "answers": [
+          "You'll work alongside professional actors in rehearsals and on stage."
+        ]
+      },
+      {
+        "id": "advanced-native-4298-v1-final",
+        "type": "open",
+        "prompt": "新情境：你參加公園的蝴蝶調查，與研究員合作。你記錄數目，他們辨認品種。用一至兩句英文向同學介紹分工。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0086-200aa510e2545dd3.mjs"
+  },
+  {
+    "id": "advanced-native-4299",
+    "number": 2806,
+    "sourceNumber": 4299,
+    "titleZh": "集中各方資源共同運用",
+    "titleEn": "pool your resources",
+    "kind": "自然英文 · Natural English",
+    "summary": "能交代各方拿出甚麼資源，以及合起來可做甚麼。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4299",
+    "heading": "pool your resources",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4299-v1-audio",
+        "type": "mc",
+        "prompt": "兩個學會怎樣解決問題？",
+        "answers": [
+          "They combined their funds for a shared purchase."
+        ]
+      },
+      {
+        "id": "advanced-native-4299-v2-reply",
+        "type": "mc",
+        "prompt": "How did the neighbours organise such a big street party?",
+        "answers": [
+          "A local café provided all the food.",
+          "They started planning six months ahead.",
+          "They pooled their resources, from tables to cooking equipment.",
+          "They got a grant from the council."
+        ]
+      },
+      {
+        "id": "advanced-native-4299-v1-scene",
+        "type": "mc",
+        "prompt": "甲校有錄音室，乙校有剪接器材。兩校讓聯校節目組使用這兩項設施。哪句準確概括安排？",
+        "answers": [
+          "The schools have pooled their resources."
+        ]
+      },
+      {
+        "id": "advanced-native-4299-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個安排不符合本課的意思？",
+        "answers": [
+          "Each group kept its budget separate and bought supplies for itself alone."
+        ]
+      },
+      {
+        "id": "advanced-native-4299-v1-branch",
+        "type": "mc",
+        "prompt": "兩個家庭都想在海灘搭帳篷。你家有帳篷，對方有地墊。怎樣邀請對方合作？",
+        "answers": [
+          "Shall we pool our resources? We can bring the tent if you bring the mats."
+        ]
+      },
+      {
+        "id": "advanced-native-4299-v1-final",
+        "type": "open",
+        "prompt": "新情境：三位攝影師都想租同一間影樓，單獨負擔不起。用一至兩句英文向另外兩位提議合資租用，並輪流使用影樓。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0086-200aa510e2545dd3.mjs"
+  },
+  {
+    "id": "advanced-native-4320",
+    "number": 2807,
+    "sourceNumber": 4320,
+    "titleZh": "聲音流露情感",
+    "titleEn": "a voice carries emotion",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出相同字句透過聲線多傳達了甚麼情感。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4320",
+    "heading": "a voice carries emotion",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4320-v1-audio",
+        "type": "mc",
+        "prompt": "說話者從爸爸的聲音聽出了甚麼？",
+        "answers": [
+          "He sounded relieved."
+        ]
+      },
+      {
+        "id": "advanced-native-4320-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you keep that voice message from your grandmother?",
+        "answers": [
+          "She tells a story I'd forgotten.",
+          "It reminds me of our last holiday.",
+          "She explains how to make her favourite soup.",
+          "Her voice carries so much warmth."
+        ]
+      },
+      {
+        "id": "advanced-native-4320-v1-scene",
+        "type": "mc",
+        "prompt": "教練只說了一句「這是我的隊伍」，但說時語調昂揚，聽得出他為隊員而自豪。哪句最貼切？",
+        "answers": [
+          "His voice carried pride."
+        ]
+      },
+      {
+        "id": "advanced-native-4320-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的 carry 不屬於傳達感情的意思？",
+        "answers": [
+          "Her voice carried all the way to the back row."
+        ]
+      },
+      {
+        "id": "advanced-native-4320-v1-branch",
+        "type": "mc",
+        "prompt": "朋友重聽自己的留言，擔心只說「慢慢來」會顯得冷淡。你聽到他的語氣很溫柔。怎樣回應？",
+        "answers": [
+          "Your voice carries warmth. I could hear you cared."
+        ]
+      },
+      {
+        "id": "advanced-native-4320-v1-final",
+        "type": "open",
+        "prompt": "新情境：弟弟收到取錄信，打電話來只說「我入到了」。你從他的聲音聽出興奮。用一至兩句英文向家人描述這一刻。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0087-50487c154278dc8c.mjs"
+  },
+  {
+    "id": "advanced-native-4335",
+    "number": 2808,
+    "sourceNumber": 4335,
+    "titleZh": "把事情看得太重，大做文章",
+    "titleEn": "make a big thing of something",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能按當事人的意願提出合乎分寸的處理方法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4335",
+    "heading": "make a big thing of something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4335-v1-audio",
+        "type": "mc",
+        "prompt": "客人怎樣處理這次錯漏？",
+        "answers": [
+          "She asked for a change without causing a fuss."
+        ]
+      },
+      {
+        "id": "advanced-native-4335-v2-reply",
+        "type": "mc",
+        "prompt": "How would you like us to celebrate your promotion?",
+        "answers": [
+          "I'd love a picnic by the sea.",
+          "Could we go bowling on Friday?",
+          "Let's invite the whole team to dinner.",
+          "Please don't make a big thing of it. Lunch would be lovely."
+        ]
+      },
+      {
+        "id": "advanced-native-4335-v1-scene",
+        "type": "mc",
+        "prompt": "阿南只想跟家人切蛋糕，同事卻掛起橫額，又請全層同事來唱歌。他怎樣形容這個場面？",
+        "answers": [
+          "They made a big thing of my birthday."
+        ]
+      },
+      {
+        "id": "advanced-native-4335-v1-contrast",
+        "type": "mc",
+        "prompt": "同事把你名字串錯了。哪個做法最不符合低調處理的意思？",
+        "answers": [
+          "I called a meeting just to discuss the mistake."
+        ]
+      },
+      {
+        "id": "advanced-native-4335-v1-branch",
+        "type": "mc",
+        "prompt": "同學說：「我贏了小獎，只想讓你知道。」你想恭喜他並尊重他的意願。怎樣回應？",
+        "answers": [
+          "Well done! I won't make a big thing of it."
+        ]
+      },
+      {
+        "id": "advanced-native-4335-v1-final",
+        "type": "open",
+        "prompt": "新情境：朋友在你家打破一隻舊杯，不停道歉。用一至兩句英文安慰他，並提議一起清理。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0087-50487c154278dc8c.mjs"
+  },
+  {
+    "id": "advanced-native-4345",
+    "number": 2809,
+    "sourceNumber": 4345,
+    "titleZh": "與某人產生共鳴",
+    "titleEn": "connect with someone",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以互相回應的細節交代兩人如何建立默契。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4345",
+    "heading": "connect with someone",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4345-v1-audio",
+        "type": "mc",
+        "prompt": "兩人談起思鄉之後有甚麼轉變？",
+        "answers": [
+          "They felt closer through a shared feeling."
+        ]
+      },
+      {
+        "id": "advanced-native-4345-v2-reply",
+        "type": "mc",
+        "prompt": "What do you enjoy about coaching?",
+        "answers": [
+          "It keeps me active after work.",
+          "I love seeing a player improve.",
+          "I get to connect with people through sport.",
+          "I like planning new drills."
+        ]
+      },
+      {
+        "id": "advanced-native-4345-v1-scene",
+        "type": "mc",
+        "prompt": "老師分享自己轉校的經歷後，幾個新生說終於有人明白他們，並主動談心。哪句最貼切？",
+        "answers": [
+          "She connected with the children."
+        ]
+      },
+      {
+        "id": "advanced-native-4345-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以顯示講者跟聽眾有共鳴？",
+        "answers": [
+          "Everyone could hear the microphone clearly."
+        ]
+      },
+      {
+        "id": "advanced-native-4345-v1-branch",
+        "type": "mc",
+        "prompt": "新導師問：「我發了很多通告，學員還是不肯開口，怎麼辦？」你想建議他先了解大家的興趣。",
+        "answers": [
+          "To connect with them, try asking what they enjoy outside class."
+        ]
+      },
+      {
+        "id": "advanced-native-4345-v1-final",
+        "type": "open",
+        "prompt": "新情境：你帶領讀書會。新會員起初很拘謹，分享兒時讀過的故事後，大家發現有共同回憶。用一至兩句英文說明這次分享對你和新會員的關係有甚麼幫助。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0087-50487c154278dc8c.mjs"
+  },
+  {
+    "id": "advanced-native-4349",
+    "number": 2810,
+    "sourceNumber": 4349,
+    "titleZh": "說話的語氣",
+    "titleEn": "tone of voice",
+    "kind": "自然英文 · Natural English",
+    "summary": "能分開字面內容與聽來的態度，並在有疑問時求證。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4349",
+    "heading": "tone of voice",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4349-v1-audio",
+        "type": "mc",
+        "prompt": "甚麼令說話者有所懷疑？",
+        "answers": [
+          "The way Dad sounded."
+        ]
+      },
+      {
+        "id": "advanced-native-4349-v2-reply",
+        "type": "mc",
+        "prompt": "What helped you settle in on your first day?",
+        "answers": [
+          "My desk was ready for me.",
+          "I recognised someone from school.",
+          "The receptionist's warm tone of voice put me at ease.",
+          "A colleague showed me around."
+        ]
+      },
+      {
+        "id": "advanced-native-4349-v1-scene",
+        "type": "mc",
+        "prompt": "演員把「請坐」說了兩次，音量相同，一次像邀請，一次像命令。導演稱讚哪一點最準確？",
+        "answers": [
+          "You changed your tone of voice."
+        ]
+      },
+      {
+        "id": "advanced-native-4349-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪一項最不適合作為直接聽出對方語氣的證據？",
+        "answers": [
+          "I saw three exclamation marks in her email."
+        ]
+      },
+      {
+        "id": "advanced-native-4349-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「你剛才說『好吧』，是不是不太願意？」你其實只是很累。怎樣澄清又顧及他的感受？",
+        "answers": [
+          "Sorry if my tone of voice sounded cold. I'm just tired."
+        ]
+      },
+      {
+        "id": "advanced-native-4349-v1-final",
+        "type": "open",
+        "prompt": "新情境：你替同學試聽兩段內容相同的迎新錄音。第二段聽來較親切。用一至兩句英文建議用哪一段並說明理由。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0087-50487c154278dc8c.mjs"
+  },
+  {
+    "id": "advanced-native-4351",
+    "number": 2811,
+    "sourceNumber": 4351,
+    "titleZh": "意思難以界定的用語",
+    "titleEn": "a slippery term",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出同一字眼的兩種解讀，並提出澄清方法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4351",
+    "heading": "a slippery term",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4351-v1-audio",
+        "type": "mc",
+        "prompt": "餐牌哪一點引起疑問？",
+        "answers": [
+          "What counts as local."
+        ]
+      },
+      {
+        "id": "advanced-native-4351-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you change the wording of the survey?",
+        "answers": [
+          "Some questions covered two topics at once.",
+          "“Regular exercise” is a slippery term. I asked about days per week instead.",
+          "I wanted shorter questions.",
+          "I needed a version for younger readers."
+        ]
+      },
+      {
+        "id": "advanced-native-4351-v1-scene",
+        "type": "mc",
+        "prompt": "租盤寫「近車站」，有人指步行五分鐘，有人指乘車十分鐘。哪句最能概括問題？",
+        "answers": [
+          "In these listings, “near” is a slippery term."
+        ]
+      },
+      {
+        "id": "advanced-native-4351-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合形容為字眼本身難以界定？",
+        "answers": [
+          "The rule defines a child as anyone under twelve."
+        ]
+      },
+      {
+        "id": "advanced-native-4351-v1-branch",
+        "type": "mc",
+        "prompt": "組員說：「報告寫服務很快就可以了吧？」你想提醒他讀者標準各異，並提議列出等候時間。",
+        "answers": [
+          "“Fast” is a slippery term. Could we give the average wait?"
+        ]
+      },
+      {
+        "id": "advanced-native-4351-v1-final",
+        "type": "open",
+        "prompt": "新情境：活動海報寫着「適合初學者」，但有人從未下水，有人已能游一個池長。用一至兩句英文向泳班導師指出問題，建議列明所需能力。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4353",
+    "number": 2812,
+    "sourceNumber": 4353,
+    "titleZh": "成功的象徵",
+    "titleEn": "a badge of success",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能分清群體賦予物件的意義與持有人的實際成就。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4353",
+    "heading": "a badge of success",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4353-v1-audio",
+        "type": "mc",
+        "prompt": "靠窗的位置有甚麼特別意義？",
+        "answers": [
+          "It suggested you had reached a senior position."
+        ]
+      },
+      {
+        "id": "advanced-native-4353-v2-reply",
+        "type": "mc",
+        "prompt": "Why do people in your club keep their first race number?",
+        "answers": [
+          "It reminds us of the friends we made.",
+          "Some of us collect the different designs.",
+          "We use the numbers to look up old photos.",
+          "For many of us, it's a badge of success."
+        ]
+      },
+      {
+        "id": "advanced-native-4353-v1-scene",
+        "type": "mc",
+        "prompt": "村裏的青年都夢想開店，能在市集掛上自己的招牌就算闖出名堂。哪句最貼切？",
+        "answers": [
+          "A shop sign of your own is a badge of success here."
+        ]
+      },
+      {
+        "id": "advanced-native-4353-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以說明一件外套象徵成就？",
+        "answers": [
+          "Everyone gets one on the first day to keep warm."
+        ]
+      },
+      {
+        "id": "advanced-native-4353-v1-branch",
+        "type": "mc",
+        "prompt": "同學問：「學長戴這款錶，就一定很有錢嗎？」你知道有人視之為身分象徵，但不清楚他的收入。",
+        "answers": [
+          "Some see it as a badge of success, but I don't know what he earns."
+        ]
+      },
+      {
+        "id": "advanced-native-4353-v1-final",
+        "type": "open",
+        "prompt": "新情境：年輕插畫師都希望作品登上校刊封面。用一至兩句英文向新同學解釋為甚麼大家珍惜這個機會。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4355",
+    "number": 2813,
+    "sourceNumber": 4355,
+    "titleZh": "張揚，四處宣揚",
+    "titleEn": "shout about something",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能分辨說話音量與主動引人注意的行為。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4355",
+    "heading": "shout about something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4355-v1-audio",
+        "type": "mc",
+        "prompt": "舅父平日怎樣看待自己的生意成就？",
+        "answers": [
+          "He rarely draws attention to it."
+        ]
+      },
+      {
+        "id": "advanced-native-4355-v2-reply",
+        "type": "mc",
+        "prompt": "Why didn't you post your exam results?",
+        "answers": [
+          "I only use that account for photos.",
+          "I did well, but I'd rather not shout about my grades.",
+          "I haven't told my family yet.",
+          "I'm waiting for one more result."
+        ]
+      },
+      {
+        "id": "advanced-native-4355-v1-scene",
+        "type": "mc",
+        "prompt": "一間小店連續獲獎，老闆卻從不在廣告提起，也沒有展示獎狀。哪句最合適？",
+        "answers": [
+          "The owners don't shout about their success."
+        ]
+      },
+      {
+        "id": "advanced-native-4355-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不符合「得獎後沒有張揚」？",
+        "answers": [
+          "I put the news on every page of my website."
+        ]
+      },
+      {
+        "id": "advanced-native-4355-v1-branch",
+        "type": "mc",
+        "prompt": "拍檔說：「我們首次回收了一噸廢紙，值得讓街坊知道吧？」你同意並想建議具體做法。",
+        "answers": [
+          "Let's shout about it in the neighbourhood newsletter."
+        ]
+      },
+      {
+        "id": "advanced-native-4355-v1-final",
+        "type": "open",
+        "prompt": "新情境：同事捐了一批書給學校，只告訴了圖書館主任。用一至兩句英文向朋友說明他行善很低調。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4359",
+    "number": 2814,
+    "sourceNumber": 4359,
+    "titleZh": "供一家人溫飽",
+    "titleEn": "feed a family",
+    "kind": "自然英文 · Natural English",
+    "summary": "能按人數及時間說清食物或預算可以應付多少需要。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4359",
+    "heading": "feed a family",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4359-v1-audio",
+        "type": "mc",
+        "prompt": "說話者估計這袋米夠怎樣用？",
+        "answers": [
+          "Four people can have rice daily for a week."
+        ]
+      },
+      {
+        "id": "advanced-native-4359-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you like this soup recipe?",
+        "answers": [
+          "It reminds me of Grandma.",
+          "One pot can feed a family of six.",
+          "It only takes twenty minutes.",
+          "I can use up leftover vegetables."
+        ]
+      },
+      {
+        "id": "advanced-native-4359-v1-scene",
+        "type": "mc",
+        "prompt": "農夫說這塊田出產的蔬菜剛好夠自己一家五口吃，沒有剩餘可賣。哪句符合他的意思？",
+        "answers": [
+          "We grow enough vegetables to feed our family of five."
+        ]
+      },
+      {
+        "id": "advanced-native-4359-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以證明這份晚餐夠一家四口吃？",
+        "answers": [
+          "The dish costs four hundred dollars."
+        ]
+      },
+      {
+        "id": "advanced-native-4359-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「我們一家三口今晚吃這批餃子夠嗎？」你試過這個分量，剛好夠三人吃一餐。",
+        "answers": [
+          "There's enough here to feed a family of three tonight."
+        ]
+      },
+      {
+        "id": "advanced-native-4359-v1-final",
+        "type": "open",
+        "prompt": "新情境：社區廚房準備晚餐包，每包有五份飯。用一至兩句英文向義工解釋一包夠多少人吃，並提醒他們六人家庭要另加一份。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4361",
+    "number": 2815,
+    "sourceNumber": 4361,
+    "titleZh": "非常重視某事",
+    "titleEn": "place a high value on something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用一個具體取捨反映甚麼最受重視。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4361",
+    "heading": "place a high value on something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4361-v1-audio",
+        "type": "mc",
+        "prompt": "選車時他們最在意甚麼？",
+        "answers": [
+          "Whether they could depend on it."
+        ]
+      },
+      {
+        "id": "advanced-native-4361-v2-reply",
+        "type": "mc",
+        "prompt": "What matters most to you in a job?",
+        "answers": [
+          "I place a high value on flexibility.",
+          "I like working close to home.",
+          "I need a steady income.",
+          "I want a team I can learn from."
+        ]
+      },
+      {
+        "id": "advanced-native-4361-v1-scene",
+        "type": "mc",
+        "prompt": "酒店聘請導遊，寧選熟悉街坊故事的本地人，也不選只懂背資料的應徵者。哪句最貼切？",
+        "answers": [
+          "The hotel places a high value on local knowledge."
+        ]
+      },
+      {
+        "id": "advanced-native-4361-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以表示顧客特別重視耐用程度？",
+        "answers": [
+          "She paid more because she loved the colour."
+        ]
+      },
+      {
+        "id": "advanced-native-4361-v1-branch",
+        "type": "mc",
+        "prompt": "家長問：「校隊選人只看速度嗎？」你想解釋教練也很看重準時出席訓練。",
+        "answers": [
+          "The coach also places a high value on punctuality at training."
+        ]
+      },
+      {
+        "id": "advanced-native-4361-v1-final",
+        "type": "open",
+        "prompt": "新情境：你替中心選椅子。兩款價錢相同，你選了坐起來較舒服的一款，因為長者要坐很久。用一至兩句英文解釋你的取捨。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4362",
+    "number": 2816,
+    "sourceNumber": 4362,
+    "titleZh": "買來打算用一輩子",
+    "titleEn": "buy something for life",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以維修或保養的考慮說明長期使用的購買意向。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4362",
+    "heading": "buy something for life",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4362-v1-audio",
+        "type": "mc",
+        "prompt": "為甚麼說話者選擇修理？",
+        "answers": [
+          "She had always planned to keep the table."
+        ]
+      },
+      {
+        "id": "advanced-native-4362-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you checking whether the parts can be replaced?",
+        "answers": [
+          "My brother fixes these machines.",
+          "I'm buying it for life, so repairs matter.",
+          "I already have a spare motor.",
+          "I'm comparing repair costs."
+        ]
+      },
+      {
+        "id": "advanced-native-4362-v1-scene",
+        "type": "mc",
+        "prompt": "阿敏想選一隻退休後仍會戴的錶，日後錶帶破損就更換，沒有換款的打算。哪句最貼切？",
+        "answers": [
+          "She wants to buy a watch for life."
+        ]
+      },
+      {
+        "id": "advanced-native-4362-v1-contrast",
+        "type": "mc",
+        "prompt": "哪種購買計劃最不符合打算長久使用的意思？",
+        "answers": [
+          "I'll sell it as soon as the next model comes out."
+        ]
+      },
+      {
+        "id": "advanced-native-4362-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你話要用一輩子，店舖保養這麼久嗎？」店舖只保兩年。怎樣澄清？",
+        "answers": [
+          "I bought it for life, but the guarantee only lasts two years."
+        ]
+      },
+      {
+        "id": "advanced-native-4362-v1-final",
+        "type": "open",
+        "prompt": "新情境：你準備買一座鋼琴，希望一直彈到年老。用一至兩句英文向店員說明打算，並查問日後是否有零件供應。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4367",
+    "number": 2817,
+    "sourceNumber": 4367,
+    "titleZh": "令某事物少受注意",
+    "titleEn": "leave something in the shadows",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出哪一面受重視、哪一面被忽略，並避免揣測動機。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4367",
+    "heading": "leave something in the shadows",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4367-v1-audio",
+        "type": "mc",
+        "prompt": "說話者認為電影有甚麼不足？",
+        "answers": [
+          "The crew get very little attention."
+        ]
+      },
+      {
+        "id": "advanced-native-4367-v2-reply",
+        "type": "mc",
+        "prompt": "What would you change about the annual report?",
+        "answers": [
+          "I'd include more interviews.",
+          "I'd put the summary at the front.",
+          "It leaves the costs in the shadows. I'd add a spending chart.",
+          "I'd shorten the introduction."
+        ]
+      },
+      {
+        "id": "advanced-native-4367-v1-scene",
+        "type": "mc",
+        "prompt": "球賽特刊用了十頁介紹海外球隊，本地隊只在角落列名。哪句最準確？",
+        "answers": [
+          "The guide leaves the local teams in the shadows."
+        ]
+      },
+      {
+        "id": "advanced-native-4367-v1-contrast",
+        "type": "mc",
+        "prompt": "哪種報道最不符合「義工少受注意」？",
+        "answers": [
+          "The front page features three volunteers and their stories."
+        ]
+      },
+      {
+        "id": "advanced-native-4367-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「展覽介紹了品牌創辦人，還欠甚麼？」你覺得設計師的貢獻只用一句帶過，想補上訪問。",
+        "answers": [
+          "We've left the designers in the shadows. Could we interview them?"
+        ]
+      },
+      {
+        "id": "advanced-native-4367-v1-final",
+        "type": "open",
+        "prompt": "新情境：課程單張大字列出優惠學費，額外收費卻只用小字印在背面。用一至兩句英文提醒編輯並提出改善方法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4369",
+    "number": 2818,
+    "sourceNumber": 4369,
+    "titleZh": "令人覺得某物必不可少",
+    "titleEn": "make something feel like a necessity",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明甚麼令人產生非買不可的感覺，再核對實際需要。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4369",
+    "heading": "make something feel like a necessity",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4369-v1-audio",
+        "type": "mc",
+        "prompt": "看到其他人的設備後，說話者有甚麼感覺？",
+        "answers": [
+          "One screen suddenly seemed inadequate."
+        ]
+      },
+      {
+        "id": "advanced-native-4369-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you consider changing your phone?",
+        "answers": [
+          "Those camera adverts made a new phone feel like a necessity.",
+          "My battery barely lasts a morning.",
+          "I wanted a smaller model.",
+          "My sister offered me her old one."
+        ]
+      },
+      {
+        "id": "advanced-native-4369-v1-scene",
+        "type": "mc",
+        "prompt": "健身室明明可以逐次付費，但推銷員的說法令你以為沒有月票便難以練習。哪句最貼切？",
+        "answers": [
+          "The sales pitch made the pass feel like a necessity."
+        ]
+      },
+      {
+        "id": "advanced-native-4369-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不符合「宣傳使人把可選項目當成必需品」？",
+        "answers": [
+          "The school rules require every pupil to wear this uniform."
+        ]
+      },
+      {
+        "id": "advanced-native-4369-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「初學畫畫真的要買全套工具嗎？」宣傳片有這個暗示，但導師說只需鉛筆。怎樣回應？",
+        "answers": [
+          "The video makes the kit feel like a necessity, but a pencil is enough."
+        ]
+      },
+      {
+        "id": "advanced-native-4369-v1-final",
+        "type": "open",
+        "prompt": "新情境：溫習程式不斷彈出付費提示，令你一度覺得非訂閱不可，後來發現免費版已有所有練習。用一至兩句英文向同學說明。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4378",
+    "number": 2819,
+    "sourceNumber": 4378,
+    "titleZh": "日夜不停，通宵活躍",
+    "titleEn": "never sleeps",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用深夜活動作例子，說明一處地方如何日夜運作。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4378",
+    "heading": "never sleeps",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4378-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣形容海港？",
+        "answers": [
+          "There is activity even late at night."
+        ]
+      },
+      {
+        "id": "advanced-native-4378-v2-reply",
+        "type": "mc",
+        "prompt": "What surprised you about the district?",
+        "answers": [
+          "It never sleeps. We had hot noodles at four in the morning.",
+          "I found a garden behind the shops.",
+          "The streets were much wider than I expected.",
+          "Most of the buildings were new."
+        ]
+      },
+      {
+        "id": "advanced-native-4378-v1-scene",
+        "type": "mc",
+        "prompt": "花市白天做零售，深夜貨車抵達，工人接着分貨到天亮。哪句形容最貼切？",
+        "answers": [
+          "This market never sleeps."
+        ]
+      },
+      {
+        "id": "advanced-native-4378-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合用本課的比喻形容？",
+        "answers": [
+          "The entire site shuts at ten and reopens at seven."
+        ]
+      },
+      {
+        "id": "advanced-native-4378-v1-branch",
+        "type": "mc",
+        "prompt": "旅客問：「你說這區日夜熱鬧，那間書店凌晨也開嗎？」你知道書店九時便關門。",
+        "answers": [
+          "The district never sleeps, but the bookshop closes at nine."
+        ]
+      },
+      {
+        "id": "advanced-native-4378-v1-final",
+        "type": "open",
+        "prompt": "新情境：機場客運大樓入夜後較清靜，但貨機整夜升降。用一至兩句英文向朋友生動地形容機場的夜晚。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4400",
+    "number": 2820,
+    "sourceNumber": 4400,
+    "titleZh": "把音量調低",
+    "titleEn": "turn the volume down",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能禮貌要求調低音量並正確放置代名詞。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4400",
+    "heading": "turn the volume down",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4400-v1-audio",
+        "type": "mc",
+        "prompt": "電影的聲音有甚麼轉變？",
+        "answers": [
+          "It became quieter but remained audible."
+        ]
+      },
+      {
+        "id": "advanced-native-4400-v2-reply",
+        "type": "mc",
+        "prompt": "How could we make it easier to chat in here?",
+        "answers": [
+          "We could turn the music down.",
+          "Let's sit closer together.",
+          "We could close the window.",
+          "Let's move away from the kitchen."
+        ]
+      },
+      {
+        "id": "advanced-native-4400-v1-scene",
+        "type": "mc",
+        "prompt": "排舞老師想留下節拍，但要讓學生聽見口令。她把播放器音量由八調至三。哪句最合適？",
+        "answers": [
+          "She turned down the volume."
+        ]
+      },
+      {
+        "id": "advanced-native-4400-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項做法最不符合把正在播放的聲音調低？",
+        "answers": [
+          "I muted the speakers for the entire speech."
+        ]
+      },
+      {
+        "id": "advanced-native-4400-v1-branch",
+        "type": "mc",
+        "prompt": "室友問：「收音機太大聲嗎？要我關掉嗎？」你仍想聽新聞，只希望細聲一點。",
+        "answers": [
+          "Could you just turn it down a little, please?"
+        ]
+      },
+      {
+        "id": "advanced-native-4400-v1-final",
+        "type": "open",
+        "prompt": "新情境：校慶短片的音樂蓋過旁白。用一至兩句英文請剪接同學調低音樂，讓大家聽清楚旁白。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0088-e5c2a195d3e47e54.mjs"
+  },
+  {
+    "id": "advanced-native-4415",
+    "number": 2821,
+    "sourceNumber": 4415,
+    "titleZh": "修補關係，和好",
+    "titleEn": "patch things up",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能區分有意和解和雙方已恢復友好。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4415",
+    "heading": "patch things up",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4415-v1-audio",
+        "type": "mc",
+        "prompt": "兩姊妹午飯時有甚麼轉變？",
+        "answers": [
+          "They made peace with each other."
+        ]
+      },
+      {
+        "id": "advanced-native-4415-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you writing to Ben?",
+        "answers": [
+          "I'd like to patch things up with him.",
+          "I owe him a thank-you note.",
+          "I want to invite him to my wedding.",
+          "He asked for my new address."
+        ]
+      },
+      {
+        "id": "advanced-native-4415-v1-scene",
+        "type": "mc",
+        "prompt": "兩名隊員互相道歉後再次結伴訓練，像以往一樣有說有笑。哪句最貼切？",
+        "answers": [
+          "They've patched things up."
+        ]
+      },
+      {
+        "id": "advanced-native-4415-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以表示兩人已經和好？",
+        "answers": [
+          "They stopped arguing because they blocked each other."
+        ]
+      },
+      {
+        "id": "advanced-native-4415-v1-branch",
+        "type": "mc",
+        "prompt": "室友問：「你跟阿琪和好了嗎？」你已約她談談，她還未回覆。怎樣回答？",
+        "answers": [
+          "I'm trying to patch things up, but I haven't heard back yet."
+        ]
+      },
+      {
+        "id": "advanced-native-4415-v1-final",
+        "type": "open",
+        "prompt": "新情境：你和拍檔為演出的選曲鬧翻。你想先聽聽他的想法，再一起商量。用一至兩句英文向他提出和解。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0089-6273ea2307c3d333.mjs"
+  },
+  {
+    "id": "advanced-native-4419",
+    "number": 2822,
+    "sourceNumber": 4419,
+    "titleZh": "幾乎是下意識的反應",
+    "titleEn": "almost as a reflex",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出引發習慣動作的情況，分清實際動作與一閃而過的念頭。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4419",
+    "heading": "almost as a reflex",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4419-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼讓到一旁？",
+        "answers": [
+          "She did it out of habit."
+        ]
+      },
+      {
+        "id": "advanced-native-4419-v2-reply",
+        "type": "mc",
+        "prompt": "What do you do when your phone buzzes?",
+        "answers": [
+          "I check the screen almost as a reflex.",
+          "I usually wait until my break.",
+          "I put it on silent if I'm busy.",
+          "I ask my watch to read the message."
+        ]
+      },
+      {
+        "id": "advanced-native-4419-v1-scene",
+        "type": "mc",
+        "prompt": "阿成做了多年售貨員，放假逛街時聽見店門鈴聲，竟脫口說了「歡迎光臨」。哪句最貼切？",
+        "answers": [
+          "He greeted the shopper almost as a reflex."
+        ]
+      },
+      {
+        "id": "advanced-native-4419-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個動作最不適合形容為下意識反應？",
+        "answers": [
+          "I compared the prices twice before clicking “buy”."
+        ]
+      },
+      {
+        "id": "advanced-native-4419-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你剛才說對不起，是承認弄壞了水杯嗎？」你見杯子倒下就慣性道歉，沒看清原因。",
+        "answers": [
+          "I said it almost as a reflex. I didn't see what happened."
+        ]
+      },
+      {
+        "id": "advanced-native-4419-v1-final",
+        "type": "open",
+        "prompt": "新情境：你已搬家，但填表時一看到地址欄就寫下舊地址，隨即改正。用一至兩句英文向職員解釋。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0089-6273ea2307c3d333.mjs"
+  },
+  {
+    "id": "advanced-native-4423",
+    "number": 2823,
+    "sourceNumber": 4423,
+    "titleZh": "正視並承認造成的影響",
+    "titleEn": "acknowledge the impact",
+    "kind": "自然英文 · Natural English",
+    "summary": "能點明自己的做法為誰帶來甚麼後果。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4423",
+    "heading": "acknowledge the impact",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4423-v1-audio",
+        "type": "mc",
+        "prompt": "主辦人正面承認了甚麼？",
+        "answers": [
+          "The delay cost parents extra money."
+        ]
+      },
+      {
+        "id": "advanced-native-4423-v2-reply",
+        "type": "mc",
+        "prompt": "What would you include in a letter about the closure?",
+        "answers": [
+          "I'd give the reopening date.",
+          "I'd explain why repairs are needed.",
+          "I'd list alternative venues.",
+          "I'd acknowledge the impact on regular visitors."
+        ]
+      },
+      {
+        "id": "advanced-native-4423-v1-scene",
+        "type": "mc",
+        "prompt": "主管改更後，有同事趕不上尾班車。她在會上明確說出這個困難，但尚未改回更表。哪句準確？",
+        "answers": [
+          "She acknowledged the impact of the new shifts on staff."
+        ]
+      },
+      {
+        "id": "advanced-native-4423-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最不符合承認自己臨時取消約會對朋友的影響？",
+        "answers": [
+          "I only cancelled because I had a busy day."
+        ]
+      },
+      {
+        "id": "advanced-native-4423-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「道歉信只寫系統故障夠嗎？」顧客排隊兩小時。你想提醒他交代顧客的經歷。",
+        "answers": [
+          "Let's acknowledge the impact on customers who waited two hours."
+        ]
+      },
+      {
+        "id": "advanced-native-4423-v1-final",
+        "type": "open",
+        "prompt": "新情境：你忘了上載小組筆記，令組員要重新整理資料。用一至兩句英文向大家承認影響並道歉。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0089-6273ea2307c3d333.mjs"
+  },
+  {
+    "id": "advanced-native-4425",
+    "number": 2824,
+    "sourceNumber": 4425,
+    "titleZh": "修補已造成的傷害",
+    "titleEn": "repair the damage",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出已受損的是甚麼、如何着手補救及目前進度。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4425",
+    "heading": "repair the damage",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4425-v1-audio",
+        "type": "mc",
+        "prompt": "刊登更正的用意是甚麼？",
+        "answers": [
+          "To restore the shop's good name."
+        ]
+      },
+      {
+        "id": "advanced-native-4425-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you meeting the parents again?",
+        "answers": [
+          "I'd like to introduce the new teacher.",
+          "We want to repair the damage to their trust in us.",
+          "They asked to see the new classroom.",
+          "We need to agree on a date."
+        ]
+      },
+      {
+        "id": "advanced-native-4425-v1-scene",
+        "type": "mc",
+        "prompt": "中心曾失約多次，現在每星期讓會員查閱進度，希望重新贏得信任。哪句最準確？",
+        "answers": [
+          "The updates may help repair the damage."
+        ]
+      },
+      {
+        "id": "advanced-native-4425-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合形容為修補已造成的傷害？",
+        "answers": [
+          "We checked the draft before any false information went out."
+        ]
+      },
+      {
+        "id": "advanced-native-4425-v1-branch",
+        "type": "mc",
+        "prompt": "拍檔問：「我們公開了同學的私事，刪掉帖文就夠嗎？」你想建議先私下向他道歉，尊重他的反應。",
+        "answers": [
+          "A private apology could help repair the damage. Let's hear what he needs."
+        ]
+      },
+      {
+        "id": "advanced-native-4425-v1-final",
+        "type": "open",
+        "prompt": "新情境：樂隊海報漏了作曲人的名字，令合作關係受損。用一至兩句英文建議補上名字並致歉，說明這或可成為修補關係的開始。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0089-6273ea2307c3d333.mjs"
+  },
+  {
+    "id": "advanced-native-4451",
+    "number": 2825,
+    "sourceNumber": 4451,
+    "titleZh": "匠人留下的手作痕跡",
+    "titleEn": "the hand of the maker",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以具體紋理或筆觸指出匠人的手藝在哪裏可見。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4451",
+    "heading": "the hand of the maker",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4451-v1-audio",
+        "type": "mc",
+        "prompt": "導賞員想大家留意甚麼？",
+        "answers": [
+          "The carving marks left by the craftsperson."
+        ]
+      },
+      {
+        "id": "advanced-native-4451-v2-reply",
+        "type": "mc",
+        "prompt": "What draws you to this bowl?",
+        "answers": [
+          "I can see the hand of the maker in the painted leaves.",
+          "The blue matches my plates.",
+          "It's just the right size for soup.",
+          "It reminds me of my childhood kitchen."
+        ]
+      },
+      {
+        "id": "advanced-native-4451-v1-scene",
+        "type": "mc",
+        "prompt": "繡娘逐針改變方向，令花瓣顯得有層次。哪句最能引導觀眾欣賞這份手藝？",
+        "answers": [
+          "The changing stitches reveal the hand of the maker."
+        ]
+      },
+      {
+        "id": "advanced-native-4451-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以指出成品上看得見的手作痕跡？",
+        "answers": [
+          "The receipt gives the price of the vase."
+        ]
+      },
+      {
+        "id": "advanced-native-4451-v1-branch",
+        "type": "mc",
+        "prompt": "訪客問：「這個盒子有機器切割的部分，還看得出手工嗎？」盒蓋的花紋是人手刻的。怎樣回答？",
+        "answers": [
+          "Yes, you can see the hand of the maker in the carving on the lid."
+        ]
+      },
+      {
+        "id": "advanced-native-4451-v1-final",
+        "type": "open",
+        "prompt": "新情境：你為手繪布袋寫展品說明。每朵小花的筆觸略有不同。用一至兩句英文引導觀眾從細節欣賞手工。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0090-10670ef49b07f900.mjs"
+  },
+  {
+    "id": "advanced-native-4452",
+    "number": 2826,
+    "sourceNumber": 4452,
+    "titleZh": "令抽象事物變得具體可感",
+    "titleEn": "make something tangible",
+    "kind": "自然英文 · Natural English",
+    "summary": "能把具體物件和它所呈現的抽象意義連起來。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4452",
+    "heading": "make something tangible",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4452-v1-audio",
+        "type": "mc",
+        "prompt": "那本簿子有甚麼作用？",
+        "answers": [
+          "It gave the speaker concrete evidence of daily life in the past."
+        ]
+      },
+      {
+        "id": "advanced-native-4452-v2-reply",
+        "type": "mc",
+        "prompt": "Why keep photos of the garden each month?",
+        "answers": [
+          "We send them to the owner.",
+          "They make our progress tangible.",
+          "We use them for greeting cards.",
+          "The children enjoy taking pictures."
+        ]
+      },
+      {
+        "id": "advanced-native-4452-v1-scene",
+        "type": "mc",
+        "prompt": "設計師把公園構思製成立體模型，居民第一次看清樹蔭和座位的位置。哪句最貼切？",
+        "answers": [
+          "The model made the idea tangible."
+        ]
+      },
+      {
+        "id": "advanced-native-4452-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不符合讓人具體看見減廢成效的做法？",
+        "answers": [
+          "We repeated our promise to waste less."
+        ]
+      },
+      {
+        "id": "advanced-native-4452-v1-branch",
+        "type": "mc",
+        "prompt": "同學問：「怎樣讓觀眾感受到舊區的過去？」你想提議展出昔日的車票。",
+        "answers": [
+          "Old bus tickets could make the past tangible."
+        ]
+      },
+      {
+        "id": "advanced-native-4452-v1-final",
+        "type": "open",
+        "prompt": "新情境：家人把每年團年的照片和食譜釘成一本書。用一至兩句英文向表妹說明這本書怎樣把家庭回憶變成看得見、拿得起的東西。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0090-10670ef49b07f900.mjs"
+  },
+  {
+    "id": "advanced-native-4457",
+    "number": 2827,
+    "sourceNumber": 4457,
+    "titleZh": "帶有可辨認的獨特印記",
+    "titleEn": "bear the fingerprints of",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能由一件成品出發，指出可辨認的風格和可能來源。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4457",
+    "heading": "bear the fingerprints of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4457-v1-audio",
+        "type": "mc",
+        "prompt": "禮堂跟漁村有甚麼連繫？",
+        "answers": [
+          "Its design recalls the village's boatbuilding tradition."
+        ]
+      },
+      {
+        "id": "advanced-native-4457-v2-reply",
+        "type": "mc",
+        "prompt": "What stands out about the festival posters?",
+        "answers": [
+          "Each one features a different dancer.",
+          "They use only two colours.",
+          "They bear the fingerprints of local street art.",
+          "The dates are easy to read."
+        ]
+      },
+      {
+        "id": "advanced-native-4457-v1-scene",
+        "type": "mc",
+        "prompt": "樂評人聽到新曲熟悉的鼓點和應答唱法，認出家鄉婚禮音樂的特色。哪句最貼切？",
+        "answers": [
+          "The song bears the fingerprints of our wedding music."
+        ]
+      },
+      {
+        "id": "advanced-native-4457-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不足以表示一件陶器帶有某地獨特的風格印記？",
+        "answers": [
+          "I bought it at the airport on my way home."
+        ]
+      },
+      {
+        "id": "advanced-native-4457-v1-branch",
+        "type": "mc",
+        "prompt": "同學問：「這幅畫有名師常用的筆法，就是他畫的嗎？」你只知道畫家曾在他的畫室學習。",
+        "answers": [
+          "It bears the fingerprints of his style, but that doesn't prove he painted it."
+        ]
+      },
+      {
+        "id": "advanced-native-4457-v1-final",
+        "type": "open",
+        "prompt": "新情境：社區新壁畫用了本區老店招牌特有的紅色粗字。用一至兩句英文向遊客說明壁畫如何保留本地設計特色。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0090-10670ef49b07f900.mjs"
+  },
+  {
+    "id": "advanced-native-4460",
+    "number": 2828,
+    "sourceNumber": 4460,
+    "titleZh": "把一份地方回憶帶回家",
+    "titleEn": "take a little piece of a place home",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能說明一件紀念物怎樣留住旅途中的感受。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4460",
+    "heading": "take a little piece of a place home",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4460-v1-audio",
+        "type": "mc",
+        "prompt": "果醬對說話者有甚麼意義？",
+        "answers": [
+          "It brings back memories of the island."
+        ]
+      },
+      {
+        "id": "advanced-native-4460-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you buy that little print?",
+        "answers": [
+          "My sister collects prints.",
+          "The artist is an old friend.",
+          "I wanted to take a little piece of the city home.",
+          "It fits the frame above my desk."
+        ]
+      },
+      {
+        "id": "advanced-native-4460-v1-scene",
+        "type": "mc",
+        "prompt": "遊客在農莊學做麵包，帶走食譜，說日後聞到香味就會想起那天。哪句最合適？",
+        "answers": [
+          "The recipe lets her take a little piece of the farm home."
+        ]
+      },
+      {
+        "id": "advanced-native-4460-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合形容為帶一份旅途回憶回家？",
+        "answers": [
+          "I packed a plain charger solely because mine broke."
+        ]
+      },
+      {
+        "id": "advanced-native-4460-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「公園不准摘花，但我想留個紀念。」你想建議她用自己拍的照片做明信片。怎樣提議最合適？",
+        "answers": [
+          "Make a postcard from your photo and take a little piece of the garden home."
+        ]
+      },
+      {
+        "id": "advanced-native-4460-v1-final",
+        "type": "open",
+        "prompt": "新情境：你在海港旁買了一幅渡輪水彩畫，掛在家中便想起當天的船程。用一至兩句英文向朋友介紹這份紀念品。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0090-10670ef49b07f900.mjs"
+  },
+  {
+    "id": "advanced-native-4465",
+    "number": 2829,
+    "sourceNumber": 4465,
+    "titleZh": "維持生計",
+    "titleEn": "support livelihoods",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明某項活動怎樣讓一群人繼續靠工作謀生。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4465",
+    "heading": "support livelihoods",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4465-v1-audio",
+        "type": "mc",
+        "prompt": "冬天的訂單對當地家庭有甚麼幫助？",
+        "answers": [
+          "They provide paid work during the winter months."
+        ]
+      },
+      {
+        "id": "advanced-native-4465-v2-reply",
+        "type": "mc",
+        "prompt": "Why does the school buy bread from small bakeries nearby?",
+        "answers": [
+          "Pupils get to know the people who make their food.",
+          "Regular orders help support local livelihoods.",
+          "The bakers can deliver fresh rolls before morning break.",
+          "We can adjust the quantities at short notice."
+        ]
+      },
+      {
+        "id": "advanced-native-4465-v1-scene",
+        "type": "mc",
+        "prompt": "舊渡輪碼頭重開後，船主每天接載乘客，附近的維修工場也再有船隻送修。哪句最準確概括這兩方面的影響？",
+        "answers": [
+          "The ferry service supports livelihoods both on the water and in the repair yards."
+        ]
+      },
+      {
+        "id": "advanced-native-4465-v1-contrast",
+        "type": "mc",
+        "prompt": "陶藝節結束後，主辦方想說活動有助工匠維持生計。單憑哪一項資料，最不足以支持這個說法？",
+        "answers": [
+          "A video of the festival attracted many views, but nobody tracked sales or bookings."
+        ]
+      },
+      {
+        "id": "advanced-native-4465-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「這個社區菜園只供應一小部分蔬菜，對附近的人有甚麼用？」你知道有街坊受聘打理菜園。怎樣回應才既具體又不誇大？",
+        "answers": [
+          "It supports local livelihoods by paying neighbours to look after the plots."
+        ]
+      },
+      {
+        "id": "advanced-native-4465-v1-final",
+        "type": "open",
+        "prompt": "區議會正考慮增設單車維修站。計劃會聘請本區技工修理單車，亦會向附近的小店訂購零件。用一至兩句英文解釋計劃可怎樣幫助這兩類人謀生。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0090-10670ef49b07f900.mjs"
+  },
+  {
+    "id": "advanced-native-4491",
+    "number": 2830,
+    "sourceNumber": 4491,
+    "titleZh": "原封不動地保留下來",
+    "titleEn": "survive unchanged",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出甚麼保留原貌，甚麼在流傳過程中有變。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4491",
+    "heading": "survive unchanged",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4491-v1-audio",
+        "type": "mc",
+        "prompt": "甚麼在流傳後仍保持原貌？",
+        "answers": [
+          "The music alone."
+        ]
+      },
+      {
+        "id": "advanced-native-4491-v2-reply",
+        "type": "mc",
+        "prompt": "What did you discover in the school archives?",
+        "answers": [
+          "Our motto has survived unchanged for a century.",
+          "The first class had twelve pupils.",
+          "Our hall used to be a library.",
+          "We once had a gardening club."
+        ]
+      },
+      {
+        "id": "advanced-native-4491-v1-scene",
+        "type": "mc",
+        "prompt": "食譜傳到海外後，餡料改用當地水果，餅皮的材料和做法卻完全相同。哪句最準確？",
+        "answers": [
+          "The recipe for the pastry survived unchanged."
+        ]
+      },
+      {
+        "id": "advanced-native-4491-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不符合原有規則一直照舊的意思？",
+        "answers": [
+          "Players now get three turns instead of two."
+        ]
+      },
+      {
+        "id": "advanced-native-4491-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「這首古老民歌到今天還是原來的樣子嗎？」你核對過曲調沒變，歌詞卻改了。怎樣回答？",
+        "answers": [
+          "The tune has survived unchanged, but the words are different."
+        ]
+      },
+      {
+        "id": "advanced-native-4491-v1-final",
+        "type": "open",
+        "prompt": "新情境：舊戲院改建成書店，原有招牌完整保留，座椅則全部拆走。用一至兩句英文向遊客說明新舊分別。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0090-10670ef49b07f900.mjs"
+  },
+  {
+    "id": "advanced-native-4503",
+    "number": 2831,
+    "sourceNumber": 4503,
+    "titleZh": "維持既有格局",
+    "titleEn": "hold something in place",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能解釋哪個因素令原有格局不變，並分開描述與評價。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4503",
+    "heading": "hold something in place",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4503-v1-audio",
+        "type": "mc",
+        "prompt": "時間表為甚麼維持原狀？",
+        "answers": [
+          "They needed to catch the last bus."
+        ]
+      },
+      {
+        "id": "advanced-native-4503-v2-reply",
+        "type": "mc",
+        "prompt": "Why has your family kept the same Sunday routine?",
+        "answers": [
+          "It's the only day nobody works.",
+          "The children look forward to it.",
+          "Grandma's weekly visit holds the routine in place.",
+          "We all like having breakfast together."
+        ]
+      },
+      {
+        "id": "advanced-native-4503-v1-scene",
+        "type": "mc",
+        "prompt": "會所多年想改選舉制度，但章程規定須全體會員同意，因此仍沿用舊制。哪句最準確？",
+        "answers": [
+          "That condition holds the old system in place."
+        ]
+      },
+      {
+        "id": "advanced-native-4503-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項用的是實際固定物件位置的意思，最不符合本課所教的比喻？",
+        "answers": [
+          "Two clips hold the curtain in place."
+        ]
+      },
+      {
+        "id": "advanced-native-4503-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「既然排班方式一直沒改，大家一定滿意吧？」你知道是合約限制了改動。",
+        "answers": [
+          "The contract holds the arrangement in place. We haven't asked how people feel."
+        ]
+      },
+      {
+        "id": "advanced-native-4503-v1-final",
+        "type": "open",
+        "prompt": "新情境：社區菜園一直輪流澆水。每晚的群組提示讓大家記得自己的日子，令輪值制度維持至今。用一至兩句英文解釋。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0091-c0556dfecb15e981.mjs"
+  },
+  {
+    "id": "advanced-native-4512",
+    "number": 2832,
+    "sourceNumber": 4512,
+    "titleZh": "在飛行途中",
+    "titleEn": "in the air",
+    "kind": "自然英文 · Natural English",
+    "summary": "能在行程中區分飛行時間與地面等候時間。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4512",
+    "heading": "in the air",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4512-v1-audio",
+        "type": "mc",
+        "prompt": "五小時指哪一段時間？",
+        "answers": [
+          "The time spent flying."
+        ]
+      },
+      {
+        "id": "advanced-native-4512-v2-reply",
+        "type": "mc",
+        "prompt": "What did you do on the flight?",
+        "answers": [
+          "I watched two films.",
+          "I chatted to the passenger beside me.",
+          "I spent most of my time in the air reading.",
+          "I slept until breakfast."
+        ]
+      },
+      {
+        "id": "advanced-native-4512-v1-scene",
+        "type": "mc",
+        "prompt": "飛機在停機坪等了四十分鐘，起飛後兩小時才降落。哪句準確說出實際飛行時間？",
+        "answers": [
+          "We were in the air for two hours."
+        ]
+      },
+      {
+        "id": "advanced-native-4512-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不符合「在飛行途中」的意思？",
+        "answers": [
+          "We were still boarding while the plane was at the gate."
+        ]
+      },
+      {
+        "id": "advanced-native-4512-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「飛行只有一小時，為甚麼你說要預四小時？」你還要辦登機手續和取行李。怎樣回答？",
+        "answers": [
+          "We're only in the air for an hour, but check-in and baggage collection take time too."
+        ]
+      },
+      {
+        "id": "advanced-native-4512-v1-final",
+        "type": "open",
+        "prompt": "新情境：你乘兩程飛機，分別飛了兩小時和三小時，中間等了四小時。用一至兩句英文告訴家人總飛行時間和轉機等候時間。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0091-c0556dfecb15e981.mjs"
+  },
+  {
+    "id": "advanced-native-4514",
+    "number": 2833,
+    "sourceNumber": 4514,
+    "titleZh": "用最省事的方法",
+    "titleEn": "with the least fuss",
+    "kind": "自然英文 · Natural English",
+    "summary": "能按實際步驟比較不同方法，解釋哪一種最省事。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4514",
+    "heading": "with the least fuss",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4514-v1-audio",
+        "type": "mc",
+        "prompt": "說話者認為旅遊巴有甚麼好處？",
+        "answers": [
+          "It involves fewer changes."
+        ]
+      },
+      {
+        "id": "advanced-native-4514-v2-reply",
+        "type": "mc",
+        "prompt": "How should we arrange the team lunch?",
+        "answers": [
+          "A set menu would let us order with the least fuss.",
+          "Let's ask everyone about food allergies first.",
+          "We could book the room upstairs.",
+          "I'd suggest a buffet near the office."
+        ]
+      },
+      {
+        "id": "advanced-native-4514-v1-scene",
+        "type": "mc",
+        "prompt": "還書可到櫃枱排隊、郵寄，或上班途中直接放進還書箱。小莉最想避免包裝和等候。哪句最貼切？",
+        "answers": [
+          "The return box lets her return the books with the least fuss."
+        ]
+      },
+      {
+        "id": "advanced-native-4514-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項資料最不足以說明一種報名方法最省事？",
+        "answers": [
+          "It comes with the biggest discount."
+        ]
+      },
+      {
+        "id": "advanced-native-4514-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「搬屋一定要選最便宜的公司嗎？」你想建議選會包裝兼搬運的公司，以減少大家的工作。",
+        "answers": [
+          "The full service costs more, but we can move with the least fuss."
+        ]
+      },
+      {
+        "id": "advanced-native-4514-v1-final",
+        "type": "open",
+        "prompt": "新情境：活動可用紙本表格或手機連結收集出席回覆。連結能自動統計人數。用一至兩句英文建議最省事的做法並解釋。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0091-c0556dfecb15e981.mjs"
+  },
+  {
+    "id": "advanced-native-4520",
+    "number": 2834,
+    "sourceNumber": 4520,
+    "titleZh": "配合需要採用多種方式",
+    "titleEn": "use a mix of",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說出為了甚麼目的，實際配合使用哪幾種方法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4520",
+    "heading": "use a mix of",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4520-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣安排上班交通？",
+        "answers": [
+          "She uses different services on different days."
+        ]
+      },
+      {
+        "id": "advanced-native-4520-v2-reply",
+        "type": "mc",
+        "prompt": "How do you revise vocabulary?",
+        "answers": [
+          "I practise with a classmate.",
+          "I use a mix of flashcards and short quizzes.",
+          "I write a sentence for each word.",
+          "I read my notes aloud."
+        ]
+      },
+      {
+        "id": "advanced-native-4520-v1-scene",
+        "type": "mc",
+        "prompt": "中心用短訊通知有手機的會員，也會致電習慣接聽電話的長者。哪句最能概括安排？",
+        "answers": [
+          "The centre uses a mix of texts and calls."
+        ]
+      },
+      {
+        "id": "advanced-native-4520-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不符合實際採用多種方法付款的意思？",
+        "answers": [
+          "I carry two cards but always pay in cash."
+        ]
+      },
+      {
+        "id": "advanced-native-4520-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「宣傳活動是否只能在網上進行？」你想兼顧不上網的街坊，提議同時張貼海報。",
+        "answers": [
+          "Let's use a mix of online posts and printed posters."
+        ]
+      },
+      {
+        "id": "advanced-native-4520-v1-final",
+        "type": "open",
+        "prompt": "新情境：小店平日由店員送貨，繁忙日子也請速遞公司幫忙。用一至兩句英文向新同事介紹送貨安排。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0091-c0556dfecb15e981.mjs"
+  },
+  {
+    "id": "advanced-native-4523",
+    "number": 2835,
+    "sourceNumber": 4523,
+    "titleZh": "花大把時間做某事",
+    "titleEn": "spend half your life doing something",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能以具體的重複活動表達耗時的感受，並識別誇張語氣。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4523",
+    "heading": "spend half your life doing something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4523-v1-audio",
+        "type": "mc",
+        "prompt": "說話者想表達甚麼？",
+        "answers": [
+          "She often wastes time trying to find her glasses."
+        ]
+      },
+      {
+        "id": "advanced-native-4523-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you want a dishwasher?",
+        "answers": [
+          "I spend half my life washing dishes.",
+          "We have friends over every weekend.",
+          "I want more time with the kids after dinner.",
+          "My flatmate and I hate washing up."
+        ]
+      },
+      {
+        "id": "advanced-native-4523-v1-scene",
+        "type": "mc",
+        "prompt": "同事每天收到幾十封重複查詢，想帶點幽默地抱怨回覆很花時間。哪句最自然？",
+        "answers": [
+          "I spend half my life answering the same questions."
+        ]
+      },
+      {
+        "id": "advanced-native-4523-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最明顯是在交代實際年數，最不像誇張的抱怨？",
+        "answers": [
+          "I'm forty and I've lived here for twenty years, exactly half my life."
+        ]
+      },
+      {
+        "id": "advanced-native-4523-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你說自己成天都在塞車，真的每天塞十二小時？」你想笑着澄清。",
+        "answers": [
+          "I only meant it feels like I spend half my life stuck in traffic."
+        ]
+      },
+      {
+        "id": "advanced-native-4523-v1-final",
+        "type": "open",
+        "prompt": "新情境：你常常要在辦公室翻找紙本收據。用一至兩句英文半開玩笑地抱怨耗時，再建議把收據掃描存檔。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0091-c0556dfecb15e981.mjs"
+  },
+  {
+    "id": "advanced-native-4536",
+    "number": 2836,
+    "sourceNumber": 4536,
+    "titleZh": "被某事打斷而變得零碎",
+    "titleEn": "be broken up by something",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能指出甚麼活動被哪種停頓分隔，並分清連續程度和總時長。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4536",
+    "heading": "be broken up by something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4536-v1-audio",
+        "type": "mc",
+        "prompt": "三次送貨怎樣影響說話者？",
+        "answers": [
+          "She had to interrupt her work several times."
+        ]
+      },
+      {
+        "id": "advanced-native-4536-v2-reply",
+        "type": "mc",
+        "prompt": "What was your coach journey like?",
+        "answers": [
+          "It was broken up by several stops for food.",
+          "The seats were surprisingly comfortable.",
+          "I slept most of the way.",
+          "We got a great view of the coast."
+        ]
+      },
+      {
+        "id": "advanced-native-4536-v1-scene",
+        "type": "mc",
+        "prompt": "本來九時至十二時練琴，期間接了兩次電話，每次都要停下來。哪句最貼切？",
+        "answers": [
+          "My practice was broken up by two calls."
+        ]
+      },
+      {
+        "id": "advanced-native-4536-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合形容為活動被中途的事情打斷？",
+        "answers": [
+          "We started late and then swam for an hour without stopping."
+        ]
+      },
+      {
+        "id": "advanced-native-4536-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「新安排下培訓時間縮短了嗎？」總時數相同，但現在中途加了小組討論。怎樣澄清？",
+        "answers": [
+          "It's just as long, but the talks are broken up by group discussions."
+        ]
+      },
+      {
+        "id": "advanced-native-4536-v1-final",
+        "type": "open",
+        "prompt": "新情境：以前你的溫習時間常被手機提示打斷，現在關掉通知後可連續溫習一小時。用一至兩句英文說明轉變。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0091-c0556dfecb15e981.mjs"
+  },
+  {
+    "id": "advanced-native-4547",
+    "number": 2837,
+    "sourceNumber": 4547,
+    "titleZh": "不會無緣無故就辦得到",
+    "titleEn": "not happen by magic",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能具體說明成果背後的準備，並以合宜語氣提出下一步。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4547",
+    "heading": "not happen by magic",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4547-v1-audio",
+        "type": "mc",
+        "prompt": "說話者特別想指出甚麼？",
+        "answers": [
+          "Parents worked to make the playground clean."
+        ]
+      },
+      {
+        "id": "advanced-native-4547-v2-reply",
+        "type": "mc",
+        "prompt": "What did you learn from putting on the play?",
+        "answers": [
+          "I found out how to mend costumes.",
+          "I got better at managing my nerves.",
+          "Smooth scene changes don't happen by magic. We had to rehearse them.",
+          "I learnt to project my voice."
+        ]
+      },
+      {
+        "id": "advanced-native-4547-v1-scene",
+        "type": "mc",
+        "prompt": "社區圖書角總是整齊，原來每晚都有義工按編號排書。哪句最能肯定這份付出？",
+        "answers": [
+          "That tidy display doesn't happen by magic."
+        ]
+      },
+      {
+        "id": "advanced-native-4547-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個解讀最不符合「好成績不會憑空而來」？",
+        "answers": [
+          "There is no way to improve your marks."
+        ]
+      },
+      {
+        "id": "advanced-native-4547-v1-branch",
+        "type": "mc",
+        "prompt": "組員說：「下次活動報名一定會更順暢吧？」你想鼓勵大家先測試新表格。怎樣回答最有建設性？",
+        "answers": [
+          "It won't happen by magic. Let's test the new form together."
+        ]
+      },
+      {
+        "id": "advanced-native-4547-v1-final",
+        "type": "open",
+        "prompt": "新情境：運動會準時開幕，因為學生一早到場搬椅子和測試咪高峰。用一至兩句英文向他們致謝，讓大家看見幕後的付出。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0091-c0556dfecb15e981.mjs"
+  },
+  {
+    "id": "advanced-native-4557",
+    "number": 2838,
+    "sourceNumber": 4557,
+    "titleZh": "下意識的第一反應",
+    "titleEn": "first instinct",
+    "kind": "自然英文 · Natural English",
+    "summary": "能按時間先後說明最初的念頭與實際行動。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4557",
+    "heading": "first instinct",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4557-v1-audio",
+        "type": "mc",
+        "prompt": "說話者起初有甚麼念頭？",
+        "answers": [
+          "To switch the phone off and on again."
+        ]
+      },
+      {
+        "id": "advanced-native-4557-v2-reply",
+        "type": "mc",
+        "prompt": "What would you do if you found an old class photo?",
+        "answers": [
+          "I'd see how many names I could remember.",
+          "My first instinct would be to look for my best friend.",
+          "I'd check the date on the back.",
+          "I'd show it to my sister."
+        ]
+      },
+      {
+        "id": "advanced-native-4557-v1-scene",
+        "type": "mc",
+        "prompt": "小慧收到一份意外的工作邀請，很想立即答應。她看過更表後才婉拒。哪句說出她最初的反應？",
+        "answers": [
+          "Her first instinct was to say yes."
+        ]
+      },
+      {
+        "id": "advanced-native-4557-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合用來說明遺失鎖匙時的第一反應？",
+        "answers": [
+          "I decided to change the lock after comparing three quotes."
+        ]
+      },
+      {
+        "id": "advanced-native-4557-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「你一看到那段批評就回覆了嗎？」你很想為自己辯護，但等到翌日才回覆。怎樣說最清楚？",
+        "answers": [
+          "My first instinct was to defend myself, but I waited until morning."
+        ]
+      },
+      {
+        "id": "advanced-native-4557-v1-final",
+        "type": "open",
+        "prompt": "新情境：下雨時，你一向先想到乘的士。今天你發現有蓋行人路直達車站，結果步行過去。用一至兩句英文告訴同事。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4559",
+    "number": 2839,
+    "sourceNumber": 4559,
+    "titleZh": "容易辨認的通道",
+    "titleEn": "a clear path",
+    "kind": "自然英文 · Natural English",
+    "summary": "能指出哪些標記讓人容易由起點走到目的地。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4559",
+    "heading": "a clear path",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4559-v1-audio",
+        "type": "mc",
+        "prompt": "藍色地磚有甚麼作用？",
+        "answers": [
+          "They show people which way to walk."
+        ]
+      },
+      {
+        "id": "advanced-native-4559-v2-reply",
+        "type": "mc",
+        "prompt": "What helped you find the school hall?",
+        "answers": [
+          "A pupil showed me the way.",
+          "I recognised the building from a photo.",
+          "I followed the sound of the choir.",
+          "The arrows marked a clear path through the courtyard."
+        ]
+      },
+      {
+        "id": "advanced-native-4559-v1-scene",
+        "type": "mc",
+        "prompt": "展館每個轉角都有橙色腳印，參觀者順着走就到兒童區。哪句最準確？",
+        "answers": [
+          "The footprints mark a clear path to the children's area."
+        ]
+      },
+      {
+        "id": "advanced-native-4559-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句說的是達成目標的途徑，最不符合本課的實際路線意思？",
+        "answers": [
+          "The course offers a clear path to promotion."
+        ]
+      },
+      {
+        "id": "advanced-native-4559-v1-branch",
+        "type": "mc",
+        "prompt": "旅客問：「跟綠色標誌走到碼頭，是不是全程不用上落樓梯？」你走過這條路，知道途中有一段樓梯。怎樣回答？",
+        "answers": [
+          "The signs mark a clear path, but there are steps near the pier."
+        ]
+      },
+      {
+        "id": "advanced-native-4559-v1-final",
+        "type": "open",
+        "prompt": "新情境：醫院大堂有一條黃色地線，一直通往藥房。用一至兩句英文告訴首次到訪的人怎樣認路。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4573",
+    "number": 2840,
+    "sourceNumber": 4573,
+    "titleZh": "兩地直達的交通方式",
+    "titleEn": "point-to-point travel",
+    "kind": "自然英文 · Natural English",
+    "summary": "能從實際行程判斷兩地是否直達，並說清楚乘客可省卻哪次轉乘。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4573",
+    "heading": "point-to-point travel",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4573-v1-audio",
+        "type": "mc",
+        "prompt": "新服務改變了去營地的行程，乘客現在可以怎樣走？",
+        "answers": [
+          "They can stay on the same coach from the village to the campsite."
+        ]
+      },
+      {
+        "id": "advanced-native-4573-v2-reply",
+        "type": "mc",
+        "prompt": "Why would you take the water taxi to the island market?",
+        "answers": [
+          "I could leave before the first ferry of the day.",
+          "There would be room for my two baskets of fruit.",
+          "I could share the fare with the other stallholders.",
+          "It offers point-to-point travel from our pier to the market."
+        ]
+      },
+      {
+        "id": "advanced-native-4573-v1-scene",
+        "type": "mc",
+        "prompt": "航空公司新增兩個小城市之間的航班。以往乘客要先飛往首都轉機，現在一班機便到。哪句準確介紹這項改動？",
+        "answers": [
+          "The new flights offer point-to-point travel between the two cities."
+        ]
+      },
+      {
+        "id": "advanced-native-4573-v1-contrast",
+        "type": "mc",
+        "prompt": "渡輪從東碼頭直航至西碼頭。乘客須自行前往東碼頭，抵達後也要自行往酒店。哪句準確界定這段服務的範圍？",
+        "answers": [
+          "The ferry offers point-to-point travel between the two piers."
+        ]
+      },
+      {
+        "id": "advanced-native-4573-v1-branch",
+        "type": "mc",
+        "prompt": "同事拿着幾箱展品，擔心在中央車站轉車時搬不動。你查到展覽館有專車從辦公室直達。怎樣回應最能解決他的顧慮？",
+        "answers": [
+          "Let’s take the van. It offers point-to-point travel, so we’ll only need to load the boxes once."
+        ]
+      },
+      {
+        "id": "advanced-native-4573-v1-final",
+        "type": "open",
+        "prompt": "一所音樂學校準備租車，讓樂手帶着樂器從排練室直達音樂廳，省卻在地鐵站轉車的麻煩。用一至兩句英文向家長說明租車的好處。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4585",
+    "number": 2841,
+    "sourceNumber": 4585,
+    "titleZh": "即使免費也…",
+    "titleEn": "even for free",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明即使費用全免，仍因哪項實際限制而不會接受，並顧及聽者感受。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4585",
+    "heading": "even for free",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4585-v1-audio",
+        "type": "mc",
+        "prompt": "說話者最在意穿梭巴士哪方面的問題？",
+        "answers": [
+          "The timetable makes the service unsuitable regardless of the fare."
+        ]
+      },
+      {
+        "id": "advanced-native-4585-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you turn down those concert tickets?",
+        "answers": [
+          "I wouldn't go even for free. I can't stand crowds.",
+          "I'd already promised to look after my niece.",
+          "I saw the same show last week.",
+          "I wanted my friend to have a chance to go."
+        ]
+      },
+      {
+        "id": "advanced-native-4585-v1-scene",
+        "type": "mc",
+        "prompt": "同事問你會否接受一部免費的二手鋼琴。你家沒有擺放的空間，不管價錢如何都不會要。你私下怎樣向朋友解釋？",
+        "answers": [
+          "I wouldn't take it even for free. There's nowhere to put it."
+        ]
+      },
+      {
+        "id": "advanced-native-4585-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句最不適合用來表達「即使免費也不會接受」？",
+        "answers": [
+          "I'd love to join if they waived the fee."
+        ]
+      },
+      {
+        "id": "advanced-native-4585-v1-branch",
+        "type": "mc",
+        "prompt": "朋友私下問：「那個應用程式現在不用錢了，你會裝嗎？」你介意它要求讀取所有聯絡人，想清楚表達拒絕的原因。哪句最貼切？",
+        "answers": [
+          "I wouldn't install it even for free. It wants access to all my contacts."
+        ]
+      },
+      {
+        "id": "advanced-native-4585-v1-final",
+        "type": "open",
+        "prompt": "新情境：有人送你一部仍可使用的打印機，但它只配合舊款電腦，你家中的電腦都用不了。用一至兩句英文私下向家人說明，為何你連免費的也不想要。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4587",
+    "number": 2842,
+    "sourceNumber": 4587,
+    "titleZh": "疏導路面交通",
+    "titleEn": "clear the roads",
+    "kind": "自然英文 · Natural English",
+    "summary": "能解釋哪項措施令車輛減少或移開，以及誰因而更容易通行。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4587",
+    "heading": "clear the roads",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4587-v1-audio",
+        "type": "mc",
+        "prompt": "為甚麼球場附近的道路較容易恢復暢通？",
+        "answers": [
+          "More fans travelled by train, reducing demand for cars."
+        ]
+      },
+      {
+        "id": "advanced-native-4587-v2-reply",
+        "type": "mc",
+        "prompt": "Why did the organisers ask people to leave their cars at home?",
+        "answers": [
+          "They hoped to cut emissions during the event.",
+          "They wanted everyone to try the new ferry service.",
+          "They wanted to clear the roads for the emergency vehicles.",
+          "The car park was already fully booked."
+        ]
+      },
+      {
+        "id": "advanced-native-4587-v1-scene",
+        "type": "mc",
+        "prompt": "早上校門外經常塞車。學校新增兩條校巴線後，駕車送孩子上學的家長少了一半，巴士也能準時駛過。哪句最貼切？",
+        "answers": [
+          "The new school buses have helped clear the roads near the school."
+        ]
+      },
+      {
+        "id": "advanced-native-4587-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個例子最不符合本課疏導車流的意思？",
+        "answers": [
+          "Crews removed fallen branches from an empty country lane."
+        ]
+      },
+      {
+        "id": "advanced-native-4587-v1-branch",
+        "type": "mc",
+        "prompt": "街坊問：「音樂節加開夜班渡輪後，路面一定暢通了吧？」你知道渡輪仍有空位，未知道有多少人會放棄駕車。怎樣回應最準確？",
+        "answers": [
+          "It could help clear the roads if enough drivers take the ferry instead."
+        ]
+      },
+      {
+        "id": "advanced-native-4587-v1-final",
+        "type": "open",
+        "prompt": "新情境：工業區每逢傍晚都有大量私家車離開。公司準備試辦員工接駁巴士。用一至兩句英文向同事解釋，甚麼情況下這項安排才有望紓緩傍晚的交通。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4590",
+    "number": 2843,
+    "sourceNumber": 4590,
+    "titleZh": "很大一部分",
+    "titleEn": "a huge chunk of something",
+    "kind": "自然英文 · Natural English",
+    "summary": "能交代總量和用在哪裏，讓聽者判斷為何這部分算多。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4590",
+    "heading": "a huge chunk of something",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4590-v1-audio",
+        "type": "mc",
+        "prompt": "說話者對排隊時間有甚麼看法？",
+        "answers": [
+          "It used up a large share of the little time available."
+        ]
+      },
+      {
+        "id": "advanced-native-4590-v2-reply",
+        "type": "mc",
+        "prompt": "Why are you thinking of moving to a smaller flat?",
+        "answers": [
+          "Rent takes up a huge chunk of my pay.",
+          "I'd like to live closer to work.",
+          "The children have moved out, so I don't need the extra rooms.",
+          "I want somewhere that's easier to clean."
+        ]
+      },
+      {
+        "id": "advanced-native-4590-v1-scene",
+        "type": "mc",
+        "prompt": "班會有二千元活動經費，單是租用音響就花了一千二百元。哪句適合用來向朋友形容這筆開支所佔的份量？",
+        "answers": [
+          "The sound system took up a huge chunk of our budget."
+        ]
+      },
+      {
+        "id": "advanced-native-4590-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一項最不適合形容為佔去了原有時間的很大一部分？",
+        "answers": [
+          "Signing in took thirty seconds out of a full working day."
+        ]
+      },
+      {
+        "id": "advanced-native-4590-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「車程兩小時很短吧？」你們這次總共只有五小時遊玩，來回已經要兩小時。怎樣回應最能指出你的顧慮？",
+        "answers": [
+          "Two hours is a huge chunk of the five we've got. Shall we go somewhere closer?"
+        ]
+      },
+      {
+        "id": "advanced-native-4590-v1-final",
+        "type": "open",
+        "prompt": "新情境：你的手機每月有十個 GB的流動數據，你在旅途上串流影片已用了六個 GB。用一至兩句英文向朋友說明已用掉的比例很大，並提出餘下日子節省數據的方法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4591",
+    "number": 2844,
+    "sourceNumber": 4591,
+    "titleZh": "答案顯而易見",
+    "titleEn": "the choice makes itself",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能用一項決定性條件解釋為何某個選擇明顯較合適。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4591",
+    "heading": "the choice makes itself",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4591-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼覺得很容易選擇？",
+        "answers": [
+          "The faster train saves two hours at no extra cost."
+        ]
+      },
+      {
+        "id": "advanced-native-4591-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you decide to work at the smaller branch?",
+        "answers": [
+          "I wanted to learn more about running a small team.",
+          "I already knew most of the staff there.",
+          "The manager offered me flexible hours.",
+          "It's a five-minute walk from home for the same pay. The choice made itself."
+        ]
+      },
+      {
+        "id": "advanced-native-4591-v1-scene",
+        "type": "mc",
+        "prompt": "一位輪椅使用者要訂房。兩間酒店價錢和地點相若，只有一間能確認有合用的無障礙浴室，而這是他的必要條件。他怎樣形容這次選擇最貼切？",
+        "answers": [
+          "Once I checked the bathrooms, the choice made itself."
+        ]
+      },
+      {
+        "id": "advanced-native-4591-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不適合說選哪一個顯而易見？",
+        "answers": [
+          "One job pays more, the other gives me more time with my family, and I'm torn."
+        ]
+      },
+      {
+        "id": "advanced-native-4591-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「兩個場地我都喜歡，怎樣選好呢？」她有八十位賓客，一個場地只能容納五十人，另一個可容納一百人。怎樣按她的需要作答？",
+        "answers": [
+          "If all eighty guests are coming, the choice practically makes itself. You'll need the larger room."
+        ]
+      },
+      {
+        "id": "advanced-native-4591-v1-final",
+        "type": "open",
+        "prompt": "新情境：你要報讀攝影班，兩班學費相同。你星期六要上班，星期日才有空。用一至兩句英文向朋友解釋為何選擇很容易。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4594",
+    "number": 2845,
+    "sourceNumber": 4594,
+    "titleZh": "用更短時間走更遠的路",
+    "titleEn": "go farther in less time",
+    "kind": "自然英文 · Natural English",
+    "summary": "能用距離和時間兩組資料支持雙重比較，並正確使用 less 修飾時間。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4594",
+    "heading": "go farther in less time",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4594-v1-audio",
+        "type": "mc",
+        "prompt": "兩次騎車相比，今天有甚麼不同？",
+        "answers": [
+          "The ride was two miles longer and ten minutes shorter."
+        ]
+      },
+      {
+        "id": "advanced-native-4594-v2-reply",
+        "type": "mc",
+        "prompt": "Why do you prefer the new ferry for day trips?",
+        "answers": [
+          "We can travel farther in less time and still get home for dinner.",
+          "There's a quiet area where I can read.",
+          "The first sailing leaves after breakfast.",
+          "It costs less for children at weekends."
+        ]
+      },
+      {
+        "id": "advanced-native-4594-v1-scene",
+        "type": "mc",
+        "prompt": "舊快艇三十分鐘到八公里外的小島，新快艇二十五分鐘就能到十公里外的另一個島。哪句完整說出新快艇的優勢？",
+        "answers": [
+          "On the new boat we can go farther in less time."
+        ]
+      },
+      {
+        "id": "advanced-native-4594-v1-contrast",
+        "type": "mc",
+        "prompt": "哪組紀錄最不符合路程增加而所需時間減少的描述？",
+        "answers": [
+          "We walked five kilometres in fifty minutes instead of taking an hour for the same distance."
+        ]
+      },
+      {
+        "id": "advanced-native-4594-v1-branch",
+        "type": "mc",
+        "prompt": "旅伴說：「昨天坐小巴一小時走了二十公里，今天坐火車四十分鐘就走了三十公里。只有省時這個好處嗎？」怎樣接話最準確？",
+        "answers": [
+          "We went farther in less time. We covered an extra ten kilometres and saved twenty minutes."
+        ]
+      },
+      {
+        "id": "advanced-native-4594-v1-final",
+        "type": "open",
+        "prompt": "新情境：上次划獨木舟，你用四十分鐘划了三公里。今天你用三十五分鐘划了四公里。用一至兩句英文向教練比較兩次表現，並以數字支持。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4595",
+    "number": 2846,
+    "sourceNumber": 4595,
+    "titleZh": "在有限預算內辦事",
+    "titleEn": "work within a tight budget",
+    "kind": "自然英文 · Natural English",
+    "summary": "能說明經費如何限制選擇，並舉出一項讓計劃仍能實行的安排。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4595",
+    "heading": "work within a tight budget",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4595-v1-audio",
+        "type": "mc",
+        "prompt": "話劇社為甚麼借用戲服？",
+        "answers": [
+          "It needed to leave enough money for the lighting."
+        ]
+      },
+      {
+        "id": "advanced-native-4595-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you choose a picnic for the staff outing?",
+        "answers": [
+          "We wanted to spend an afternoon outdoors.",
+          "It was easy for people to bring their children along.",
+          "It meant everyone could bring something they liked.",
+          "We were working within a tight budget this year."
+        ]
+      },
+      {
+        "id": "advanced-native-4595-v1-scene",
+        "type": "mc",
+        "prompt": "青年中心只獲小額撥款。職員比較幾個報價後，選了負擔得起的結他班方案，還留了錢買琴弦。哪句最能概括他們如何運用經費？",
+        "answers": [
+          "The team worked within a tight budget and still covered the cost of strings."
+        ]
+      },
+      {
+        "id": "advanced-native-4595-v1-contrast",
+        "type": "mc",
+        "prompt": "兩支球隊都沒超支。甲隊經費僅夠支付必需品，乙隊經費充裕，只是碰巧買到特價球衣。哪句最準確？",
+        "answers": [
+          "Only the first team had to work within a tight budget."
+        ]
+      },
+      {
+        "id": "advanced-native-4595-v1-branch",
+        "type": "mc",
+        "prompt": "同學想為校刊每頁都用彩色印刷。你知道經費只夠印彩色封面和黑白內頁。怎樣既回應他的心意，又提出負擔得起的方案？",
+        "answers": [
+          "I like the idea, but we’re working within a tight budget. How about keeping the colour for the cover?"
+        ]
+      },
+      {
+        "id": "advanced-native-4595-v1-final",
+        "type": "open",
+        "prompt": "你要用一小筆錢為祖母辦生日會。家裏有地方招呼親友，省下場租就可以買她最喜歡的蛋糕。用一至兩句英文向表親解釋你的打算。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0092-ed4094e660309f34.mjs"
+  },
+  {
+    "id": "advanced-native-4603",
+    "number": 2847,
+    "sourceNumber": 4603,
+    "titleZh": "真正的難關",
+    "titleEn": "the real battle",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能透過具體對比分清表面難題和真正最費力的部分，並正確交代事情進度。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4603",
+    "heading": "the real battle",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4603-v1-audio",
+        "type": "mc",
+        "prompt": "興建遊樂場的過程中，哪件事最費周折？",
+        "answers": [
+          "Obtaining approval for the work."
+        ]
+      },
+      {
+        "id": "advanced-native-4603-v2-reply",
+        "type": "mc",
+        "prompt": "What was the hardest part of running the summer course?",
+        "answers": [
+          "Keeping the younger children interested took a lot of work.",
+          "I struggled to stay within the food budget.",
+          "Dealing with last-minute cancellations was exhausting.",
+          "The real battle was finding teachers for the last two weeks."
+        ]
+      },
+      {
+        "id": "advanced-native-4603-v1-scene",
+        "type": "mc",
+        "prompt": "小店開網店只花了兩天，但要令顧客放心在網上付款，店主花了半年改善流程和解答疑問。哪句最切合這個對比？",
+        "answers": [
+          "The real battle was winning customers' trust."
+        ]
+      },
+      {
+        "id": "advanced-native-4603-v1-contrast",
+        "type": "mc",
+        "prompt": "你想強調「真正的難關是留住義工」。哪項資料最不符合這個說法？",
+        "answers": [
+          "Every volunteer stayed for years, but it took us months to recruit anyone."
+        ]
+      },
+      {
+        "id": "advanced-native-4603-v1-branch",
+        "type": "mc",
+        "prompt": "朋友開了新餐廳，說：「開張那天客滿，以後應該輕鬆了吧？」他想聽你的經營經驗。怎樣肯定好開始，同時指出往後的挑戰？",
+        "answers": [
+          "That's a great start. For us, the real battle was getting people to come back."
+        ]
+      },
+      {
+        "id": "advanced-native-4603-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們的社區花園很快便招到人種花，暑假卻一直找不到人定期澆水。用一至兩句英文寫給區內刊物，對比這兩項工作的難度。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0093-3fe1466170b10e1c.mjs"
+  },
+  {
+    "id": "advanced-native-4604",
+    "number": 2848,
+    "sourceNumber": 4604,
+    "titleZh": "咬緊牙關渡過困難時期",
+    "titleEn": "push through a difficult period",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能指出哪段時間特別艱難，以及當事人怎樣維持工作，並避免把持續努力說成完全成功。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4604",
+    "heading": "push through a difficult period",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4604-v1-audio",
+        "type": "mc",
+        "prompt": "公司在冬天怎樣應付困境？",
+        "answers": [
+          "It kept the team together by reducing its rental costs."
+        ]
+      },
+      {
+        "id": "advanced-native-4604-v2-reply",
+        "type": "mc",
+        "prompt": "How did your little theatre stay open last year?",
+        "answers": [
+          "Our landlord offered us a lower rent.",
+          "We cut the number of evening performances.",
+          "Donations helped us push through a rough patch when ticket sales fell.",
+          "We started renting the stage to local schools."
+        ]
+      },
+      {
+        "id": "advanced-native-4604-v1-scene",
+        "type": "mc",
+        "prompt": "維修團隊最忙的三星期有兩人請假。其他同事重新分工，維持每天的基本服務，沒有停工。哪句最切合？",
+        "answers": [
+          "They pushed through three tough weeks by sharing the work differently."
+        ]
+      },
+      {
+        "id": "advanced-native-4604-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不適合形容為在困難期間仍堅持營運？",
+        "answers": [
+          "We closed the shop for the entire slow season and reopened when visitors returned."
+        ]
+      },
+      {
+        "id": "advanced-native-4604-v1-branch",
+        "type": "mc",
+        "prompt": "前同事問：「你們撐過上季最困難的日子，是不是已經沒有欠款了？」你們靠分期付款維持運作，仍欠最後兩期。怎樣回答？",
+        "answers": [
+          "We pushed through a tough quarter, but we still have two payments left."
+        ]
+      },
+      {
+        "id": "advanced-native-4604-v1-final",
+        "type": "open",
+        "prompt": "新情境：印刷店的主要客戶暫停下單兩個月。你們接了幾間學校的小額訂單，讓店舖一直營業。用一至兩句英文說明困難和應付方法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0093-3fe1466170b10e1c.mjs"
+  },
+  {
+    "id": "advanced-native-4610",
+    "number": 2849,
+    "sourceNumber": 4610,
+    "titleZh": "放不下的情緒包袱",
+    "titleEn": "emotional baggage",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能說明過往哪段經歷如何影響現在，並以體諒的語氣談論這種影響。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4610",
+    "heading": "emotional baggage",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4610-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼一開始難以信任莎拉？",
+        "answers": [
+          "An earlier experience affected how the speaker felt about a new partner."
+        ]
+      },
+      {
+        "id": "advanced-native-4610-v2-reply",
+        "type": "mc",
+        "prompt": "Why did going back to your old school feel strange?",
+        "answers": [
+          "It was odd being introduced as a guest.",
+          "I still carried some emotional baggage from a difficult year there.",
+          "Most of the buildings had changed.",
+          "I didn't recognise any of the staff."
+        ]
+      },
+      {
+        "id": "advanced-native-4610-v1-scene",
+        "type": "mc",
+        "prompt": "阿欣以前上台時被人取笑。多年後，台下全是支持她的朋友，她仍因那次經歷而不敢開口。她事後怎樣形容自己最貼切？",
+        "answers": [
+          "I was still carrying emotional baggage from that first performance."
+        ]
+      },
+      {
+        "id": "advanced-native-4610-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不符合本課所說過往感受延續至今的意思？",
+        "answers": [
+          "I'm annoyed because the train I'm waiting for has just been cancelled."
+        ]
+      },
+      {
+        "id": "advanced-native-4610-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「上一份工作那次衝突，我到現在還放不下。你有沒有試過？」你也曾有相似經歷，怎樣分享才不會替對方下判斷？",
+        "answers": [
+          "I have. I brought some emotional baggage from my old job into my next one too."
+        ]
+      },
+      {
+        "id": "advanced-native-4610-v1-final",
+        "type": "open",
+        "prompt": "新情境：你曾在一次家庭旅行中跟哥哥吵架。這次大家相處愉快，你起初卻因舊事而緊張。用一至兩句英文向朋友說明過去跟現在的關係。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0093-3fe1466170b10e1c.mjs"
+  },
+  {
+    "id": "advanced-native-4614",
+    "number": 2850,
+    "sourceNumber": 4614,
+    "titleZh": "換個角度看事情",
+    "titleEn": "see something from a different angle",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能把新接觸的經驗和觀點的改變連起來，保留自己的判斷。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4614",
+    "heading": "see something from a different angle",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4614-v1-audio",
+        "type": "mc",
+        "prompt": "這次同行讓說話者明白了甚麼？",
+        "answers": [
+          "Extra stops can help people who find long walks difficult."
+        ]
+      },
+      {
+        "id": "advanced-native-4614-v2-reply",
+        "type": "mc",
+        "prompt": "What did you gain from helping out in the school office?",
+        "answers": [
+          "I got to know the staff much better.",
+          "I saw the school from a different angle. I hadn't realised how much planning each trip took.",
+          "I got better at answering phone calls.",
+          "I learned how to use the booking system."
+        ]
+      },
+      {
+        "id": "advanced-native-4614-v1-scene",
+        "type": "mc",
+        "prompt": "你一直覺得球證很容易判斷犯規，直到自己試過執法，才明白要同時留意幾個位置有多難。哪句最準確？",
+        "answers": [
+          "Refereeing helped me see the game from a different angle."
+        ]
+      },
+      {
+        "id": "advanced-native-4614-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不符合本課所說的觀點轉變？",
+        "answers": [
+          "I moved the camera two metres to the left to fit the sign into the photo."
+        ]
+      },
+      {
+        "id": "advanced-native-4614-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「聽完店主的意見，你就完全贊成取消行人專區了嗎？」你原本支持專區，現在明白送貨困難，但仍想保留專區。怎樣回答？",
+        "answers": [
+          "I see the issue from a different angle now. I still support the zone, but deliveries need more thought."
+        ]
+      },
+      {
+        "id": "advanced-native-4614-v1-final",
+        "type": "open",
+        "prompt": "新情境：你一直覺得家鄉的小巷很平凡。帶外地朋友遊覽後，他沿途指出手繪招牌的特色，令你有新體會。用一至兩句英文分享這個轉變。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0093-3fe1466170b10e1c.mjs"
+  },
+  {
+    "id": "advanced-native-4623",
+    "number": 2851,
+    "sourceNumber": 4623,
+    "titleZh": "細心觀察，虛心了解",
+    "titleEn": "with open eyes and an open mind",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以一個具體觀察和一次重新思考，說明學習或探訪時的態度。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4623",
+    "heading": "with open eyes and an open mind",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4623-v1-audio",
+        "type": "mc",
+        "prompt": "說話者怎樣表現出這次探訪的態度？",
+        "answers": [
+          "A detail about sharing led the visitor to reconsider an old idea."
+        ]
+      },
+      {
+        "id": "advanced-native-4623-v2-reply",
+        "type": "mc",
+        "prompt": "How do you approach a visit to an unfamiliar neighbourhood?",
+        "answers": [
+          "I usually take a slow walk before deciding where to eat.",
+          "I go in with open eyes and an open mind, ready to question my first impressions.",
+          "I ask a local friend to show me around.",
+          "I start by learning a little about its history."
+        ]
+      },
+      {
+        "id": "advanced-native-4623-v1-scene",
+        "type": "mc",
+        "prompt": "你原以為小學校資源一定不足。參觀時，你留意到幾間學校共用實驗室，願意重新評估原先的想法。哪句最能概括你的態度？",
+        "answers": [
+          "I visited with open eyes and an open mind."
+        ]
+      },
+      {
+        "id": "advanced-native-4623-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪個做法最不符合既細心觀察又虛心了解的態度？",
+        "answers": [
+          "I recorded every detail but refused to consider any other explanation."
+        ]
+      },
+      {
+        "id": "advanced-native-4623-v1-branch",
+        "type": "mc",
+        "prompt": "朋友問：「去參觀那間農場，是不是要先認同他們的做法？」你想鼓勵他實地觀察，再自行判斷。怎樣說較合適？",
+        "answers": [
+          "Go with open eyes and an open mind. See what they do, then decide for yourself."
+        ]
+      },
+      {
+        "id": "advanced-native-4623-v1-final",
+        "type": "open",
+        "prompt": "新情境：你第一次到社區飯堂當義工，原以為長者只來吃飯，後來留意到他們互相教人用手機。用一至兩句英文說明你怎樣透過觀察修正了印象。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0093-3fe1466170b10e1c.mjs"
+  },
+  {
+    "id": "advanced-native-4628",
+    "number": 2852,
+    "sourceNumber": 4628,
+    "titleZh": "由出發地門口接送至目的地門口的便利",
+    "titleEn": "door-to-door convenience",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據接載點和落車點，說明哪項服務省卻旅程兩端的接駁。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4628",
+    "heading": "door-to-door convenience",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4628-v1-audio",
+        "type": "mc",
+        "prompt": "他們付費主要為了甚麼？",
+        "answers": [
+          "They could avoid carrying luggage to and from stations."
+        ]
+      },
+      {
+        "id": "advanced-native-4628-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you book a car for the wedding?",
+        "answers": [
+          "I wanted door-to-door convenience for my grandparents.",
+          "The ceremony starts before the first bus.",
+          "I needed space for the flowers.",
+          "The hotel offered us a good rate."
+        ]
+      },
+      {
+        "id": "advanced-native-4628-v1-scene",
+        "type": "mc",
+        "prompt": "長者中心比較三項泳班接送服務。哪句交代一項真正由學員住所門口接到泳池入口的安排？",
+        "answers": [
+          "Our minibus offers door-to-door convenience, from each home to the pool entrance."
+        ]
+      },
+      {
+        "id": "advanced-native-4628-v1-contrast",
+        "type": "mc",
+        "prompt": "哪位乘客最不適合說自己享受到本課所指的便利？",
+        "answers": [
+          "The bus went straight to the terminal, but I had to walk fifteen minutes to the stop."
+        ]
+      },
+      {
+        "id": "advanced-native-4628-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「專車比地鐵慢十分鐘，為甚麼還要訂？」你要帶着大提琴由家到音樂廳，想解釋少搬運的好處。怎樣說？",
+        "answers": [
+          "It's the door-to-door convenience. I won't have to carry my cello through the station."
+        ]
+      },
+      {
+        "id": "advanced-native-4628-v1-final",
+        "type": "open",
+        "prompt": "新情境：你和朋友要穿着戲服從排練室前往劇院。專車可在排練室門外接你們，送到劇院後台入口。用一至兩句英文向朋友解釋你為何想訂車。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0093-3fe1466170b10e1c.mjs"
+  },
+  {
+    "id": "advanced-native-4639",
+    "number": 2853,
+    "sourceNumber": 4639,
+    "titleZh": "襯托出某物的優點",
+    "titleEn": "show something off",
+    "kind": "動詞片語 · Phrasal verb",
+    "summary": "能指出襯托的手法和突出的優點，並把代名詞放在正確位置。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4639",
+    "heading": "show something off",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4639-v1-audio",
+        "type": "mc",
+        "prompt": "透明面漆有甚麼好處？",
+        "answers": [
+          "It made the natural pattern easier to appreciate."
+        ]
+      },
+      {
+        "id": "advanced-native-4639-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you choose a plain frame for the print?",
+        "answers": [
+          "It shows off the colours beautifully.",
+          "It matches the other frames at home.",
+          "It was the only one in the right size.",
+          "I could fit it myself."
+        ]
+      },
+      {
+        "id": "advanced-native-4639-v1-scene",
+        "type": "mc",
+        "prompt": "一首歌原本伴奏很密，蓋過了女歌手的細膩聲線。改用簡單鋼琴伴奏後，她的音色更動聽。哪句最貼切？",
+        "answers": [
+          "The new arrangement shows off her voice."
+        ]
+      },
+      {
+        "id": "advanced-native-4639-v1-contrast",
+        "type": "mc",
+        "prompt": "哪句的動詞表示賣弄，而非本課所教的襯托作用？",
+        "answers": [
+          "He kept showing off to impress his friends."
+        ]
+      },
+      {
+        "id": "advanced-native-4639-v1-branch",
+        "type": "mc",
+        "prompt": "同事問：「這個花紋很精細，配哪種背景才突出？」你試過兩種背景，發現素白最好。怎樣用代名詞回答？",
+        "answers": [
+          "A plain white background shows it off best."
+        ]
+      },
+      {
+        "id": "advanced-native-4639-v1-final",
+        "type": "open",
+        "prompt": "新情境：你要替一隻藍色陶碗拍照，試過幾個角度後，發現側光最能凸顯碗上光亮的釉面。用一至兩句英文向拍檔解釋應怎樣布光。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0093-3fe1466170b10e1c.mjs"
+  },
+  {
+    "id": "advanced-native-4668",
+    "number": 2854,
+    "sourceNumber": 4668,
+    "titleZh": "帶動經濟的助力",
+    "titleEn": "a boost to the economy",
+    "kind": "自然英文 · Natural English",
+    "summary": "能以交易或就業機會解釋經濟如何受到帶動，並分清預期與實際成效。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4668",
+    "heading": "a boost to the economy",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4668-v1-audio",
+        "type": "mc",
+        "prompt": "說話者用司機和農場的情況說明甚麼？",
+        "answers": [
+          "The shoot brought more paid work and sales to the area."
+        ]
+      },
+      {
+        "id": "advanced-native-4668-v2-reply",
+        "type": "mc",
+        "prompt": "What difference could a new ferry link make to our island?",
+        "answers": [
+          "It could give a boost to the local economy by bringing in more shoppers.",
+          "People on the island could have more jobs to choose from across the bay.",
+          "Students might get home sooner after their evening classes.",
+          "It might be easier for families to visit relatives on the mainland."
+        ]
+      },
+      {
+        "id": "advanced-native-4668-v1-scene",
+        "type": "mc",
+        "prompt": "新工場開業後，附近的包裝廠和運輸公司都接到更多訂單，幾家企業也聘了新人。哪句概括了這些已出現的變化？",
+        "answers": [
+          "The new workshop has been a boost to the local economy."
+        ]
+      },
+      {
+        "id": "advanced-native-4668-v1-contrast",
+        "type": "mc",
+        "prompt": "有人說新公園帶動了區內經濟。哪項觀察最能支持這個說法？",
+        "answers": [
+          "Nearby cafés and bike hire shops have seen sales rise as park visitors stop by."
+        ]
+      },
+      {
+        "id": "advanced-native-4668-v1-branch",
+        "type": "mc",
+        "prompt": "同學打算在校報寫「明年的比賽已帶動本區經濟」。比賽仍在籌備，主辦方只預計外隊會在本區住宿。怎樣建議他改寫？",
+        "answers": [
+          "I’d say it could give a boost to the local economy if visiting teams book rooms here."
+        ]
+      },
+      {
+        "id": "advanced-native-4668-v1-final",
+        "type": "open",
+        "prompt": "新設的週末市集吸引鄰鎮居民前來購物。附近幾家麵包店也因而比以前多賣了麵包。用一至兩句英文為社區通訊寫出市集帶來的經濟效益和一項具體證據。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0094-697cc65919d98376.mjs"
+  },
+  {
+    "id": "advanced-native-4676",
+    "number": 2855,
+    "sourceNumber": 4676,
+    "titleZh": "集中在同一處",
+    "titleEn": "all in one place",
+    "kind": "慣用語 · Idiom or set phrase",
+    "summary": "能指出哪些東西集中在哪裏，並分清地點集中和一次完成。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4676",
+    "heading": "all in one place",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4676-v1-audio",
+        "type": "mc",
+        "prompt": "劇團現在的做法方便在哪裏？",
+        "answers": [
+          "Members can find three kinds of material in the same online space."
+        ]
+      },
+      {
+        "id": "advanced-native-4676-v2-reply",
+        "type": "mc",
+        "prompt": "What do you like about the new library app?",
+        "answers": [
+          "The larger print makes the titles easier to read.",
+          "My loans and reservations are all in one place.",
+          "It reminds me when my books are due.",
+          "I can renew a book on the bus home."
+        ]
+      },
+      {
+        "id": "advanced-native-4676-v1-scene",
+        "type": "mc",
+        "prompt": "義工整理修理工具，把原來散落在三間房的螺絲批、鉗和扳手都放進同一個工具箱，分格存放。哪句最準確？",
+        "answers": [
+          "The tools are now all in one place."
+        ]
+      },
+      {
+        "id": "advanced-native-4676-v1-contrast",
+        "type": "mc",
+        "prompt": "你在同一個網站辦理三項入學手續，分了三天才完成。哪句保留了地點和時間上的分別？",
+        "answers": [
+          "I found the forms all in one place but filled them in over three days."
+        ]
+      },
+      {
+        "id": "advanced-native-4676-v1-branch",
+        "type": "mc",
+        "prompt": "旅伴說：「訂房電郵、車票和行程散落在不同地方，找起來很麻煩。」你已把副本存進共用資料夾。怎樣告訴他最快的查找方法？",
+        "answers": [
+          "Open our shared folder. I’ve put copies all in one place."
+        ]
+      },
+      {
+        "id": "advanced-native-4676-v1-final",
+        "type": "open",
+        "prompt": "你整理家族食譜，把手寫食譜的相片和長輩講解做法的錄音都放進一本電子食譜。用一至兩句英文告訴親人，以後在哪裏可以找到這兩類資料。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0094-697cc65919d98376.mjs"
+  },
+  {
+    "id": "advanced-native-4686",
+    "number": 2856,
+    "sourceNumber": 4686,
+    "titleZh": "管理有方",
+    "titleEn": "professionally run",
+    "kind": "自然英文 · Natural English",
+    "summary": "能根據具體安排或應變表現，評價一項服務是否管理得宜。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4686",
+    "heading": "professionally run",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4686-v1-audio",
+        "type": "mc",
+        "prompt": "說話者稱讚棋賽的哪一方面？",
+        "answers": [
+          "The organisers handled the change of venue well."
+        ]
+      },
+      {
+        "id": "advanced-native-4686-v2-reply",
+        "type": "mc",
+        "prompt": "Why would you recommend that summer camp to other parents?",
+        "answers": [
+          "It’s professionally run, and the staff keep parents informed.",
+          "My daughter made friends there on her first day.",
+          "The children get to try sports they rarely play at school.",
+          "The hours suit families who work until five."
+        ]
+      },
+      {
+        "id": "advanced-native-4686-v1-scene",
+        "type": "mc",
+        "prompt": "一間社區維修站會為每宗維修發出收據，列明收費，若零件遲到也會主動通知顧客。哪句是有事實支持的評價？",
+        "answers": [
+          "It’s a professionally run repair service."
+        ]
+      },
+      {
+        "id": "advanced-native-4686-v1-contrast",
+        "type": "mc",
+        "prompt": "兩個市集都有漂亮的帳篷和穿制服的職員。要判斷哪個市集管理得更有條理，以下哪項資料最有用？",
+        "answers": [
+          "How quickly the team resolves a double booking for the same stall."
+        ]
+      },
+      {
+        "id": "advanced-native-4686-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「音樂會由學生籌辦，我怕現場會很混亂。」你上次見他們清楚分流觀眾，準時開場。怎樣回應既有根據又能讓他安心？",
+        "answers": [
+          "Last time it was professionally run. They guided us to our seats and started on time."
+        ]
+      },
+      {
+        "id": "advanced-native-4686-v1-final",
+        "type": "open",
+        "prompt": "你參加了由街坊義務籌辦的舊衣收集活動。每袋衣物都有人貼上標籤，收集車也準時到達。用一至兩句英文在社區群組讚賞活動的安排，並舉出具體例子。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0094-697cc65919d98376.mjs"
+  },
+  {
+    "id": "advanced-native-4688",
+    "number": 2857,
+    "sourceNumber": 4688,
+    "titleZh": "依賴一貫的老方法",
+    "titleEn": "rely on the same old formula",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能指出哪套做法一直沿用、情況怎樣改變，以及為何需要補充或調整。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4688",
+    "heading": "rely on the same old formula",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4688-v1-audio",
+        "type": "mc",
+        "prompt": "說話者為甚麼認為要調整做法？",
+        "answers": [
+          "Summer concerts alone may no longer meet the needs of visitors in every season."
+        ]
+      },
+      {
+        "id": "advanced-native-4688-v2-reply",
+        "type": "mc",
+        "prompt": "Why did you change the format of your podcast?",
+        "answers": [
+          "Listeners asked for shorter episodes.",
+          "I wanted to try recording outdoors.",
+          "I didn't want to rely on the same old formula of interviews every week.",
+          "My co-host moved abroad."
+        ]
+      },
+      {
+        "id": "advanced-native-4688-v1-scene",
+        "type": "mc",
+        "prompt": "某餅店以往每逢節日便推出同一款禮盒，銷情一向很好。近兩年顧客卻轉為喜歡自選配搭。店主想提醒團隊要作調整，怎樣說最合適？",
+        "answers": [
+          "We can't rely on the same old formula now that customers want more choice."
+        ]
+      },
+      {
+        "id": "advanced-native-4688-v1-contrast",
+        "type": "mc",
+        "prompt": "哪個情況最不符合一直倚賴慣用模式的描述？",
+        "answers": [
+          "We designed a new event from scratch after asking residents what they needed."
+        ]
+      },
+      {
+        "id": "advanced-native-4688-v1-branch",
+        "type": "mc",
+        "prompt": "同事說：「去年減價促銷很成功，今年照辦就行吧？」你想保留折扣，也想試試送貨服務，怎樣提議才顧及去年的成績？",
+        "answers": [
+          "The discounts worked well, but let's not rely on the same old formula. Could we offer delivery too?"
+        ]
+      },
+      {
+        "id": "advanced-native-4688-v1-final",
+        "type": "open",
+        "prompt": "新情境：你們的讀書會多年來只請作者演講。新會員想多參與討論。用一至兩句英文提出保留演講之餘加入小組討論，說明為何不應只靠老辦法。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0094-697cc65919d98376.mjs"
+  },
+  {
+    "id": "advanced-native-4704",
+    "number": 2858,
+    "sourceNumber": 4704,
+    "titleZh": "某樣東西特別可貴",
+    "titleEn": "something is golden",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用處境解釋某種便利為何格外可貴，並分辨顏色和價值的讀法。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4704",
+    "heading": "something is golden",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4704-v1-audio",
+        "type": "mc",
+        "prompt": "說話者最珍惜的是甚麼？",
+        "answers": [
+          "A short spell of peace after a crowded journey."
+        ]
+      },
+      {
+        "id": "advanced-native-4704-v2-reply",
+        "type": "mc",
+        "prompt": "What did you appreciate most when you were working from home?",
+        "answers": [
+          "I could take the dog out between meetings.",
+          "An hour without interruptions was golden when I had a deadline.",
+          "I liked having lunch with my family.",
+          "I saved a lot of time on travel."
+        ]
+      },
+      {
+        "id": "advanced-native-4704-v1-scene",
+        "type": "mc",
+        "prompt": "你剛帶着兩個孩子轉機，大家都累壞了。候機室有一處安靜角落可以小睡。哪句最能向朋友表達這一點對你們有多可貴？",
+        "answers": [
+          "A quiet place to rest was golden after that long flight."
+        ]
+      },
+      {
+        "id": "advanced-native-4704-v1-contrast",
+        "type": "mc",
+        "prompt": "哪一句裏的 golden 最不符合本課表示特別可貴的意思？",
+        "answers": [
+          "The biscuits were golden around the edges when I took them out."
+        ]
+      },
+      {
+        "id": "advanced-native-4704-v1-branch",
+        "type": "mc",
+        "prompt": "朋友說：「我只是幫你看了十分鐘行李，沒做甚麼呀。」那十分鐘正好讓你趕去辦理登機手續。怎樣自然地表示感謝？",
+        "answers": [
+          "Those ten minutes were golden. I managed to check in just in time, thanks to you."
+        ]
+      },
+      {
+        "id": "advanced-native-4704-v1-final",
+        "type": "open",
+        "prompt": "新情境：你在照顧初生嬰兒，晚上經常睡得不好。姐姐早上來幫忙，讓你多睡了半小時。用一至兩句英文向她道謝，說明這段時間對你有多珍貴。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0095-a47c49e768fd637a.mjs"
+  },
+  {
+    "id": "advanced-native-4710",
+    "number": 2859,
+    "sourceNumber": 4710,
+    "titleZh": "熟悉並融入本地圈子",
+    "titleEn": "plugged into the local scene",
+    "kind": "比喻用法 · Figurative use",
+    "summary": "能用具體交往或活動證明某人熟悉本地圈子，並交代這份聯繫有甚麼用。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4710",
+    "heading": "plugged into the local scene",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4710-v1-audio",
+        "type": "mc",
+        "prompt": "接待員憑甚麼能提早提供消息？",
+        "answers": [
+          "Her connections with musicians kept her informed."
+        ]
+      },
+      {
+        "id": "advanced-native-4710-v2-reply",
+        "type": "mc",
+        "prompt": "How do you find out about small exhibitions in town?",
+        "answers": [
+          "I get a weekly email from the gallery.",
+          "I ask my students what they've seen recently.",
+          "My cousin is plugged into the local art scene and sends me tips.",
+          "I check the library noticeboard every Friday."
+        ]
+      },
+      {
+        "id": "advanced-native-4710-v1-scene",
+        "type": "mc",
+        "prompt": "一位餐廳東主常跟附近的廚師合辦活動，知道哪家小店快開張，也會介紹新來的廚師給同行認識。哪句最能概括這種聯繫？",
+        "answers": [
+          "She's plugged into the local food scene."
+        ]
+      },
+      {
+        "id": "advanced-native-4710-v1-contrast",
+        "type": "mc",
+        "prompt": "以下哪個情況最不適合說一個人熟悉本地劇場圈？",
+        "answers": [
+          "He lives above a theatre but has never been inside and knows nothing about its shows."
+        ]
+      },
+      {
+        "id": "advanced-native-4710-v1-branch",
+        "type": "mc",
+        "prompt": "旅伴問：「有沒有辦法找些遊客指南沒列出的小型爵士樂演出？」你有位朋友常跟本地樂隊合作。怎樣提出可行的建議？",
+        "answers": [
+          "Let's ask Ben. He's plugged into the local jazz scene and might know of a gig."
+        ]
+      },
+      {
+        "id": "advanced-native-4710-v1-final",
+        "type": "open",
+        "prompt": "新情境：一位剛搬來的朋友想找業餘舞蹈演出機會。你的鄰居常幫舞團籌辦活動，知道哪些舞團正在招募。用一至兩句英文向朋友推介這位鄰居，交代原因。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0095-a47c49e768fd637a.mjs"
+  },
+  {
+    "id": "advanced-native-4713",
+    "number": 2860,
+    "sourceNumber": 4713,
+    "titleZh": "很方便地搭上火車或巴士",
+    "titleEn": "jump on a train or bus",
+    "kind": "自然英文 · Natural English",
+    "summary": "能在日常對話中提出方便的乘車方法，交代在哪裏上車和在哪裏下車。",
+    "course": "advanced-native",
+    "slug": "advanced-native-4713",
+    "heading": "jump on a train or bus",
+    "completionTitle": "本課練習已完成！",
+    "questions": [
+      {
+        "id": "advanced-native-4713-v1-audio",
+        "type": "mc",
+        "prompt": "下雨後他們怎樣應變？",
+        "answers": [
+          "They took a bus from a nearby stop."
+        ]
+      },
+      {
+        "id": "advanced-native-4713-v2-reply",
+        "type": "mc",
+        "prompt": "How do you usually get to the seafront from here?",
+        "answers": [
+          "I walk through the park.",
+          "I cycle along the canal.",
+          "I share a taxi with a neighbour.",
+          "I just jump on the tram at the corner."
+        ]
+      },
+      {
+        "id": "advanced-native-4713-v1-scene",
+        "type": "mc",
+        "prompt": "朋友臨時約你到市中心吃午飯。車站就在樓下，你打算搭下一班火車過去。哪句最自然？",
+        "answers": [
+          "I'll jump on the next train and meet you there."
+        ]
+      },
+      {
+        "id": "advanced-native-4713-v1-contrast",
+        "type": "mc",
+        "prompt": "哪項最不符合本課所說的輕鬆搭車，而是指真的跳起來？",
+        "answers": [
+          "The children jumped on the sofa until the cushions fell off."
+        ]
+      },
+      {
+        "id": "advanced-native-4713-v1-branch",
+        "type": "mc",
+        "prompt": "遊客問：「你剛說要跳上巴士，是要跑過去嗎？」巴士班次頻密。怎樣解釋最合適？",
+        "answers": [
+          "No rush. I just meant we can jump on the next bus. They run every few minutes."
+        ]
+      },
+      {
+        "id": "advanced-native-4713-v1-final",
+        "type": "open",
+        "prompt": "新情境：朋友由酒店出發去博物館。酒店門外有巴士站，搭六號巴士坐三個站就到。用一至兩句英文輕鬆地告訴他怎樣去。",
+        "answers": []
+      }
+    ],
+    "advancedLazy": true,
+    "contentShard": "./advanced-content/0095-a47c49e768fd637a.mjs"
   }
 ];

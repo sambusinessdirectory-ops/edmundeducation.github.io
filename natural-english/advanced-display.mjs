@@ -1,5 +1,5 @@
-import {esc} from './catalogue.mjs?v=20261024-books10-16-730';
-import importedTargetPatterns from './advanced-targets.generated.mjs?v=20261024-books10-16-730';
+import {esc} from './catalogue.mjs?v=20261229-native-07c9e8138c';
+import importedTargetPatterns from './advanced-targets.generated.mjs?v=20261229-native-07c9e8138c';
 
 // Reviewed surface forms. New lessons must add their forms before publication.
 export const targetPatterns={

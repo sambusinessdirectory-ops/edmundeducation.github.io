@@ -1,5 +1,5 @@
 import { createEditionLoader } from './proverb-editions.mjs?v=20261229-3';
-import { PROVERB_EDITIONS, PROVERB_SEARCH } from './proverb-edition-index.mjs?v=20261229-5';
+import { PROVERB_EDITIONS, PROVERB_SEARCH } from './proverb-edition-index.mjs?v=20261229-7';
 import { PROVERB_COMPASS } from './proverb-compass-data.mjs?v=20261028-nextnine1';
 import { mountProverbCompass, scrollToProverbQuestion } from './proverb-compass-view.mjs?v=20261229-1';
 import { stagesFor, shuffled as compassShuffle } from './proverb-curation-core.mjs?v=20261229-1';

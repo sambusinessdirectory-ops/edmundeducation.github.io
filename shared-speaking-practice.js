@@ -121,13 +121,22 @@
       const clip = button.dataset.edmundVoiceKind === "prompt"
         ? window.EDMUND_IDIOM_CLIPS?.[button.closest(".question-card")?.dataset.edmundRecordId]
         : null;
-      let url = clip?.text === normalized ? clip.src : state.audioUrls.get(normalized);
+      const localVoice = window.EdmundLessonAudio?.(button, normalized);
+      const cacheKey = localVoice?.key || normalized;
+      let url = clip?.text === normalized ? clip.src : state.audioUrls.get(cacheKey);
       if (!url) {
         const controller = new AbortController();
         const timeoutId = window.setTimeout(() => controller.abort(), VOICE_REQUEST_TIMEOUT_MS);
         let response;
         try {
-          response = await apiFetch("/v1/learning-voice", {
+          if (localVoice) {
+            try {
+              response = await localVoice.read(controller.signal);
+            } catch (err) {
+              console.warn("Lesson recording unavailable, retrying with learning voice", err);
+            }
+          }
+          if (!response) response = await apiFetch("/v1/learning-voice", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ text: normalized }),
@@ -139,7 +148,13 @@
         const blob = await response.blob();
         if (!blob.size || !/^audio\//i.test(blob.type)) throw new Error("語音檔案無效。");
         url = URL.createObjectURL(blob);
-        state.audioUrls.set(normalized, url);
+        state.audioUrls.set(cacheKey, url);
+        // A long revision session can visit thousands of different recordings.
+        if (state.audioUrls.size > 120) {
+          const oldest = state.audioUrls.keys().next().value;
+          URL.revokeObjectURL(state.audioUrls.get(oldest));
+          state.audioUrls.delete(oldest);
+        }
       }
       const audio = new Audio(url);
       state.audio = audio;
@@ -482,7 +497,8 @@
     const voice = event.target.closest("[data-edmund-voice-kind]");
     if (voice) {
       const card = voice.closest(".question-card");
-      const text = voice.dataset.edmundVoiceKind === "answer" ? card?.dataset.edmundAnswerText : card?.dataset.edmundPromptText;
+      const text = voice.dataset.edmundVoiceKind === "example" ? voice.textContent
+        : voice.dataset.edmundVoiceKind === "answer" ? card?.dataset.edmundAnswerText : card?.dataset.edmundPromptText;
       playVoice(voice, text);
       return;
     }

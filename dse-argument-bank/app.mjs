@@ -96,7 +96,7 @@ let searchRun = 0;
 let searchStatus = '';
 
 async function loadLibrary() {
-  const cards = await bankJSON('editions/library.json?v=editions-44ff8528fafe');
+  const cards = await bankJSON('editions/library.json?v=editions-ed10a9ace351');
   if (!cards.length || new Set(cards.map(row => row.id)).size !== cards.length) {
     throw new Error('教材目錄未能載入，請重試。');
   }

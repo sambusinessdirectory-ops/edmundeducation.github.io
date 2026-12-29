@@ -1,4 +1,4 @@
-import importedIndex from './advanced-imported.generated.mjs?v=20261024-books10-16-730';
+import importedIndex from './advanced-imported.generated.mjs?v=20261229-native-07c9e8138c';
 
 // Keep full lesson payloads out of the shared catalogue. Successful shards are
 // cached; failed fetches can be retried without retaining a rejected promise.
