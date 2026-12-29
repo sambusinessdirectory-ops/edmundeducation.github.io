@@ -25,7 +25,13 @@ const emblems=Object.freeze({
  'proverb-45':'◔','proverb-46':'?','proverb-47':'↝','proverb-48':'≋',
  'proverb-49':'☾','proverb-50':'↻','proverb-51':'☍','proverb-52':'✝',
  'proverb-53':'◑','proverb-54':'♡','proverb-55':'♦','proverb-56':'◓',
- 'proverb-57':'✦','proverb-58':'☾'
+ 'proverb-57':'✦','proverb-58':'☾','proverb-59':'卵','proverb-60':'↘',
+ 'proverb-61':'猴','proverb-62':'犬','proverb-63':'↑','proverb-64':'△',
+ 'proverb-65':'羊','proverb-66':'♨','proverb-67':'☁','proverb-68':'☼',
+ 'proverb-69':'⇄','proverb-70':'犬','proverb-71':'犬','proverb-72':'◎',
+ 'proverb-73':'鏡','proverb-74':'木','proverb-75':'♡','proverb-76':'❀',
+ 'proverb-77':'匙','proverb-78':'果','proverb-79':'猿','proverb-80':'◇',
+ 'proverb-81':'✧','proverb-82':'書','proverb-83':'燭','proverb-84':'衣'
 });
 export function illustration(lesson,symbol=emblems[lesson.id]) {
  assert(symbol&&[...symbol].length===1);
