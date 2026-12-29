@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import vm from 'node:vm';
 import { createLessonLibrary } from '../lesson-library.mjs';
+import { appendAuthoredLessons, PUBLISHED_THROUGH } from './build-sentence-structure-expansion.mjs';
 
 const root = new URL('../', import.meta.url);
 const require = createRequire(new URL('./email-qa/package.json', import.meta.url));
@@ -43,7 +44,8 @@ const library = createLessonLibrary(new URL('manifest.json', directory), { fetch
 assert.equal(requests.length, 0, 'Constructing the login app must not download course content');
 await Promise.all([library.catalog(), library.catalog()]);
 assert.equal(requests.length, 1, 'Share a single in-flight directory request');
-assert.equal(library.content.lessons.length, 345);
+assert.equal(library.content.lessons.length, PUBLISHED_THROUGH);
+assert.equal(library.content.lessons[489].id, 'ss490');
 assert.ok(library.content.lessons.every(l => l.questions.length === 50 && !l.questions[0].answer));
 const first = library.content.lessons[0];
 await Promise.all([library.lesson(first.id), library.lesson(first.id)]);
@@ -56,7 +58,7 @@ assert.equal(requests.length, 2, 'Reopening a lesson reuses it');
 failLesson = true;
 await assert.rejects(library.lesson('ss2'));
 assert.equal(library.loaded('ss2'), false);
-assert.equal(library.content.lessons.length, 345, 'An unavailable lesson must not lose the directory or other lessons');
+assert.equal(library.content.lessons.length, PUBLISHED_THROUGH, 'An unavailable lesson must not lose the directory or other lessons');
 failLesson = false;
 await library.lesson('ss2');
 assert.equal(library.loaded('ss2'), true, 'Failed requests must be retryable');
@@ -64,6 +66,7 @@ assert.equal(requests.some(name => name.startsWith('search.')), false, 'Search i
 const search = await library.search();
 assert.ok(search.some(entry => entry.questionId === first.questions[0].id && entry.texts.includes(first.questions[0].answer)));
 assert.ok(search.some(entry => entry.lessonId === 'ss345' && entry.page === 3));
+assert.ok(search.some(entry => entry.lessonId === 'ss490' && entry.page === 3));
 
 // Verify every split lesson against the canonical source: IDs, translations,
 // marking answers, illustrations and all existing lesson fields are unchanged.
@@ -71,10 +74,14 @@ const sandbox = { window: {} };
 vm.createContext(sandbox);
 vm.runInContext(await read('sentence-structure-lessons-5-345.js'), sandbox);
 vm.runInContext(await read('sentence-structure-data.js'), sandbox);
+const sourceLessons = sandbox.window.EDMUND_SENTENCE_STRUCTURE_DATA.lessons;
+assert.equal(sourceLessons.length, 345, 'The historical bundle must remain complete');
+await appendAuthoredLessons(sourceLessons);
 const manifest = JSON.parse(await readFile(new URL('manifest.json', directory), 'utf8'));
+assert.equal(manifest.lessons.length, sourceLessons.length);
 for (const [i, meta] of manifest.lessons.entries()) {
   const lesson = JSON.parse(await readFile(new URL(meta.detail, directory), 'utf8'));
-  assert.equal(JSON.stringify(lesson), JSON.stringify(sandbox.window.EDMUND_SENTENCE_STRUCTURE_DATA.lessons[i]));
+  assert.equal(JSON.stringify(lesson), JSON.stringify(sourceLessons[i]));
 }
 
 const html = await read('sentence-structure.html');
@@ -83,4 +90,5 @@ assert.doesNotMatch(await read('sentence-structure.css'), /url\([^)]*\.ttf/);
 const music = await read('background-music-player.mjs');
 assert.match(music, /audio\.preload="none"/);
 assert.doesNotMatch(await read('service-worker.js'), /\.mp3|background-music-catalog/);
-console.log('Portal loading: idle UI settles; per-lesson downloads, retries, search and all 17,250 questions verified; music is not precached.');
+const totalQuestions = sourceLessons.reduce((sum, lesson) => sum + lesson.questions.length, 0);
+console.log(`Portal loading checks passed for idle UI, downloads, retries, search, and ${totalQuestions.toLocaleString('en-US')} questions. Music is not precached.`);
