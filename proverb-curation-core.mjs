@@ -1,11 +1,67 @@
 export const stages = [[1,'一眼懂','Meaning at a glance'],[2,'找線索','Spot the clue'],[3,'選語氣','Choose the tone'],[5,'用諺語回應','Say it naturally'],[6,'避開誤用','Know the boundary'],[7,'出手檢查','Ready to use'],[8,'60 題練習','Practice']];
+export function stagesFor(lesson) {
+  return stages.map(stage => stage[0] === 8 ? [8, lesson.items.length+' 題練習', stage[2]] : stage);
+}
 export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// Stable Fisher–Yates shuffle uses IDs alone, never correctness or answer length.
-export function shuffled(options, id) {
+// Keep the original permutations for all previously published items and guides.
+function permutation(size, id) {
  let seed=2166136261; for(const c of id) seed=Math.imul(seed^c.charCodeAt(0),16777619)>>>0;
- const out=options.map((option,index)=>({...option,sourceIndex:index}));
+ const out=Array.from({length:size},(_,index)=>index);
  for(let i=out.length-1;i>0;i--){seed=(seed+0x6D2B79F5)>>>0;let t=seed;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);const j=Math.floor(((t^(t>>>14))>>>0)/4294967296*(i+1));[out[i],out[j]]=[out[j],out[i]];}
  return out;
+}
+const plans = new Map();
+function arrangements(values) {
+  return values.length ? values.flatMap(n => arrangements(values.filter(x=>x!==n)).map(tail=>[n,...tail])) : [[]];
+}
+const candidates=arrangements([0,1,2,3]);
+// Distribute each source slot across visible letters. No access to answer data.
+// Deal new rows in a stable scrambled order so adjacent cards have no fixed cycle.
+function plan(lesson,keep) {
+  if (plans.has(lesson)) return plans.get(lesson);
+  const counts=Array.from({length:4},()=>[0,0,0,0]), slots=[];
+  function place(index, order) {
+    slots[index]=order;
+    order.forEach((src,col)=>counts[src][col]++);
+  }
+  for(let i=0;i<keep;i++) place(i,permutation(4,lesson+'-q'+String(i+1).padStart(2,'0')));
+  for(const n of permutation(30-keep,lesson+'-sequence')) {
+    let best, minimum=Infinity;
+    for(const k of permutation(candidates.length,lesson+'-card-'+n)) {
+      const order=candidates[k];
+      const cost=order.reduce((sum,src,col)=>sum+counts[src][col],0);
+      if(cost<minimum){minimum=cost;best=order;}
+    }
+    place(keep+n,best);
+  }
+  // Move entire unpublished permutations to break long runs of the same
+  // source slot in one column. The four column totals remain unchanged.
+  function firstRun(){
+    for(let i=Math.max(keep,3);i<slots.length;i++){
+      if(slots[i].some((v,p)=>slots[i-1][p]===v&&slots[i-2][p]===v&&slots[i-3][p]===v))return i;
+    }
+    return slots.length;
+  }
+  for(let i=firstRun();i<slots.length;i=firstRun()){
+    let moved=false;
+    for(const offset of permutation(slots.length-keep,lesson+'-run-'+i)){
+      const j=keep+offset;
+      [slots[i],slots[j]]=[slots[j],slots[i]];
+      if(firstRun()>i){moved=true;break;}
+      [slots[i],slots[j]]=[slots[j],slots[i]];
+    }
+    if(!moved)break;
+  }
+  plans.set(lesson,slots);
+  return slots;
+}
+export function shuffled(options,id) {
+  const match=/^(proverb-(\d{2,4}))-q(\d{2})$/.exec(id);
+  const index=Number(match?.[3])-1, lesson=Number(match?.[2]);
+  const order=match && options.length===4 && lesson>3 && index>=0 && index<30
+    ?plan(match[1],lesson<=12?12:0)[index]
+    :permutation(options.length,id);
+  return order.map(sourceIndex=>({...options[sourceIndex],sourceIndex}));
 }
 export function evaluate(options,index){
  const choice=options[index];if(!choice)return null;

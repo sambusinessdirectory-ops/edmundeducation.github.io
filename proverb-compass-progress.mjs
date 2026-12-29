@@ -1,7 +1,23 @@
-import {shuffled} from './proverb-curation-core.mjs?v=20261028-1';
+import {shuffled} from './proverb-curation-core.mjs?v=20261229-1';
 export const COMPASS_VERSION='2026-10-28.1';
 const scoredCount=lesson=>lesson.scoredCount??50;
-const memoryCache=new Map(), writeQueues=new Map(), hydratedOwners=new Set();
+// Storage follows the edition of each individual lesson. Publishing a new
+// lesson must never invalidate a different lesson's offline work.
+const editions=new Map();
+export function registerCompassEditions(catalog){
+ for(const lesson of Object.values(catalog)){
+  if(lesson.id && lesson.version)editions.set(lesson.id,lesson.version);
+ }
+}
+export function compassVersionFor(id){return editions.get(id)||COMPASS_VERSION;}
+export function compatibleCompassAttempt(lesson,attempt){
+ if(lesson?.id!==attempt?.lessonId||!lesson?.id)return false;
+ if(attempt.totalCount!==scoredCount(lesson))return false;
+ // Legacy free-response credit on the original edition is still recoverable.
+ if(lesson.version===COMPASS_VERSION)return attempt.lessonVersion==='1'||!attempt.lessonVersion;
+ return attempt.lessonVersion===lesson.version;
+}
+const memoryCache=new Map(), writeQueues=new Map(), hydratedKeys=new Set();
 let databasePromise;
 function compassDatabase(){
  if(!globalThis.indexedDB)return Promise.reject(new Error('IndexedDB unavailable'));
@@ -35,21 +51,22 @@ function storeInDatabase(key,value,onFailure){
 }
 export async function flushCompassFallbackWrites(){await Promise.allSettled([...writeQueues.values()]);}
 export async function hydrateCompassFallback(owner,lessonIds){
- if(!owner||hydratedOwners.has(owner)||!globalThis.indexedDB)return;
+ if(!owner||!globalThis.indexedDB)return;
+ const keys=lessonIds.map(id=>compassStorageKey(owner,id)).filter(key=>!hydratedKeys.has(key));
+ if(!keys.length)return;
  try{
   const db=await compassDatabase();
-  const keys=lessonIds.map(id=>compassStorageKey(owner,id));
+  const transaction=db.transaction('progress','readonly');
   const rows=await Promise.all(keys.map(key=>new Promise((resolve,reject)=>{
-   const transaction=db.transaction('progress','readonly');
    const request=transaction.objectStore('progress').get(key);
    request.onsuccess=()=>resolve(request.result);
    request.onerror=()=>reject(request.error||new Error('IndexedDB read failed'));
   })));
   for(let i=0;i<keys.length;i++)if(typeof rows[i]==='string'&&(!memoryCache.has(keys[i])||laterThan(rows[i],memoryCache.get(keys[i]))))memoryCache.set(keys[i],rows[i]);
-  hydratedOwners.add(owner);
+  keys.forEach(key=>hydratedKeys.add(key));
  }catch(error){console.warn('Proverb device progress fallback unavailable',error);}
 }
-export function compassStorageKey(owner,lessonId){return `edmund-proverb-compass:${COMPASS_VERSION}:${encodeURIComponent(owner)}:${lessonId}`;}
+export function compassStorageKey(owner,lessonId){return `edmund-proverb-compass:${compassVersionFor(lessonId)}:${encodeURIComponent(owner)}:${lessonId}`;}
 export function readCompassCache(storage,owner,lessonId){
  const empty={selections:{},bookmarks:{},pending:{},exercise:null};if(!owner)return empty;
  const key=compassStorageKey(owner,lessonId);let stored='';
@@ -67,19 +84,19 @@ export function writeCompassCache(storage,owner,lessonId,cache,onFallbackFailure
  return localSaved||Boolean(globalThis.indexedDB);
 }
 export function hydrateCompassSelections(lesson,exercise,cache){
- const selections={...cache.selections};for(const q of lesson.items.slice(0,scoredCount(lesson))){const saved=exercise?.questionState?.[q.id];if(saved?.curationVersion!==COMPASS_VERSION)continue;const opts=shuffled(q.options,q.id);const index=opts.findIndex(o=>o.text===saved.lastAnswer);if(index>=0&&(saved.status!=='correct'||opts[index].correct))selections[q.id]=index;}
+ const selections={...cache.selections};for(const q of lesson.items.slice(0,scoredCount(lesson))){const saved=exercise?.questionState?.[q.id];if(saved?.curationVersion!==(lesson.version||COMPASS_VERSION))continue;const opts=shuffled(q.options,q.id);const index=opts.findIndex(o=>o.text===saved.lastAnswer);if(index>=0&&(saved.status!=='correct'||opts[index].correct))selections[q.id]=index;}
  return selections;
 }
 export function applyCompassAnswer(exercise,question,option){
  if(!exercise||question.number>50)return false;
  const wasCorrect=exercise.correctIds.includes(question.id);
  // A failed new-version try must never erase an earned legacy score.
- if(option.correct||!wasCorrect)exercise.questionState[question.id]={status:option.correct?'correct':'wrong',lastAnswer:option.text,reveal:option.correct,curationVersion:COMPASS_VERSION};
+ if(option.correct||!wasCorrect)exercise.questionState[question.id]={status:option.correct?'correct':'wrong',lastAnswer:option.text,reveal:option.correct,curationVersion:compassVersionFor(exercise.lessonId)};
  if(option.correct&&!wasCorrect)exercise.correctIds.push(question.id);
  exercise.awaitingNextRound=false;exercise.correctionMode=false;exercise.correctionIds=[];exercise.collapsedCorrectIds=[];
  return true;
 }
-export function reviewedOriginalCount(lesson,exercise){return lesson.items.slice(0,scoredCount(lesson)).filter(q=>{const s=exercise?.questionState?.[q.id];return s?.status==='correct'&&s.curationVersion===COMPASS_VERSION&&s.lastAnswer===q.options.find(o=>o.correct).text;}).length;}
+export function reviewedOriginalCount(lesson,exercise){return lesson.items.slice(0,scoredCount(lesson)).filter(q=>{const s=exercise?.questionState?.[q.id];return s?.status==='correct'&&s.curationVersion===(lesson.version||COMPASS_VERSION)&&s.lastAnswer===q.options.find(o=>o.correct).text;}).length;}
 export function replayPending(lesson,exercise,cache){
  for(const [id,p]of Object.entries(cache.pending)){const q=lesson.items.slice(0,scoredCount(lesson)).find(q=>q.id===id),option=q&&shuffled(q.options,id)[p.index];if(option)applyCompassAnswer(exercise,q,option);}
  return exercise;

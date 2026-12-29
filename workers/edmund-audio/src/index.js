@@ -1,3 +1,4 @@
+import proverbPackIndex from "./proverb-pack-index.json" with { type: "json" };
 import dseWritingPartBKokoroPackIndex from "./flashcard-pack-index-dse-writing-part-b-kokoro.json" with { type: "json" };
 import dseWritingPartBPackIndex from "./flashcard-pack-index-dse-writing-part-b.json" with { type: "json" };
 import flashcardPackIndex from "./flashcard-pack-index.json" with { type: "json" };
@@ -34,7 +35,8 @@ const FLASHCARD_PACK_INDEXES = [
   flashcardPassage2PackIndex,
   flashcardReadingExpansionPackIndex,
   flashcardExpansionPackIndex,
-  synonymPackIndex
+  synonymPackIndex,
+  proverbPackIndex
 ];
 
 function responseHeaders() {
@@ -397,7 +399,7 @@ export default {
       return listeningCatalogue(request, env);
     }
     if (url.pathname === "/" || url.pathname === "/health") {
-      return new Response(JSON.stringify({ ok: true, service: "Edmund Neural Audio", products: ["dse-argument-bank", "dse-writing-part-b", "part1", "part3", "exam", "flashcards", "polysemy-lab", "synonyms", "ielts-listening", "reading-comprehension", "dse-listening"] }), {
+      return new Response(JSON.stringify({ ok: true, service: "Edmund Neural Audio", products: [...(proverbPackIndex.meta?.r2UploadComplete ? ["proverb-system"] : []), "dse-argument-bank", "dse-writing-part-b", "part1", "part3", "exam", "flashcards", "polysemy-lab", "synonyms", "ielts-listening", "reading-comprehension", "dse-listening"] }), {
         headers: {
           "Cache-Control": "no-store",
           "Content-Type": "application/json; charset=utf-8",
