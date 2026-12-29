@@ -80,7 +80,7 @@ function paper(c){
  const {article:a,q,instructions}=c;
  const options=q.options?.map(v=>typeof v==='string'?e(v):'<div><b>'+e(v.value)+'</b>　'+e(v.label)+translation(v.translation)+'</div>').join('　')||'';
  return `<div class="ir-sheet">
-  ${a.instructions?.[q.group]!==instructions?`<p>${e(a.instructions?.[q.group])}</p>`:''}
+  ${a.instructions?.[q.group]&&!instructions.includes(a.instructions[q.group])?`<p>${e(a.instructions?.[q.group])}</p>`:''}
   <div class="ir-instructions" data-in lang="en">${e(instructions)}</div>
   ${a.questionPages?.length?`<details><summary>原題頁面 · 圖表及完整排版</summary>${a.questionPages.map((src,i)=>`<img loading="lazy" src="${e(src)}" alt="原題第 ${i+1} 頁">`).join('')}</details>`:''}
 

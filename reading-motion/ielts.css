@@ -1,6 +1,7 @@
 .reader.ielts main .stage{min-height:100cqh;gap:clamp(12px,2.7cqh,30px);padding-block:clamp(14px,3cqh,36px)}
 .ielts .stage>*{min-width:0}
 .ielts .hint{flex-wrap:wrap;gap:8px;font-size:clamp(16px,1.55cqw,22px)}
+.ielts[data-route=paper] footer{display:grid}
 .ielts nav{grid-template-columns:repeat(5,minmax(0,1fr))}
 .ielts header,.ielts footer,.ielts nav{min-width:0}
 .ielts .choices span{min-width:0}
@@ -34,7 +35,7 @@
 .ir-thread{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:baseline;padding:12px;border-bottom:1px solid #b8d7c8}
 .ir-hit{font-size:clamp(19px,2cqw,28px);line-height:1.6}
 .ir-hit+.ir-hit{margin-left:12px}
-.ir-sheet{width:min(930px,100%);font-size:clamp(17px,1.6cqw,22px);line-height:1.75;white-space:pre-line}
+.ir-sheet{width:min(930px,100%);font-size:clamp(17px,1.6cqw,22px);line-height:1.75;white-space:normal}
 .ir-sheet h3{font:700 clamp(24px,2.5cqw,36px)/1.4 var(--serif);margin:.4em 0}
 .ir-sheet .zh,.ir-clue .zh{margin:.65em 0;font-size:clamp(16px,1.52cqw,21px)}
 .ir-prose{font-size:clamp(20px,2.1cqw,29px);line-height:1.63}
@@ -102,3 +103,6 @@
  .ir-process .ir-flow{display:none}
  .ir-process span{font-size:13px}
 }
+.ir-sheet .ir-line,.ir-sheet .ir-summary,.ir-sheet .zh,.ir-sheet h3{white-space:pre-wrap}
+.ir-sheet hr{border:none;border-top:1px solid var(--rule);margin:24px 0}
+.ielts main .stage .center .ir-instructions:first-child{margin-top:0}
