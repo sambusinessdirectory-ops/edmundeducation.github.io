@@ -61,20 +61,157 @@ function account(name, token, id, role = 'student') {
   }
 }
 
+async function bankJSON(path) {
+  const response = await fetch('dse-argument-bank/' + path);
+  if (!response.ok) throw new Error('教材暫時未能載入。');
+  return response.json();
+}
+
+async function fetchPinnedLesson(card) {
+  if (!/^20(?:1[2-9]|2[3-5])-\d{1,2}\.\d$/.test(card.paper) || !/^[a-f0-9]{64}$/.test(card.sha256) ||
+      card.sha256.slice(0, 16) !== card.revision) throw new Error('教材版本不符。');
+  const url = 'https://edmund-dse-arguments.edmundeducation.workers.dev/v1/' + card.paper + '/' + card.sha256 + '.json';
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 16000);
+    try {
+      const response = await fetch(url, { signal: controller.signal, credentials: 'omit',
+        redirect: 'error', referrerPolicy: 'no-referrer', cache: attempt ? 'reload' : 'default' });
+      if (!response.ok || !response.headers.get('content-type')?.startsWith('application/json')) throw new Error('教材未能載入。');
+      const buffer = await response.arrayBuffer();
+      const bytes = new Uint8Array(await crypto.subtle.digest('SHA-256', buffer));
+      const actual = Array.from(bytes, v => v.toString(16).padStart(2, '0')).join('');
+      if (actual !== card.sha256) throw new Error('教材版本不符。');
+      return JSON.parse(new TextDecoder().decode(buffer));
+    } catch (error) {
+      if (attempt) throw error;
+    } finally { clearTimeout(timer); }
+  }
+}
+
+const pendingLessons = new WeakMap();
+const indexedLessons = new WeakSet();
+let searchTimer;
+let searchRun = 0;
+let searchStatus = '';
+
+async function loadLibrary() {
+  const cards = await bankJSON('editions/library.json?v=editions-f046353aada5');
+  if (!cards.length || new Set(cards.map(row => row.id)).size !== cards.length) {
+    throw new Error('教材目錄未能載入，請重試。');
+  }
+  return cards;
+}
+
+// Share a download between an active search and a student choosing that lesson.
+// Keep the search text, but allow the parsed lesson to be freed after use.
+function loadLesson(card) {
+  if (!pendingLessons.has(card)) {
+    const raw = card.sha256 ? fetchPinnedLesson(card) : bankJSON(card.file + '?v=' + card.revision);
+    const request = raw.then(lesson => {
+      if (card.id !== lesson.id) throw new Error('教材編號不符，請重新載入。');
+      return lesson;
+    }).finally(() => pendingLessons.delete(card));
+    pendingLessons.set(card, request);
+  }
+  return pendingLessons.get(card);
+}
+function queueFullSearch() {
+  clearTimeout(searchTimer);
+  const run = ++searchRun;
+  const cards = state.modules;
+  const todo = cards.map((card, i) => i).filter(i => !indexedLessons.has(cards[i]));
+  searchStatus = '';
+  if (!state.searchQuery.trim() || !todo.length) return;
+  searchStatus = '正在搜尋其餘教材…';
+  searchTimer = setTimeout(async () => {
+    // Index the selected year first. A new request stops the previous queue.
+    const active = () => run === searchRun && state.modules === cards && !!$('#global-search');
+    const local = i => moduleYear(cards[i]) === state.selectedYear ? 0 : 1;
+    todo.sort((a,b) => local(a)-local(b));
+    let failed = 0;
+    while (active() && todo.length) {
+      await Promise.all(todo.splice(0, 4).map(async i => {
+        try {
+          const lesson = await loadLesson(cards[i]);
+          if (state.modules === cards) indexLesson(i, lesson);
+        } catch { failed++; }
+      }));
+      if (!active()) return;
+      searchStatus = todo.length ? '正在搜尋其餘教材…' : failed ? '部分教材暫時無法搜尋，請稍後再試。' : '';
+      // Do not move a result under the pointer while the student is choosing it.
+      renderSearchResults();
+    }
+  }, 300);
+}
+
+// Only the small subset used for study notes. All text is escaped before formatting.
+function guideLine(line) {
+  return esc(line).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+}
+function guideCopy(text) {
+  const parts = String(text || '').trim().split(/\n\s*\n/);
+  return parts.filter(Boolean).map(block => {
+    const lines = block.split('\n');
+    if (lines[0].startsWith('|') && lines[1]?.match(/^\|\s*[-:]+/)) {
+      const row = (s, cell) => '<tr>' + s.trim().slice(1,-1).split('|').map(v => '<'+cell+'>'+guideLine(v.trim())+'</'+cell+'>').join('') + '</tr>';
+      return '<div class="guide-table"><table><thead>'+row(lines[0],'th')+'</thead><tbody>'+lines.slice(2).map(s=>row(s,'td')).join('')+'</tbody></table></div>';
+    }
+    if (lines.every(s=>s.startsWith('- '))) return '<ul>'+lines.map(s=>'<li>'+guideLine(s.slice(2))+'</li>').join('')+'</ul>';
+    if (/^#{2,3} /.test(block)) return '<h3>'+guideLine(block.replace(/^#{2,3} /,''))+'</h3>';
+    if (block.startsWith('> ')) return '<blockquote>'+guideLine(block.slice(2))+'</blockquote>';
+    return '<p>'+lines.map(guideLine).join('<br>')+'</p>';
+  }).join('');
+}
+function editionGuide() {
+  const m = state.data;
+  if (!m.paperKey) return '';
+  const panel = (label,content) => '<details><summary>'+esc(label)+'</summary>'+content+'</details>';
+  const context = m.context.map(row=>'<p><strong>'+esc(row.place)+'</strong>　'+esc(row.point)+'</p>').join('');
+  return '<div class="edition-guide">'+panel('試題情境與背景',guideCopy(m.intro)+context)+
+    panel('小組討論示例',guideCopy(m.plan))+panel('來源及限制',guideCopy(m.sources))+'</div>';
+}
+function practiceHint(section) {
+  return section.hint ? '<p class="edition-hint">'+esc(section.hint)+'</p>' : '';
+}
+function spokenArgument(item) {
+  const type = item.id.startsWith('B') ? 'response' : 'group';
+  const extra = item.ask ? '<p class="interview-question"><strong>訪問時可問</strong><br>'+esc(item.ask)+'</p>' : '';
+  return englishDemo(item.englishDemo, type, item.id, item.bridgeWordCount) + extra;
+}
+function speakEdition(text, button) {
+  if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
+    toast('此裝置未能朗讀英文，請使用支援語音合成的瀏覽器。', true); return;
+  }
+  window.speechSynthesis.cancel();
+  app.querySelectorAll('.mini-audio.is-playing').forEach(b=>b.classList.remove('is-playing'));
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'en-GB';
+  utterance.rate = 0.94;
+  const finish = () => button.classList.remove('is-playing');
+  utterance.onend = finish;
+  utterance.onerror = event => {
+    finish();
+    if (!['canceled','interrupted'].includes(event.error)) toast('請檢查裝置是否已安裝英語朗讀語音。', true);
+  };
+  button.classList.add('is-playing');
+  window.speechSynthesis.speak(utterance);
+}
+
 async function start() {
   app.innerHTML = '<div class="loading" role="status"><span></span>正在整理 DSE 論點…</div>';
   try {
-    const catalogue = await fetch('dse-argument-bank/import-manifest.json?v=20261021-speaking1');
-    if (!catalogue.ok) throw new Error('新增教材目錄暫時未能載入。');
-    const newFiles = (await catalogue.json()).map(item => item.file);
-    const responses = await Promise.all(['data.json', 'driving-data.json', 'self-care-data.json', 'mario-data.json', 'subtitles-data.json', ...newFiles].map(file => fetch(`dse-argument-bank/${file}?v=20261021-speaking1`)));
-    if (responses.some(response => !response.ok)) throw new Error('教材暫時未能載入。');
-    state.modules = await Promise.all(responses.map(response => response.json()));
+    state.modules = await loadLibrary();
     buildSearchIndex();
-    state.moduleIndex = 0;
-    state.data = state.modules[0];
+    const paper = new URLSearchParams(location.search).get('paper');
+    const selected = paper ? state.modules.findIndex(m => m.paper === paper) : -1;
+    state.moduleIndex = selected >= 0 ? selected : 0;
+    state.data = await loadLesson(state.modules[state.moduleIndex]);
+    indexLesson(state.moduleIndex, state.data);
     state.progress = await rpc('dse_argument_state', { p_student_token: state.token, p_module_id: state.data.id }) || {};
-    state.view = 'home';
+    state.view = selected >= 0 ? 'module' : 'home';
+    if (selected >= 0) state.selectedYear = moduleYear(state.modules[selected]);
     render();
   } catch (error) {
     app.innerHTML = `<div class="error-card" role="alert">${esc(error.message)} <button type="button" data-retry>重試</button></div>`;
@@ -82,11 +219,15 @@ async function start() {
 }
 
 async function selectModule(index, destination = null) {
-  const module = state.modules[index];
-  if (!module) return;
+  const card = state.modules[index];
+  if (!card) return;
   app.innerHTML = '<div class="loading" role="status"><span></span>正在載入模組…</div>';
   try {
+    const module = state.data?.id === card.id ? state.data : await loadLesson(card);
+    if (state.modules[index] !== card) return;
+    indexLesson(index, module);
     const progress = await rpc('dse_argument_state', { p_student_token: state.token, p_module_id: module.id }) || {};
+    if (state.modules[index] !== card) return;
     state.moduleIndex = index;
     state.data = module;
     state.progress = progress;
@@ -201,6 +342,11 @@ function syncItem(id) {
 
 function voiceFor(type) { return type === 'response' ? 'bm_fable' : type === 'synonym' ? 'bf_isabella' : 'af_heart'; }
 async function playAudio(text, voice, button) {
+  if (state.data?.paperKey) {
+    if (state.audio) state.audio.pause();
+    speakEdition(text, button);
+    return;
+  }
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${voice}\u0000${text}`));
   const hash = [...new Uint8Array(digest)].map(byte => byte.toString(16).padStart(2,'0')).join('');
   const path = `assets/dse-argument-bank/audio/v1/${hash.slice(0,2)}/${hash}.mp3`;
@@ -259,16 +405,16 @@ async function toggleRecording(button) {
 function audioControls(text, type, label = text, recordType = type) {
   const plain = String(text || '').replace(/\*\*/g, '').trim();
   if (!plain) return '';
-  const play = `<button type="button" class="mini-audio" data-play-text="${esc(plain)}" data-play-voice="${voiceFor(type)}" aria-label="聆聽：${esc(label)}" title="聆聽 Kokoro 發音">${speakerIcon}</button>`;
+  const play = `<button type="button" class="mini-audio" data-play-text="${esc(plain)}" data-play-voice="${voiceFor(type)}" aria-label="聆聽：${esc(label)}" title="${state.data?.paperKey ? '使用裝置英語朗讀' : '聆聽 Kokoro 發音'}">${speakerIcon}</button>`;
   const record = `<button type="button" class="mini-audio mini-record" data-record-type="${esc(recordType)}" data-record-label="${esc(label)}" aria-label="錄下自己朗讀：${esc(label)}" title="錄音並儲存到我的錄音">${micIcon}</button>`;
   return `<span class="audio-actions">${play}${record}</span>`;
 }
 
-function englishDemo(markdown, type = 'group', id = '') {
+function englishDemo(markdown, type = 'group', id = '', wordCount = null) {
   if (!markdown) return '';
   const marked = String(markdown).split(/(\*\*.*?\*\*)/g).map(part => part.startsWith('**') && part.endsWith('**') ? `<strong>${esc(part.slice(2, -2))}</strong>` : esc(part)).join('');
   const preview = String(markdown).replace(/\*\*/g, '').trim().slice(0, 100);
-  return `<div class="english-demo"><span>ENGLISH DEMONSTRATION · 英語示範</span>${audioControls(markdown, type, `English demonstration · ${id}: ${preview}`, 'demonstration')}<p lang="en">${marked}</p></div>`;
+  return `<div class="english-demo"><span>ENGLISH DEMONSTRATION · 英語示範${wordCount ? ' · '+esc(wordCount)+' words' : ''}</span>${audioControls(markdown, type, `English demonstration · ${id}: ${preview}`, 'demonstration')}<p lang="en">${marked}</p></div>`;
 }
 function glossaryRow(term, id) {
   const selected = state.selectedGlossary.has(id);
@@ -278,7 +424,7 @@ function glossaryRow(term, id) {
 
 function argumentCard(argument, picker = false, selected = false) {
   const id = `arg:${argument.id}`;
-  const detail = `<div class="argument-detail" hidden><p>${esc(argument.description)}</p><h4>Glossary · 關鍵詞彙</h4><ul class="glossary">${argument.glossary.map((g, i) => glossaryRow(g, `gloss:${argument.id}:${i}`)).join('')}</ul>${englishDemo(argument.englishDemo, argument.id.startsWith('B') ? 'response' : 'group', argument.id)}</div>`;
+  const detail = `<div class="argument-detail" hidden><p>${esc(argument.description)}</p><h4>Glossary · 關鍵詞彙</h4><ul class="glossary">${argument.glossary.map((g, i) => glossaryRow(g, `gloss:${argument.id}:${i}`)).join('')}</ul>${spokenArgument(argument)}</div>`;
   return `<article class="argument dse-argument ${selected ? 'is-picked' : ''}" id="item-${esc(argument.id)}"><div class="argument-head"><button type="button" data-argument="${esc(argument.id)}" aria-expanded="false"><small>${esc(argument.id)} · ${esc(argument.angle)}</small><strong>${esc(argument.title)}</strong><span class="disclosure" aria-hidden="true">+</span></button>${picker ? `<button type="button" class="pick-toggle ${selected ? 'is-picked' : ''}" data-pick="${esc(argument.id)}" aria-pressed="${selected}">${selected ? '✓ 已選' : '＋ 選取'}</button>` : ''}${tools(id, argument.title)}</div>${detail}</article>`;
 }
 function angleSections(section, picker = false) {
@@ -301,40 +447,54 @@ function moduleYear(module) {
   return year >= 2012 && year <= 2026 ? year : null;
 }
 function moduleDisplayTitle(module) {
+  if (module.paper) return module.paper.split('-')[1] + ' ' + module.heroTitle;
   return String(module.title).replace(/^\s*20\d{2}\s*(?:[·.]\s*)?/, '');
 }
 function normalizeSearch(value) { return String(value ?? '').normalize('NFKC').toLocaleLowerCase(); }
 function buildSearchIndex() {
+  state.searchIndex = [];
+  state.modules.forEach((module, moduleIndex) => {
+    const moduleLabel = moduleDisplayTitle(module);
+    const headings = [module.heroTitle, ...module.prompts];
+    headings.forEach((label,i) => {
+      const sectionId = i <= 3 ? 'A'+i : 'B'+(i-3);
+      state.searchIndex.push({ moduleIndex, label: i ? label : moduleLabel,
+        type: !i ? '模組' : i <= 3 ? '小組討論' : '個人回應',
+        preview: i ? moduleLabel : module.heroTitle, view: !i ? 'module' : i <= 3 ? 'group' : 'response',
+        sectionId: i ? sectionId : undefined,
+        text: normalizeSearch([module.paper, module.title, label].join(' ')) });
+    });
+  });
+}
+function indexLesson(moduleIndex, module) {
+  const card = state.modules[moduleIndex];
+  if (indexedLessons.has(card)) return;
   const records = [];
   const add = (moduleIndex, type, label, preview, view, destination = {}, more = '') => {
     records.push({ moduleIndex, type, label, preview, view, ...destination, text: normalizeSearch([label, preview, more].join(' ')) });
   };
-  state.modules.forEach((module, moduleIndex) => {
-    const moduleLabel = moduleDisplayTitle(module);
-    add(moduleIndex, '模組', moduleLabel, module.heroTitle || '', 'module', {}, module.title);
-    for (const [view, sections] of [['group', module.groups], ['response', module.responses]]) {
-      for (const section of sections) {
-        add(moduleIndex, view === 'group' ? '小組討論' : '個人回應', section.question, moduleLabel, view, { sectionId: section.id }, section.angles.join(' '));
-        for (const argument of section.arguments) {
-          const glossary = argument.glossary.map(term => `${term.english} ${term.chinese}`).join(' ');
-          add(moduleIndex, '論點與詞彙', argument.title, `${section.question} · ${argument.angle}`, view,
-            { sectionId: section.id, argumentId: argument.id }, `${argument.description} ${glossary} ${argument.englishDemo || ''}`);
-        }
-        for (const sample of section.samples || []) {
-          add(moduleIndex, '示範回應', section.question, sample.text, view, { sectionId: section.id }, sample.label);
-        }
+  for (const [view, sections] of [['group', module.groups], ['response', module.responses]]) {
+    for (const section of sections) {
+      for (const argument of section.arguments) {
+        const glossary = argument.glossary.map(term => `${term.english} ${term.chinese}`).join(' ');
+        add(moduleIndex, '論點與詞彙', argument.title, `${section.question} · ${argument.angle}`, view,
+          { sectionId: section.id, argumentId: argument.id }, `${argument.description} ${glossary} ${argument.englishDemo || ''} ${argument.ask || ''}`);
+      }
+      for (const sample of section.samples || []) {
+        add(moduleIndex, '示範回應', section.question, sample.text, view, { sectionId: section.id }, sample.label);
       }
     }
-    for (const structure of module.structures) {
-      add(moduleIndex, '討論句式', structure.english, structure.purpose, 'group',
-        { sectionId: module.groups[0].id, structureNumber: structure.number });
-    }
-    module.synonyms.forEach((entry, synonymIndex) => {
-      add(moduleIndex, '同義詞', entry.keyword, `${entry.chinese} · ${entry.alternatives.join(' · ')}`, 'synonym',
-        { synonymIndex }, entry.category);
-    });
+  }
+  for (const structure of module.structures) {
+    add(moduleIndex, '討論句式', structure.english, structure.purpose, 'group',
+      { sectionId: module.groups[0].id, structureNumber: structure.number });
+  }
+  module.synonyms.forEach((entry, synonymIndex) => {
+    add(moduleIndex, '同義詞', entry.keyword, `${entry.chinese} · ${entry.alternatives.join(' · ')}`, 'synonym',
+      { synonymIndex }, entry.category + ' ' + (entry.note || ''));
   });
-  state.searchIndex = records;
+  state.searchIndex.push(...records);
+  indexedLessons.add(card);
 }
 function renderSearchResults() {
   const browser = $('#year-browser');
@@ -347,38 +507,39 @@ function renderSearchResults() {
   const tokens = query.split(/\s+/).filter(Boolean);
   state.searchMatches = state.searchIndex.filter(record => tokens.every(token => record.text.includes(token)));
   const shown = state.searchMatches.slice(0, state.searchLimit);
-  panel.innerHTML = `<div class="search-results__head"><span class="eyebrow">SEARCH RESULTS</span><strong>${state.searchMatches.length} 項結果</strong></div>${shown.length ? `<div class="search-results__list">${shown.map((record, index) => `<button type="button" class="search-result" data-search-result="${index}"><span class="search-result__meta">${esc(moduleDisplayTitle(state.modules[record.moduleIndex]))} · ${esc(record.type)}</span><strong>${esc(record.label)}</strong><small>${esc(record.preview.slice(0, 132))}</small></button>`).join('')}</div>` : '<p class="search-empty">沒有找到相符內容。請試試其他英文或中文關鍵詞。</p>'}${state.searchMatches.length > shown.length ? `<button class="search-more" type="button" data-search-more>顯示更多結果（尚有 ${state.searchMatches.length - shown.length} 項）</button>` : ''}`;
+  panel.innerHTML = `<div class="search-results__head"><span class="eyebrow">SEARCH RESULTS</span><strong>${state.searchMatches.length} 項結果</strong>${searchStatus ? '<span role="status">'+esc(searchStatus)+'</span>' : ''}</div>${shown.length ? `<div class="search-results__list">${shown.map((record, index) => `<button type="button" class="search-result" data-search-result="${index}"><span class="search-result__meta">${esc(moduleDisplayTitle(state.modules[record.moduleIndex]))} · ${esc(record.type)}</span><strong>${esc(record.label)}</strong><small>${esc(record.preview.slice(0, 132))}</small></button>`).join('')}</div>` : '<p class="search-empty">沒有找到相符內容。請試試其他英文或中文關鍵詞。</p>'}${state.searchMatches.length > shown.length ? `<button class="search-more" type="button" data-search-more>顯示更多結果（尚有 ${state.searchMatches.length - shown.length} 項）</button>` : ''}`;
 }
 function renderHome() {
   const years = Array.from({ length: 15 }, (_, index) => state.yearOrder === 'newest' ? 2026 - index : 2012 + index);
   if (state.modules.some(module => moduleYear(module) === null)) years.push(0);
   const modules = state.modules.map((module, index) => ({ module, index })).filter(({ module }) => (moduleYear(module) || 0) === state.selectedYear);
   app.innerHTML = `<div class="library-shell"><div class="section-head library-head"><div><h1>DSE 論點大全</h1><label class="library-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span class="visually-hidden">搜尋所有模組內容</span><input id="global-search" type="search" value="${esc(state.searchQuery)}" placeholder="搜尋所有模組、論點、詞彙、句式…" autocomplete="off"></label></div><button class="outline-button" type="button" data-bookmarks>☆ 我的書籤</button><button class="outline-button" type="button" data-recordings>我的錄音</button></div><section class="search-results" id="search-results" aria-live="polite" hidden></section><div id="year-browser"><div class="year-toolbar"><div><h2>按年份選擇</h2></div><button class="year-order" type="button" data-year-order aria-label="切換年份排序">${state.yearOrder === 'newest' ? '2026 → 2012' : '2012 → 2026'} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h12l-3-3m3 3-3 3M17 17H5l3-3m-3 3 3 3"/></svg></button></div><nav class="year-filter" aria-label="選擇 DSE 年份">${years.map(year => { const count = state.modules.filter(module => (moduleYear(module) || 0) === year).length; return `<button type="button" data-year="${year}" aria-pressed="${year === state.selectedYear}" class="year-button ${year === state.selectedYear ? 'is-active' : ''}"><strong>${year || '年份未註明'}</strong>${count ? `<small>${count} 個模組</small>` : '<small>—</small>'}</button>`; }).join('')}</nav><section class="year-results" aria-labelledby="selected-year-title"><div class="year-results__head"><div><span class="eyebrow">SELECTED YEAR</span><h2 id="selected-year-title">${state.selectedYear || '年份未註明'}</h2></div><span>${modules.length} 個模組</span></div>${modules.length ? `<div class="module-list">${modules.map(({ module, index }) => `<button class="module-card" type="button" data-module="${index}" aria-label="開啟 ${esc(module.title)}"><strong>${esc(moduleDisplayTitle(module))}</strong><span class="module-card__arrow">${arrow}</span></button>`).join('')}</div>` : '<p class="year-empty">此年份暫未加入練習模組。</p>'}</section></div></div>`;
+  queueFullSearch();
   renderSearchResults();
 }
 function renderModule() {
-  app.innerHTML = `${top()}${hero()}<div class="mode-grid"><button type="button" data-mode="group"><span>01 · PART A</span><strong>Group Discussion</strong></button><button type="button" data-mode="response"><span>02 · PART B</span><strong>Individual Response</strong></button><button type="button" data-mode="synonym"><span>03 · LANGUAGE</span><strong>Synonym</strong></button></div>`;
+  app.innerHTML = `${top()}${hero()}<div class="mode-grid"><button type="button" data-mode="group"><span>01 · PART A</span><strong>Group Discussion</strong></button><button type="button" data-mode="response"><span>02 · PART B</span><strong>Individual Response</strong></button><button type="button" data-mode="synonym"><span>03 · LANGUAGE</span><strong>Synonym</strong></button></div>${editionGuide()}`;
 }
 function modeNav(active) {
   return `<nav class="mode-nav active-${['group', 'response', 'synonym'].indexOf(active)}" aria-label="模組練習選單"><button type="button" data-mode="group" ${active === 'group' ? 'aria-current="page"' : ''}>Group Discussion</button><button type="button" data-mode="response" ${active === 'response' ? 'aria-current="page"' : ''}>Individual Response</button><button type="button" data-mode="synonym" ${active === 'synonym' ? 'aria-current="page"' : ''}>Synonym</button></nav>`;
 }
 function groupPrompt(section, index) {
   const open = state.prompt === section.id;
-  return `<section class="prompt-section ${open ? 'is-open' : ''}"><button type="button" class="prompt-trigger" data-prompt="${section.id}" aria-expanded="${open}"><span>${String(index + 1).padStart(2, '0')}</span><span><strong lang="en">${esc(section.question)}</strong><small>${section.arguments.length} 個論點 · ${section.angles.length} 個角度</small></span><b aria-hidden="true">${open ? '−' : '+'}</b></button>${open ? `<div class="prompt-body"><div class="prompt-actions"><div><button class="outline-button" type="button" data-structures>句式表</button><button class="outline-button" type="button" data-start-pick="solo">Pick Mode · 單人練習</button><button class="primary-button" type="button" data-start-pick="pair">Pick Mode · 雙人選論點</button></div></div><div class="angle-grid">${angleSections(section)}</div></div>` : ''}</section>`;
+  return `<section class="prompt-section ${open ? 'is-open' : ''}"><button type="button" class="prompt-trigger" data-prompt="${section.id}" aria-expanded="${open}"><span>${String(index + 1).padStart(2, '0')}</span><span><strong lang="en">${esc(section.question)}</strong><small>${section.arguments.length} 個論點 · ${section.angles.length} 個角度</small></span><b aria-hidden="true">${open ? '−' : '+'}</b></button>${open ? `<div class="prompt-body">${practiceHint(section)}<div class="prompt-actions"><div><button class="outline-button" type="button" data-structures>句式表</button><button class="outline-button" type="button" data-start-pick="solo">Pick Mode · 單人練習</button><button class="primary-button" type="button" data-start-pick="pair">Pick Mode · 雙人選論點</button></div></div><div class="angle-grid">${angleSections(section)}</div></div>` : ''}</section>`;
 }
 function renderGroup() {
-  app.innerHTML = `${top()}${modeNav('group')}<div class="section-head dse-section-head"><div><span class="eyebrow">PART A · GROUP INTERACTION</span><h1>Group Discussion</h1><p>三個可展開的指定方向。每個角度都附有獨立論點、解釋及五項英中詞彙。</p></div><button type="button" class="outline-button" data-structures>20 個討論句式</button></div><div class="prompt-list">${state.data.groups.map(groupPrompt).join('')}</div>${structureWindow()}`;
+  app.innerHTML = `${top()}${modeNav('group')}<div class="section-head dse-section-head"><div><span class="eyebrow">PART A · GROUP INTERACTION</span><h1>Group Discussion</h1><p>三個可展開的指定方向。每個角度都附有獨立論點、解釋及五項英中詞彙。</p></div><button type="button" class="outline-button" data-structures>20 個討論句式</button></div>${editionGuide()}<div class="prompt-list">${state.data.groups.map(groupPrompt).join('')}</div>${structureWindow()}`;
 }
 function responseQuestion(section, index) {
   const open = state.response === section.id;
-  return `<section class="prompt-section ${open ? 'is-open' : ''}"><button type="button" class="prompt-trigger" data-response="${section.id}" aria-expanded="${open}"><span>${String(index + 1).padStart(2, '0')}</span><span><strong lang="en">${esc(section.question)}</strong><small>${section.arguments.length} 個論點 · ${section.angles.length} 個角度</small></span><b aria-hidden="true">${open ? '−' : '+'}</b></button>${open ? `<div class="prompt-body"><p class="response-reminder">示範答覆只供練習；如涉及個人經歷，請按自己的真實情況修改。</p><div class="angle-grid">${angleSections(section)}</div><section class="sample-section"><span class="eyebrow">PRACTISE · ADAPT TO YOUR EXPERIENCE</span><h3>英文示範回應</h3>${section.samples.map(sample => `<div class="sample-card"><small>${esc(sample.label)}</small><p lang="en">${esc(sample.text.replace(/\*\*/g, ''))}</p>${audioControls(sample.text, 'response', `${section.id} · ${sample.label}`, 'response')}</div>`).join('')}</section></div>` : ''}</section>`;
+  return `<section class="prompt-section ${open ? 'is-open' : ''}"><button type="button" class="prompt-trigger" data-response="${section.id}" aria-expanded="${open}"><span>${String(index + 1).padStart(2, '0')}</span><span><strong lang="en">${esc(section.question)}</strong><small>${section.arguments.length} 個論點 · ${section.angles.length} 個角度</small></span><b aria-hidden="true">${open ? '−' : '+'}</b></button>${open ? `<div class="prompt-body">${practiceHint(section)}<p class="response-reminder">示範答覆只供練習；如涉及個人經歷，請按自己的真實情況修改。</p><div class="angle-grid">${angleSections(section)}</div><section class="sample-section"><span class="eyebrow">PRACTISE · ADAPT TO YOUR EXPERIENCE</span><h3>英文示範回應</h3>${section.samples.map(sample => `<div class="sample-card"><small>${esc(sample.label)}</small><p lang="en">${esc(sample.text.replace(/\*\*/g, ''))}</p>${audioControls(sample.text, 'response', `${section.id} · ${sample.label}`, 'response')}</div>`).join('')}</section></div>` : ''}</section>`;
 }
 function renderResponse() {
   app.innerHTML = `${top()}${modeNav('response')}<div class="section-head dse-section-head"><div><span class="eyebrow">PART B · INDIVIDUAL RESPONSE</span><h1>Individual Response</h1></div></div><div class="prompt-list">${state.data.responses.map(responseQuestion).join('')}</div>`;
 }
 function renderSynonym() {
   const sections = [...new Set(state.data.synonyms.map(item => item.category))];
-  app.innerHTML = `${top()}${modeNav('synonym')}<div class="section-head dse-section-head"><div><span class="eyebrow">LANGUAGE BANK · ${state.data.synonyms.length} GROUPS</span><h1>Synonym</h1><p>每組有五個可在本題語境中使用的同義詞、近義詞或改寫方式。</p></div></div><div class="synonym-search"><label for="syn-search">搜尋關鍵詞、中文或替代表達</label><input id="syn-search" type="search" placeholder="Search keywords or alternatives…" autocomplete="off"></div><p class="synonym-warning">${esc(state.data.synonymWarning)}</p><div class="synonym-categories">${sections.map(category => `<section class="synonym-category"><h2>${esc(category)}</h2><div class="synonym-rows">${state.data.synonyms.map((entry, index) => entry.category === category ? `<article class="synonym-row ${state.selectedSynonyms.has(index) ? 'is-selected' : ''}" id="syn-item-${index}" data-search-text="${esc(`${entry.keyword} ${entry.chinese} ${entry.alternatives.join(' ')}`.toLowerCase())}"><button class="synonym-row__select" type="button" data-synonym-select="${index}" aria-pressed="${state.selectedSynonyms.has(index)}"><span class="synonym-term"><strong lang="en">${esc(entry.keyword)}</strong><span>${esc(entry.chinese)}</span></span><span class="synonym-alternatives" lang="en">${entry.alternatives.map(word => `<span>${esc(word)}</span>`).join('')}</span></button><div class="synonym-audio-list">${audioControls(entry.keyword, 'synonym')}${entry.alternatives.map(word => `<span class="synonym-audio-item"><small>${esc(word)}</small>${audioControls(word, 'synonym')}</span>`).join('')}</div>${tools(`syn:${index}`, entry.keyword)}</article>` : '').join('')}</div></section>`).join('')}</div><p class="empty-state" id="syn-empty" hidden>沒有找到相符的詞組。</p>`;
+  app.innerHTML = `${top()}${modeNav('synonym')}<div class="section-head dse-section-head"><div><span class="eyebrow">LANGUAGE BANK · ${state.data.synonyms.length} GROUPS</span><h1>Synonym</h1><p>每組有五個可在本題語境中使用的同義詞、近義詞或改寫方式。</p></div></div><div class="synonym-search"><label for="syn-search">搜尋關鍵詞、中文或替代表達</label><input id="syn-search" type="search" placeholder="Search keywords or alternatives…" autocomplete="off"></div><p class="synonym-warning">${esc(state.data.synonymWarning)}</p><div class="synonym-categories">${sections.map(category => `<section class="synonym-category"><h2>${esc(category)}</h2><div class="synonym-rows">${state.data.synonyms.map((entry, index) => entry.category === category ? `<article class="synonym-row ${state.selectedSynonyms.has(index) ? 'is-selected' : ''}" id="syn-item-${index}" data-search-text="${esc(`${entry.keyword} ${entry.chinese} ${entry.alternatives.join(' ')} ${entry.note || ''}`.toLowerCase())}"><button class="synonym-row__select" type="button" data-synonym-select="${index}" aria-pressed="${state.selectedSynonyms.has(index)}"><span class="synonym-term"><strong lang="en">${esc(entry.keyword)}</strong><span>${esc(entry.chinese)}</span></span><span class="synonym-alternatives" lang="en">${entry.alternatives.map(word => `<span>${esc(word)}</span>`).join('')}</span></button><div class="synonym-audio-list">${audioControls(entry.keyword, 'synonym')}${entry.alternatives.map(word => `<span class="synonym-audio-item"><small>${esc(word)}</small>${audioControls(word, 'synonym')}</span>`).join('')}</div>${tools(`syn:${index}`, entry.keyword)}${entry.note ? '<p class="synonym-note"><strong>用法</strong>　'+esc(entry.note)+'</p>' : ''}</article>` : '').join('')}</div></section>`).join('')}</div><p class="empty-state" id="syn-empty" hidden>沒有找到相符的詞組。</p>`;
 }
 function structureWindow() {
   if (!state.structureOpen) return '';
@@ -413,7 +574,7 @@ function pickedColumn(index, heading) {
   const section = currentGroup();
   return `<section class="comparison-picker"><h2>${heading}</h2>${section.angles.map(angle => {
     const chosen = section.arguments.filter(item => item.angle === angle && state.pick.selected[index].has(item.id));
-    return chosen.length ? `<div class="comparison-angle"><h3>${esc(angle)}</h3>${chosen.map(item => `<article class="comparison-entry ${state.pick.collapsed[index].has(item.id) ? '' : 'is-open'}"><div class="comparison-entry__head"><button type="button" data-compare-toggle="${esc(item.id)}" data-picker-index="${index}" aria-expanded="${!state.pick.collapsed[index].has(item.id)}"><span>${esc(item.id)}</span><strong>${esc(item.title)}</strong><b aria-hidden="true">${state.pick.collapsed[index].has(item.id) ? '+' : '−'}</b></button>${tools(`arg:${item.id}`, item.title)}</div>${state.pick.collapsed[index].has(item.id) ? '' : `<div class="comparison-entry__detail"><p>${esc(item.description)}</p><h4>Glossary · 關鍵詞彙</h4><ul class="glossary">${item.glossary.map((term, i) => glossaryRow(term, `gloss:${item.id}:${i}`)).join('')}</ul>${englishDemo(item.englishDemo, item.id.startsWith('B') ? 'response' : 'group', item.id)}</div>`}</article>`).join('')}</div>` : '';
+    return chosen.length ? `<div class="comparison-angle"><h3>${esc(angle)}</h3>${chosen.map(item => `<article class="comparison-entry ${state.pick.collapsed[index].has(item.id) ? '' : 'is-open'}"><div class="comparison-entry__head"><button type="button" data-compare-toggle="${esc(item.id)}" data-picker-index="${index}" aria-expanded="${!state.pick.collapsed[index].has(item.id)}"><span>${esc(item.id)}</span><strong>${esc(item.title)}</strong><b aria-hidden="true">${state.pick.collapsed[index].has(item.id) ? '+' : '−'}</b></button>${tools(`arg:${item.id}`, item.title)}</div>${state.pick.collapsed[index].has(item.id) ? '' : `<div class="comparison-entry__detail"><p>${esc(item.description)}</p><h4>Glossary · 關鍵詞彙</h4><ul class="glossary">${item.glossary.map((term, i) => glossaryRow(term, `gloss:${item.id}:${i}`)).join('')}</ul>${spokenArgument(item)}</div>`}</article>`).join('')}</div>` : '';
   }).join('') || '<p>沒有選取論點。</p>'}</section>`;
 }
 function renderCompare() {
@@ -489,7 +650,12 @@ function render() {
     default: renderHome();
   }
 }
-function navigate(view) { clearTimeout(modeTransitionTimer); state.view = view; state.structureOpen = false; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+function stopReading() {
+  if (state.data?.paperKey && window.speechSynthesis) window.speechSynthesis.cancel();
+  if (state.audio) state.audio.pause();
+  app.querySelectorAll('.mini-audio.is-playing').forEach(button => button.classList.remove('is-playing'));
+}
+function navigate(view) { stopReading(); clearTimeout(modeTransitionTimer); state.view = view; state.structureOpen = false; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
 
 app.addEventListener('click', event => {
   const button = event.target.closest('button');
@@ -654,6 +820,7 @@ app.addEventListener('input', event => {
   if (event.target?.id === 'global-search') {
     state.searchQuery = event.target.value;
     state.searchLimit = 40;
+    queueFullSearch();
     renderSearchResults();
     return;
   }
@@ -719,6 +886,8 @@ app.addEventListener('pointerdown', event => {
 
 $('#login-form').addEventListener('submit', login);
 $('#logout').addEventListener('click', () => {
+  stopReading();
+  clearTimeout(searchTimer); searchRun++; state.searchIndex = []; state.searchMatches = []; state.searchQuery = '';
   state.token = ''; state.name = ''; state.modules = []; state.moduleIndex = 0; state.data = null; state.progress = {}; state.pick = null;
   try { sessionStorage.removeItem(sessionKey); } catch { /* Ignore full or blocked storage. */ }
   try { window.EdmundSystemNav?.forgetStudentSession?.(); } catch { /* Full storage must not prevent logout. */ }

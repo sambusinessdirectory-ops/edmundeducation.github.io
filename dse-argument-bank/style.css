@@ -233,3 +233,16 @@ body:has(#app-view:not([hidden])){background:radial-gradient(circle at 4% 9%,#d8
 .saved-recording small{color:#657267}
 .saved-recording audio{width:min(100%,300px)}
 @media(max-width:720px){.glossary li{flex-wrap:wrap}.synonym-audio-item{flex:1 1 170px}.saved-recording{flex-wrap:wrap}.saved-recording audio{width:100%}}
+
+.edition-guide{display:grid;gap:8px;margin:18px 0 22px;line-height:1.75;color:#244e43;overflow-wrap:anywhere}
+.edition-guide details{min-width:0;background:#fff;border:1px solid #cedfd6;border-radius:14px;padding:0 18px}
+.edition-guide summary{color:#175b43;cursor:pointer;font-weight:800;padding:14px 0}
+.edition-guide h3{font-size:1.12rem;margin:10px 0}.edition-guide a{color:#185946;text-decoration:underline}
+.edition-guide blockquote{border-left:3px solid #b18b45;margin:14px 0;padding:4px 16px;font:18px/1.65 Georgia,serif}
+.guide-table{overflow-x:auto;margin:12px 0 16px}.guide-table table{border-collapse:collapse;width:100%}
+.guide-table th,.guide-table td{padding:9px 12px;min-width:8em;text-align:left;border-bottom:1px solid #d5e4d9}
+.guide-table th{background:#e9f5ec;color:#204f42}.guide-table td{vertical-align:top;line-height:1.6}
+.edition-hint,.synonym-row .synonym-note{font-size:15px;line-height:1.65;color:#34594d;margin:5px 0 12px}
+.synonym-row>.synonym-note{grid-column:1/-1;margin:3px 0 6px;padding:7px 10px;border-left:3px solid #b18b45;background:#f5faf6}
+.synonym-term,.synonym-alternatives,.synonym-row__select,.synonym-row .synonym-note{min-width:0;overflow-wrap:anywhere}
+.dse-argument .interview-question,.comparison-entry .interview-question{font-size:17px;line-height:1.65;margin:14px 0 2px;color:#194d3d}

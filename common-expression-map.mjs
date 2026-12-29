@@ -139,7 +139,22 @@ export function createExpressionMap({ root, toggle, grid, lessons, getCompleted,
   const padding={left:0,right:0,...theme?.cameraPadding};
   const cameraWidth=WIDTH+padding.left+padding.right;
   let minimumZoom=theme?.minimumZoom ?? 1;
-  const nodes = theme?.positions?.(lessons) ?? levelPositions(lessons, theme?.layout);
+  // Some maps have a fixed number of places. The existing picker always
+  // lists the whole catalogue. Only its current group occupies the map.
+  const catalogue=lessons, capacity=theme?.pageSize || catalogue.length;
+  if(catalogue.length>capacity)lessons=catalogue.slice(0,capacity);
+  let first=0, nodes = theme?.positions?.(lessons) ?? levelPositions(lessons, theme?.layout);
+  function chooseGroup(id) {
+    const target=Math.max(0,catalogue.findIndex(l=>l.id===id));
+    const start=target-target%capacity;
+    if(start!==first){
+      first=start;
+      lessons=catalogue.slice(start,start+capacity);
+      nodes=theme.positions(lessons);
+      journey=null; keys.clear(); standing=-1;
+    }
+    return target-start;
+  }
   const arrivalId = `expression-map-arrival-${systemKey}`;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   const events = new AbortController();
@@ -351,7 +366,14 @@ export function createExpressionMap({ root, toggle, grid, lessons, getCompleted,
     if(!built) return;
     const lesson=lessons[selected];
     root.querySelectorAll('[data-map-level]').forEach((button,index)=>{
-      const item=lessons[index], count=getCompleted(item.id);
+      const item=lessons[index];
+      if(catalogue.length>capacity){
+        button.hidden=!item;
+        if(!item)return;
+        button.querySelector('.expression-map-stone-number').textContent=String(item.order).padStart(2,'0');
+        button.querySelector('.expression-map-stone-caption').textContent=item.mapLabel || item.titleEn;
+      }
+      const count=getCompleted(item.id);
       button.setAttribute('aria-pressed',String(index===selected));
       button.dataset.arrived=String(index===standing);
       button.setAttribute('aria-expanded',String(index===standing));
@@ -360,6 +382,11 @@ export function createExpressionMap({ root, toggle, grid, lessons, getCompleted,
       button.querySelector('.expression-map-stone-status').textContent=count>=item.questions.length?'✓':`${count}/${item.questions.length}`;
     });
     picker.value=lesson.id;
+    if(theme?.pageSize){
+      const range=lessons[0].order+'–'+lessons[lessons.length-1].order;
+      root.querySelector('.expression-map-heading small').textContent=catalogue.length+' 個課題已開放 · '+range;
+      viewport.setAttribute('aria-label',theme.title+' · '+range+' · '+catalogue.length+' 個課題已開放');
+    }
     root.querySelector('[data-map-title]').textContent=lesson.titleEn;
     root.querySelector('[data-map-description]').textContent=lesson.titleZh;
     root.querySelector('[data-map-description]').title=lesson.titleZh;
@@ -425,7 +452,7 @@ export function createExpressionMap({ root, toggle, grid, lessons, getCompleted,
     root.dataset.theme=theme?.id || 'meadow';
     root.dataset.animating='false';
     root.innerHTML=`<header class="expression-map-header"><div class="expression-map-heading"><p>${escape(theme?.kicker || 'THE EXPRESSION MEADOW')}</p><h2>${escape(theme?.title ?? '常用語探索之旅')}<small>${lessons.length} 個課題 · 全部開放</small></h2></div><fieldset class="expression-map-characters"><legend>選擇同行角色 · Your companion</legend>${CHARACTERS.map(c=>`<button class="expression-map-character" type="button" data-character="${c.id}" aria-pressed="${c.id===character}"><canvas width="74" height="96" aria-hidden="true"></canvas>${c.name}${c.id==='eddy'?'<span class="expression-map-coin-badge">🪙 <b data-eddy-map-coins>—</b></span>':''}</button>`).join('')}</fieldset></header>
-    <div class="expression-map-tools"><label class="expression-map-picker"><span>前往課題</span><select aria-label="前往課題 · Choose any lesson">${lessons.map(l=>`<option value="${escape(l.id)}">${String(l.order).padStart(2,'0')} · ${escape(l.mapLabel || l.titleEn)}</option>`).join('')}</select></label><div class="expression-map-zoom" aria-label="地圖大小"><button type="button" data-zoom="out" aria-label="縮小地圖至標準大小">−</button><button type="button" data-zoom="in" aria-label="放大地圖">＋</button>${theme?.fitOverview ? '<button type="button" data-map-overview aria-pressed="false" aria-label="顯示完整地圖">全圖</button>' : ''}<button type="button" data-save-location aria-pressed="false" aria-label="定位：儲存腳下的石階作為下次登入的起點">定位</button></div></div>
+    <div class="expression-map-tools"><label class="expression-map-picker"><span>前往課題</span><select aria-label="前往課題 · Choose any lesson">${catalogue.map(l=>`<option value="${escape(l.id)}">${String(l.order).padStart(2,'0')} · ${escape(l.mapLabel || l.titleEn)}</option>`).join('')}</select></label><div class="expression-map-zoom" aria-label="地圖大小"><button type="button" data-zoom="out" aria-label="縮小地圖至標準大小">−</button><button type="button" data-zoom="in" aria-label="放大地圖">＋</button>${theme?.fitOverview ? '<button type="button" data-map-overview aria-pressed="false" aria-label="顯示完整地圖">全圖</button>' : ''}<button type="button" data-save-location aria-pressed="false" aria-label="定位：儲存腳下的石階作為下次登入的起點">定位</button></div></div>
     <div class="expression-map-stage"><div class="expression-map-viewport" tabindex="0" role="region" aria-label="常用語課題地圖；拖動探索，點選石階選擇課題。可用方向鍵或 WASD 走動。"><div class="expression-map-space"><div class="expression-map-world">${theme ? theme.terrain(nodes,lessons) : terrain(nodes,lessons)}${nodes.map((p,i)=>`<button type="button" class="expression-map-stone" data-map-level="${i}" style="left:${p.x}px;top:${p.y}px" aria-pressed="false" aria-expanded="false" aria-controls="${arrivalId}"><span class="expression-map-stone-number">${String(lessons[i].order).padStart(2,'0')}</span><span class="expression-map-stone-caption">${escape(lessons[i].mapLabel || lessons[i].titleEn)}</span><span class="expression-map-stone-status"></span></button>`).join('')}<svg class="expression-map-flag" width="57" height="100" viewBox="0 0 57 100" role="img" hidden><ellipse cx="7" cy="95" rx="7" ry="3" fill="#355530" opacity=".25"/><path d="M7 95V5" stroke="#786b46" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="5" r="4" fill="#e4d091"/><path class="expression-map-flag-cloth" d="M9 9Q28 3 50 11L44 25L50 40Q30 31 9 39Z" fill="var(--flag-color)" stroke="#fff1ca" stroke-width="1.5"/></svg><span class="expression-map-shadow"></span><canvas class="expression-map-horse" width="272" height="330" role="img" aria-label="Eddie"></canvas></div></div></div>
     ${theme?.overlay || ''}<article id="${arrivalId}" class="expression-map-lesson-card" role="region" aria-label="石階課題" hidden><div class="expression-map-selected"><span class="expression-map-selected-number" data-map-number></span><div class="expression-map-selected-copy"><h3 data-map-title></h3><p data-map-description></p></div><button class="expression-map-open" type="button" data-map-open><span>進入課題<small>Explore lesson</small></span><span aria-hidden="true">→</span></button></div></article></div>
     <footer class="expression-map-footer"><p class="expression-map-message" role="status" aria-live="polite" hidden></p><div class="expression-map-legend"><span>未完成</span><span>已完成</span></div><span class="expression-map-desktop-hint">拖動地圖探索 · 方向鍵 / WASD 走動</span></footer>`;
@@ -464,7 +491,7 @@ export function createExpressionMap({ root, toggle, grid, lessons, getCompleted,
     });
     on(viewport,'scroll',positionPopup,{passive:true});
     on(viewport,'wheel',()=>{if(journey)journey.follow=false;},{passive:true});
-    on(picker,'change',()=>select(lessons.findIndex(l=>l.id===picker.value)));
+    on(picker,'change',()=>select(chooseGroup(picker.value)));
     // Touch uses native two-axis scrolling and momentum; mouse dragging is additive.
     on(viewport,'pointerdown',event=>{
       if(journey) journey.follow=false;
@@ -532,9 +559,10 @@ export function createExpressionMap({ root, toggle, grid, lessons, getCompleted,
         owner=userId;
         let current, legacy;
         try {current=JSON.parse(localStorage.getItem(storageKey())||'null');legacy=systemKey === 'speaking' ? JSON.parse(localStorage.getItem(`edmund-expression-meadow-v1:${owner}`)||'null') : null;} catch {current=null;legacy=null;}
-        const preference=restoreMapPreferences(current,legacy,nodes.map(n=>n.id));
+        const preference=restoreMapPreferences(current,legacy,catalogue.map(n=>n.id));
         mode=preference.mode;character=selectedCompanion(owner)||preference.character;pinned=preference.pinned;
-        selected=Math.max(0,nodes.findIndex(p=>p.id===pinned));standing=selected;position={...nodes[selected]};journey=null;
+        if(catalogue.length>capacity && !built)build();
+        selected=chooseGroup(pinned);standing=selected;position={...nodes[selected]};journey=null;
         clearTimeout(statusTimer);if(status){status.hidden=true;status.textContent='';}
         angle=0; keys.clear();
       }
