@@ -163,5 +163,20 @@
     "synonyms": 178,
     "samples": 32,
     "original": null
+  },
+  {
+    "paper": "2025-4.3",
+    "id": "undated-scouts-create-a-better-world",
+    "file": "editions/2025-4.3.json",
+    "revision": "8a582b9221595b97",
+    "year": 2025,
+    "title": "2025 4.3 Scouts Create a Better World",
+    "heroTitle": "Scouts Create a Better World",
+    "arguments": 297,
+    "glossary": 1485,
+    "demonstrations": 297,
+    "synonyms": 239,
+    "samples": 34,
+    "original": "undated-scouts-create-a-better-world.json"
   }
 ]
