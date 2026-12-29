@@ -69,6 +69,48 @@ export default {
   }
 };
 
+// Each digest is pinned by the release. No request path becomes a bucket key.
+const libraryFiles = new Set(Object.values(SERIES).flatMap(x => [x.document, x.search]).filter(Boolean));
+const libraryKey = hash => "assets/idiom-system/library/v1/" + hash + ".json";
+const answerCache = new Map();
+async function serveLessonDocument(request, env, path) {
+  const digest = /^\/v1\/compass\/library\/([a-f0-9]{64})\.json$/.exec(path)?.[1];
+  if (!digest || !libraryFiles.has(digest)) return new Response(null, {status: 404});
+  const head = request.method === "HEAD";
+  const object = await env.IDIOM_AUDIO[head ? "head" : "get"](libraryKey(digest));
+  if (!object) return new Response(null, {status: 404});
+  return new Response(head ? null : object.body, {headers: {
+    "Access-Control-Allow-Origin": "*",
+    "Cross-Origin-Resource-Policy": "cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": String(object.size),
+    "Cache-Control": "public, max-age=31536000, immutable",
+    "ETag": object.httpEtag
+  }});
+}
+
+async function lessonAnswers(env, id, release) {
+  if (!release?.document) return release?.answers;
+  const digest = release.document;
+  if (answerCache.has(digest)) return answerCache.get(digest);
+  const object = await env.IDIOM_AUDIO.get(libraryKey(digest));
+  const fail = () => new HttpError(503, "LESSON_UNAVAILABLE", "Lesson temporarily unavailable");
+  if (!object) throw fail();
+  const bytes = await object.arrayBuffer();
+  const hash = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+  if (Array.from(hash, b => b.toString(16).padStart(2, "0")).join("") !== digest) throw fail();
+  const {lesson} = JSON.parse(decoder.decode(bytes));
+  if (lesson.id !== id || lesson.version !== release.version || lesson.questions.length !== 30) throw fail();
+  const answers = lesson.questions.map((q, i) => {
+    if (q.id !== id + "-q" + String(i+1).padStart(2, "0") || !q.answer) throw fail();
+    return q.answer;
+  });
+  if (answerCache.size >= 128) answerCache.delete(answerCache.keys().next().value);
+  answerCache.set(digest, answers);
+  return answers;
+}
+
 // Allow only the exact public teaching recordings packaged with published lessons.
 async function serveLessonAudio(request, env, path) {
   const match = /^\/v1\/compass\/audio\/(\d{4})\/((?:pocket|q\d{2})-[a-f0-9]{14}\.mp3)$/.exec(path);
@@ -118,6 +160,10 @@ async function route(request, env) {
       return json({ error: "Origin not allowed", code: "ORIGIN_NOT_ALLOWED" }, 403, request, env);
     }
     return new Response(null, { status: 204, headers: corsHeaders(origin, env) });
+  }
+
+  if (url.pathname.startsWith("/v1/compass/library/") && ["GET", "HEAD"].includes(request.method)) {
+    return serveLessonDocument(request, env, url.pathname);
   }
 
   if (url.pathname.startsWith("/v1/compass/audio/") && ["GET", "HEAD"].includes(request.method)) {
@@ -611,10 +657,10 @@ function normalizeAnswer(value) {
   return normalizeAnswerText(value, { canonicalizeToken: token => SPELLING_EQUIVALENTS[token] || token });
 }
 
-function answerMatchesCatalog(questionId, answer) {
+function answerMatchesCatalog(questionId, answer, seriesAnswers) {
   const id = questionId.slice(0, -4);
   if (Object.hasOwn(SERIES, id)) {
-    return validQuestionId(id, questionId) && answer === SERIES[id].answers[Number(questionId.slice(-2)) - 1];
+    return validQuestionId(id, questionId) && answer === seriesAnswers[Number(questionId.slice(-2)) - 1];
   }
   const accepted = ACCEPTED_ANSWERS[questionId];
   if (!Array.isArray(accepted) || !accepted.length) return false;
@@ -710,7 +756,7 @@ function normalizeAttemptResult(value, context) {
   for (const questionId of correctIds) {
     if (
       questionState[questionId]?.status !== "correct"
-      || !answerMatchesCatalog(questionId, questionState[questionId].lastAnswer)
+      || !answerMatchesCatalog(questionId, questionState[questionId].lastAnswer, context.seriesAnswers)
     ) {
       throw new HttpError(400, "INVALID_ATTEMPT", "A claimed correct answer does not match the lesson catalog");
     }
@@ -831,7 +877,7 @@ function normalizeAttemptResult(value, context) {
   return normalized;
 }
 
-function normalizeAttemptPayload(payload) {
+async function normalizeAttemptPayload(payload, env) {
   if (!hasExactKeys(payload, [
     "lessonId",
     "lessonVersion",
@@ -895,6 +941,7 @@ function normalizeAttemptPayload(payload) {
   }
 
   const result = normalizeAttemptResult(payload.result, {
+    seriesAnswers: await lessonAnswers(env, payload.lessonId, series),
     lessonId: payload.lessonId,
     roundNumber: payload.roundNumber,
     correctCount: payload.correctCount,
@@ -1002,7 +1049,7 @@ async function putAttempt(request, env, attemptId) {
   const student = await authenticateStudent(request, env);
   if (!student) throw new HttpError(401, "STUDENT_AUTH_REQUIRED", "Student authentication required");
   await enforceAttemptWriteRateLimit(student.id, env);
-  const payload = normalizeAttemptPayload(await readLimitedJson(request, MAX_ATTEMPT_BODY_BYTES));
+  const payload = await normalizeAttemptPayload(await readLimitedJson(request, MAX_ATTEMPT_BODY_BYTES), env);
   const row = singleRow(await rpc(env, "idiom_system_upsert_attempt", {
     p_id: attemptId.toLowerCase(),
     p_student_id: student.id,
