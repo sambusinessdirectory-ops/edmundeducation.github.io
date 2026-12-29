@@ -268,5 +268,20 @@
     "synonyms": 318,
     "samples": 38,
     "original": "2025-once-in-a-lifetime-adventures.json"
+  },
+  {
+    "paper": "2025-7.1",
+    "id": "2025-7-1-urban-beekeeping",
+    "file": "editions/2025-7.1.json",
+    "revision": "8080a1b6156abc06",
+    "year": 2025,
+    "title": "2025 7.1 Urban beekeeping: A good idea?",
+    "heroTitle": "Urban beekeeping: A good idea?",
+    "arguments": 268,
+    "glossary": 1340,
+    "demonstrations": 268,
+    "synonyms": 153,
+    "samples": 37,
+    "original": null
   }
 ]
