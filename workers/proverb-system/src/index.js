@@ -162,6 +162,21 @@ async function route(request, env) {
   if (!isAllowedOrigin(origin, env)) {
     return json({ error: "Origin not allowed", code: "ORIGIN_NOT_ALLOWED" }, 403, request, env);
   }
+  // Only the versioned public teaching materials share this host. Strip all
+  // client headers before reading a file. Account data stays on private routes.
+  if (url.pathname.startsWith("/v1/content/")) {
+    const allowed = /^\/v1\/content\/proverb-editions\/(?:search|proverb-[0-9]{2,4})-[a-f0-9]{16}\.json$/;
+    if (!allowed.test(url.pathname) || url.search || !["GET","HEAD"].includes(request.method)) {
+      return emptyResponse(404,request,env);
+    }
+    if (!env.PROVERB_MATERIALS) return emptyResponse(503,request,env);
+    const asset = await env.PROVERB_MATERIALS.fetch(new Request(url.origin+url.pathname.slice(3)));
+    if (asset.status !== 200) return emptyResponse(404,request,env);
+    const headers = corsHeaders(origin,env);
+    headers.set("Content-Type","application/json; charset=utf-8");
+    headers.set("Cache-Control","public, max-age=31536000, immutable");
+    return new Response(request.method === "HEAD" ? null : asset.body, {headers});
+  }
   assertConfigured(env);
 
   if (url.pathname === "/v1/admin/login" && request.method === "POST") {

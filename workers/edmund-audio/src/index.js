@@ -259,10 +259,13 @@ function flashcardPackEntry(url) {
     const prefix = match[1];
     const digest = match[2];
     const entry = packIndex.entries[prefix]?.[digest.slice(2)];
-    const pack = packIndex.packs[prefix];
+    // Each proverb batch is immutable. Older lesson links keep their original byte ranges.
+    const numbered = packIndex === proverbPackIndex && Array.isArray(packIndex.packs);
+    const pack = numbered ? packIndex.packs[entry?.[2]] : packIndex.packs[prefix];
     if (
       !Array.isArray(entry)
-      || entry.length !== 2
+      || entry.length !== (numbered ? 3 : 2)
+      || (numbered && (!Number.isSafeInteger(entry[2]) || entry[2] < 0 || entry[0] + entry[1] > pack?.size))
       || !Number.isInteger(entry[0])
       || !Number.isInteger(entry[1])
       || entry[0] < 0
