@@ -118,5 +118,20 @@
     "synonyms": 186,
     "samples": 33,
     "original": null
+  },
+  {
+    "paper": "2025-3.3",
+    "id": "2025-the-art-of-self-care",
+    "file": "editions/2025-3.3.json",
+    "revision": "c89513467d5fe928",
+    "year": 2025,
+    "title": "2025 3.3 The art of self-care",
+    "heroTitle": "The art of self-care",
+    "arguments": 306,
+    "glossary": 1530,
+    "demonstrations": 306,
+    "synonyms": 242,
+    "samples": 30,
+    "original": "self-care-data.json"
   }
 ]
