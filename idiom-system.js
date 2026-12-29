@@ -133,6 +133,12 @@ const state = {
 };
 
 let lessonSearchIndexCache = null;
+const lessonLibrary = window.EDMUND_IDIOM_LIBRARY;
+let navigationSequence = 0;
+let searchSequence = 0;
+let bookmarkSequence = 0;
+let daySequence = 0;
+const libraryError = "未能載入課堂資料，請稍後再試。";
 let exerciseClockWasRunningBeforeIdleBreak = false;
 let idiomMap = null;
 let idiomMapLoad = null;
@@ -353,6 +359,7 @@ function currentExerciseDuration() {
 }
 
 function showView(name, { preserveScroll = false } = {}) {
+  navigationSequence += 1;
   if (state.currentView === "lesson" && (name !== "lesson" || state.lessonPage !== EXERCISE_PAGE)) {
     pauseExerciseClock({ persist: name !== "lesson" && state.lessonPage === EXERCISE_PAGE });
   }
@@ -860,6 +867,16 @@ function lessonSearchIndex() {
   for (const lesson of lessonList()) {
     const titleTexts = [lessonTitle(lesson), lessonEnglishTitle(lesson), lesson.slug].filter(Boolean);
     entries.push({ lessonId: lesson.id, page: 1, kind: "title", title: lessonTitle(lesson), titleEn: lessonEnglishTitle(lesson), texts: titleTexts });
+    const indexed = lessonLibrary?.searchFor(lesson.id);
+    if (indexed) {
+      const common = { lessonId: lesson.id, title: lessonTitle(lesson), titleEn: lessonEnglishTitle(lesson) };
+      indexed.pages.forEach((texts, i) => entries.push({ ...common, page: [1, 2, 3, 5, 6, 7][i], kind: "page", texts }));
+      indexed.questions.forEach((texts, i) => entries.push({
+        ...common, page: EXERCISE_PAGE, questionId: lesson.questions[i].id, kind: "question", questionNumber: i+1, texts
+      }));
+      continue;
+    }
+    if (lessonLibrary?.pending(lesson.id)) continue;
     const compass = compassFor(lesson);
     if (compass) {
       for (let page = 1; page <= 7; page += 1) {
@@ -892,6 +909,7 @@ function searchLessons(query) {
 }
 
 function renderLessonSearch() {
+  const sequence = ++searchSequence;
   if (!elements.lessonSearchResults || !elements.lessonSearchSummary) return;
   const query = String(elements.lessonSearchInput?.value || "").trim();
   if (elements.lessonSearchClear) elements.lessonSearchClear.hidden = !query;
@@ -901,12 +919,25 @@ function renderLessonSearch() {
     elements.lessonSearchSummary.textContent = "尚未輸入關鍵字。可搜尋全部慣用語的八個學習頁面及練習題。";
     return;
   }
+  const loading = lessonLibrary && !lessonLibrary.searchReady();
+  if (loading) {
+    const owner = state.user;
+    const active = () => owner === state.user && sequence === searchSequence;
+    lessonLibrary.loadSearch().then(() => {
+      lessonSearchIndexCache = null;
+      if (active()) renderLessonSearch();
+    }, () => {
+      lessonSearchIndexCache = null;
+      if (active()) elements.lessonSearchSummary.textContent = "部分課堂暫時未能搜尋，請稍後再試。";
+    });
+  }
   const matches = searchLessons(query);
   const visibleMatches = matches.slice(0, 80);
   elements.lessonSearchSummary.textContent = matches.length
     ? `找到 ${matches.length} 個相符位置${matches.length > visibleMatches.length ? `，先顯示首 ${visibleMatches.length} 個` : ""}。按結果可直接前往相關頁面或題目。`
     : "找不到相符內容，請嘗試其他中英文關鍵字。";
-  elements.lessonSearchResults.hidden = false;
+  if (loading) elements.lessonSearchSummary.textContent = "正在搜尋全部慣用語…";
+  elements.lessonSearchResults.hidden = loading && !matches.length;
   elements.lessonSearchResults.innerHTML = visibleMatches.map((entry) => {
     const queryTokens = normalizeLessonSearchText(query).split(" ").filter(Boolean);
     const preview = entry.texts.find((text) => queryTokens.some((token) => normalizeLessonSearchText(text).includes(token))) || entry.texts[0] || "";
@@ -1141,6 +1172,18 @@ function renderProgressDayPanel(activity = questionActivityRows()) {
   if (!key) return;
   const rows = activity.filter((row) => localDayKey(row.time) === key);
   if (elements.progressDayTitle) elements.progressDayTitle.textContent = `${key} 完成題目（${rows.length} 題）`;
+  const sequence = ++daySequence;
+  const missing = rows.map(row => row.lessonId).filter(id => lessonLibrary?.pending(id));
+  if (missing.length) {
+    elements.progressDayList.innerHTML = loadingHtml();
+    const owner = state.user;
+    const active = () => owner === state.user && sequence === daySequence && state.selectedProgressDay === key;
+    return lessonLibrary.loadMany(missing).then(() => {
+      if (active()) renderProgressDayPanel();
+    }, () => {
+      if (active()) elements.progressDayList.textContent = libraryError;
+    });
+  }
   elements.progressDayList.innerHTML = rows.length ? rows.map((row) => {
     const lesson = getLesson(row.lessonId);
     const question = getQuestion(row.lessonId, row.questionId);
@@ -1377,7 +1420,17 @@ function renderAttemptHistory() {
 
 function openLesson(lessonId, { page = 1, attempt = null, questionId = "" } = {}) {
   const lesson = getLesson(lessonId);
+  const sequence = ++navigationSequence;
   if (!lesson) return;
+  if (lessonLibrary?.pending(lessonId)) {
+    const owner = state.user;
+    const active = () => owner === state.user && sequence === navigationSequence;
+    return lessonLibrary.load(lessonId).then(() => {
+      if (active()) openLesson(lessonId, { page, attempt, questionId });
+    }, () => {
+      if (active()) showToast(libraryError, "error");
+    });
+  }
   pauseExerciseClock({ persist: state.lessonPage === EXERCISE_PAGE });
   if (state.lessonId !== lesson.id) {
     state.visitedLessonPages = new Set();
@@ -3036,6 +3089,18 @@ function openBookmarks() {
 function renderBookmarks() {
   const sectionBookmarks = state.bookmarks.filter((bookmark) => bookmark.questionId === SECTION_BOOKMARK_ID);
   const questionBookmarks = state.bookmarks.filter((bookmark) => bookmark.questionId !== SECTION_BOOKMARK_ID);
+  const sequence = ++bookmarkSequence;
+  const missing = questionBookmarks.map(b => b.lessonId).filter(id => lessonLibrary?.pending(id));
+  if (missing.length) {
+    elements.bookmarkList.innerHTML = loadingHtml();
+    const owner = state.user;
+    const active = () => owner === state.user && state.currentView === "bookmarks" && sequence === bookmarkSequence;
+    return lessonLibrary.loadMany(missing).then(() => {
+      if (active()) renderBookmarks();
+    }, () => {
+      if (active()) elements.bookmarkList.textContent = libraryError;
+    });
+  }
   const sectionRows = sectionBookmarks.map((bookmark) => {
     const lesson = getLesson(bookmark.lessonId);
     if (!lesson) return "";

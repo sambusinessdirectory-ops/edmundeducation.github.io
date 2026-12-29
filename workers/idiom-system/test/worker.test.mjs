@@ -1,3 +1,4 @@
+import { webcrypto } from "node:crypto";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
@@ -574,7 +575,54 @@ test("public idiom MP3 access is restricted to the release manifest and supports
   }
 });
 
-test("every new lesson matches the published guide, thirty answer keys and 31 recording scripts", () => {
+function r2Document(key) {
+  const hash = /^assets\/idiom-system\/library\/v1\/([a-f0-9]{64})\.json$/.exec(key)?.[1];
+  assert.ok(hash);
+  const body = fs.readFileSync(new URL("../library/" + hash + ".json", import.meta.url));
+  return {body, size: body.length, httpEtag: '"test"', arrayBuffer: async () => Uint8Array.from(body).buffer};
+}
+
+test("the library serves allowlisted lessons and verifies the answer key before grading", async t => {
+  const id = Object.keys(SERIES).find(key => SERIES[key].document);
+  const release = SERIES[id];
+  const base = "https://worker.example/v1/compass/library/";
+  const env = environment({ IDIOM_AUDIO: { get: r2Document, head: r2Document } });
+  for (const hash of [release.document, release.search]) {
+    const req = new Request(base + hash + ".json");
+    const res = await worker.fetch(req, env);
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("access-control-allow-origin"), "*");
+    assert.match(res.headers.get("cache-control"), /immutable/);
+    const bytes = await res.arrayBuffer();
+    const actual = Buffer.from(await webcrypto.subtle.digest("SHA-256", bytes)).toString("hex");
+    assert.equal(actual, hash);
+    const head = await worker.fetch(new Request(req.url, {method: "HEAD"}), env);
+    assert.equal(head.status, 200);
+    assert.equal(Number(head.headers.get("content-length")), bytes.byteLength);
+    assert.equal(await head.text(), "");
+  }
+  for (const name of ["private.json", "0".repeat(64)+".json", release.document+".js"]) {
+    assert.equal((await worker.fetch(new Request(base + name), env)).status, 404);
+  }
+  const {lesson} = await (await worker.fetch(new Request(base + release.document + ".json"), env)).json();
+  const payload = answer => ({ ...attemptPayload({lessonId: id, questionId: id+"-q30", answer}),
+    lessonVersion: release.version, totalCount: 30 });
+  let writes = 0;
+  installFetch(t, async (input, init) => {
+    if (rpcName(input) === "idiom_system_student_profile") return jsonResponse(studentProfile());
+    assert.equal(rpcName(input), "idiom_system_upsert_attempt");
+    writes++;
+    return jsonResponse(attemptRow(JSON.parse(init.body)));
+  });
+  const correct = payload(lesson.questions[29].answer);
+  const corrupt = environment({IDIOM_AUDIO:{get: async () => ({arrayBuffer: async () => new Uint8Array([1]).buffer})}});
+  assert.equal((await worker.fetch(attemptRequest(correct), corrupt)).status, 503);
+  assert.equal((await worker.fetch(attemptRequest(payload("wrong")), env)).status, 400);
+  assert.equal((await worker.fetch(attemptRequest(correct), env)).status, 200);
+  assert.equal(writes, 1);
+});
+
+test("every new lesson matches the published guide, thirty answer keys and 31 recording scripts", async () => {
   const read = name => fs.readFileSync(new URL("../../../" + name, import.meta.url), "utf8");
   const html = read("idiom-system.html");
   const ctx = { window: {} };
@@ -583,6 +631,28 @@ test("every new lesson matches the published guide, thirty answer keys and 31 re
   assert.ok(scripts.length);
   vm.runInContext(read("idiom-system-data.js"), ctx);
   for (const [, script] of scripts) vm.runInContext(read(script), ctx);
+  const libraryScripts = [...html.matchAll(/<script src="(idiom-compass-(?:library|ic-\d{4}-\d{4}-index)\.js)\?v=[a-f0-9]+"/g)];
+  assert.equal(libraryScripts[0][1], "idiom-compass-library.js");
+  let requests = 0;
+  const seen = new Set();
+  Object.assign(ctx, {crypto:webcrypto, TextDecoder, fetch: async url => {
+    assert.match(url, /^https:\/\/edmund-idiom-system\.edmundeducation\.workers\.dev\/v1\/compass\/library\/[0-9a-f]{64}\.json$/);
+    requests++;
+    seen.add(url.split("/").pop().slice(0,64));
+    return worker.fetch(new Request(url), environment({IDIOM_AUDIO:{get:r2Document}}));
+  }});
+  for (const [, script] of libraryScripts) vm.runInContext(read(script), ctx);
+  const library = ctx.window.EDMUND_IDIOM_LIBRARY;
+  const remote = Object.keys(SERIES).filter(id => SERIES[id].document);
+  assert.ok(remote.length && remote.every(id => library.pending(id)));
+  assert.equal(requests, 0);
+  await Promise.all([library.load(remote[0]),library.load(remote[0])]);
+  assert.equal(requests, 1);
+  assert.ok(!library.pending(remote[0]));
+  await library.loadMany(remote);
+  assert.equal(requests, remote.length);
+  await library.loadSearch();
+  assert.ok(library.searchReady());
   const bank = ctx.window.EDMUND_IDIOM_SYSTEM_DATA;
   const guides = ctx.window.EDMUND_IDIOM_COMPASS;
   const choices = ctx.window.EDMUND_IDIOM_COMPASS_ITEMS;
@@ -601,7 +671,23 @@ test("every new lesson matches the published guide, thirty answer keys and 31 re
     assert.match(lesson.version, /^[a-f0-9]{64}$/);
     assert.equal(lesson.version, release.version);
     assert.equal(lesson.questions.length, 30);
-    assert.equal(release.answers.length, 30);
+    const stored = release.document && JSON.parse(r2Document("assets/idiom-system/library/v1/"+release.document+".json").body);
+    const answers = stored ? stored.lesson.questions.map(q => q.answer) : release.answers;
+    assert.equal(answers.length, 30);
+    if (stored) {
+      assert.ok(seen.has(release.document));
+      if (release.search) assert.ok(seen.has(release.search));
+      assert.deepEqual(JSON.parse(JSON.stringify(lesson)), stored.lesson);
+      const indexed = library.searchFor(id);
+      const strings = value => {
+        if (typeof value === "string") return value.trim() ? [value.trim().replace(/\s+/g, " ")] : [];
+        if (!value || typeof value !== "object") return [];
+        return Object.entries(value).flatMap(([k,v]) => ["source","image","illustration","src","file","sourcePage","answerSourcePage"].includes(k) ? [] : strings(v));
+      };
+      const g = stored.guide;
+      assert.deepEqual(JSON.parse(JSON.stringify(indexed.pages)), [[g.meaningZh, g.meaningEn, g.picture], g.choices[2], g.choices[3], g.choices[5], g.choices[6], g.checks].map(strings));
+      assert.deepEqual(JSON.parse(JSON.stringify(indexed.questions)), stored.lesson.questions.map(strings));
+    }
     const guide = guides[id];
     assert.deepEqual(Object.keys(guide.choices), ["2", "3", "5", "6"]);
     assert.equal(guide.bonusPractice.length, 0);
@@ -621,7 +707,7 @@ test("every new lesson matches the published guide, thirty answer keys and 31 re
       const slot = "q" + String(index + 1).padStart(2, "0");
       const item = choices[question.id];
       assert.equal(question.id, id + "-" + slot);
-      assert.equal(question.answer, release.answers[index]);
+      assert.equal(question.answer, answers[index]);
       assert.equal(item.options[item.correctAt], question.answer);
       assert.equal(new Set(item.options).size, 4);
       assert.equal(new Set(item.rationales).size, 4);
