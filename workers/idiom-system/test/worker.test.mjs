@@ -5,6 +5,7 @@ import vm from "node:vm";
 
 import { ACCEPTED_ANSWERS } from "../src/catalog.js";
 import worker from "../src/index.js";
+import { SERIES } from "../src/series.js";
 
 const ORIGIN = "https://edmundeducation.github.io";
 const STUDENT_TOKEN = "11111111-1111-4111-8111-111111111111";
@@ -516,4 +517,116 @@ test("foreign lesson and out-of-catalog question IDs fail before upsert", async 
   assert.equal(mismatchedResponse.status, 400);
   assert.equal((await mismatchedResponse.json()).code, "INVALID_ATTEMPT");
   assert.equal(upsertCalls, 0);
+});
+
+test("the new idiom series accepts only matching versions, totals and answers", async t => {
+  const lessonId = "ic-0001";
+  const lesson = SERIES[lessonId];
+  const payload = { ...attemptPayload({ lessonId, questionId: lessonId + "-q30", answer: lesson.answers[29] }),
+    lessonVersion: lesson.version, totalCount: 30 };
+  let writes = 0;
+  installFetch(t, async (input, init) => {
+    if (rpcName(input) === "idiom_system_student_profile") return jsonResponse(studentProfile());
+    assert.equal(rpcName(input), "idiom_system_upsert_attempt");
+    writes++;
+    return jsonResponse(attemptRow(JSON.parse(init.body)));
+  });
+  assert.equal((await worker.fetch(attemptRequest(payload), environment())).status, 200);
+  for (const bad of [
+    { ...payload, totalCount: 50 }, { ...payload, lessonVersion: "1" },
+    { ...payload, lessonId: "ic-0000" },
+    ...[["ic-0001-q30", "incorrect"], ["ic-0001-q31", lesson.answers[29]], ["ic-0002-q30", lesson.answers[29]]]
+      .map(([questionId, answer]) => ({ ...payload, result: attemptPayload({ lessonId, questionId, answer }).result }))
+  ]) {
+    assert.equal((await worker.fetch(attemptRequest(bad), environment())).status, 400);
+  }
+  assert.equal(writes, 1);
+});
+
+test("public idiom MP3 access is restricted to the release manifest and supports seeking", async () => {
+  const file = SERIES["ic-0001"].clips[0];
+  const root = "https://worker.example/v1/compass/audio/0001/";
+  const expected = "assets/idiom-system/audio/v1/0001/" + file;
+  const meta = { size: 6, httpEtag: '"recording"' };
+  const env = environment({ IDIOM_AUDIO: {
+    async head(key) { assert.equal(key, expected); return meta; },
+    async get(key, options) {
+      assert.equal(key, expected);
+      const { offset, length } = options?.range || { offset: 0, length: 6 };
+      return { ...meta, body: "abcdef".slice(offset, offset + length) };
+    }
+  } });
+  const fetchClip = (name, params) => worker.fetch(new Request(root + name, params), env);
+  assert.equal((await fetchClip("q30-00000000000000.mp3")).status, 404);
+  assert.equal((await fetchClip("%2F" + file)).status, 404);
+  const head = await fetchClip(file, { method: "HEAD" });
+  assert.equal(head.headers.get("Content-Length"), "6");
+  assert.equal(await head.text(), "");
+  assert.equal(await (await fetchClip(file)).text(), "abcdef");
+  for (const [Range, text] of [["bytes=1-3", "bcd"], ["bytes=-2", "ef"], ["bytes=3-", "def"]]) {
+    const res = await fetchClip(file, { headers: { Range } });
+    assert.equal(res.status, 206);
+    assert.equal(res.headers.get("Content-Type"), "audio/mpeg");
+    assert.equal(await res.text(), text);
+  }
+  for (const Range of ["bytes=8-", "bytes=2-1", "bytes=-", "bytes=0-1,4-5"]) {
+    assert.equal((await fetchClip(file, { headers: { Range } })).status, 416);
+  }
+});
+
+test("every new lesson matches the published guide, thirty answer keys and 31 recording scripts", () => {
+  const read = name => fs.readFileSync(new URL("../../../" + name, import.meta.url), "utf8");
+  const html = read("idiom-system.html");
+  const ctx = { window: {} };
+  vm.createContext(ctx);
+  const scripts = [...html.matchAll(/<script src="(idiom-compass-ic-\d{4}-\d{4}-curation\.js)\?v=[a-f0-9]+"/g)];
+  assert.ok(scripts.length);
+  vm.runInContext(read("idiom-system-data.js"), ctx);
+  for (const [, script] of scripts) vm.runInContext(read(script), ctx);
+  const bank = ctx.window.EDMUND_IDIOM_SYSTEM_DATA;
+  const guides = ctx.window.EDMUND_IDIOM_COMPASS;
+  const choices = ctx.window.EDMUND_IDIOM_COMPASS_ITEMS;
+  const voices = ctx.window.EDMUND_IDIOM_CLIPS;
+  const ids = Object.keys(SERIES);
+  assert.equal(bank.version, "1");
+  assert.equal(bank.lessonCount, 138 + ids.length);
+  assert.equal(bank.lessons.length, bank.lessonCount);
+  assert.equal(bank.questionCount, 6900 + ids.length * 30);
+  assert.equal(Object.keys(voices).length, ids.length * 31);
+  assert.equal(Object.keys(choices).length, ids.length * 30);
+  for (const lesson of bank.lessons.slice(138)) {
+    const id = lesson.id;
+    const release = SERIES[id];
+    assert.match(id, /^ic-\d{4}$/);
+    assert.match(lesson.version, /^[a-f0-9]{64}$/);
+    assert.equal(lesson.version, release.version);
+    assert.equal(lesson.questions.length, 30);
+    assert.equal(release.answers.length, 30);
+    const guide = guides[id];
+    assert.deepEqual(Object.keys(guide.choices), ["2", "3", "5", "6"]);
+    assert.equal(guide.bonusPractice.length, 0);
+    const names = [];
+    function checkVoice(slot, itemId, text) {
+      const clip = voices[itemId];
+      const url = new URL(clip.src);
+      assert.equal(clip.text, text);
+      assert.equal(url.origin, "https://edmund-idiom-system.edmundeducation.workers.dev");
+      const file = url.pathname.split("/").pop();
+      assert.match(file, new RegExp("^" + slot + "-[a-f0-9]{14}\\.mp3$"));
+      assert.equal(url.pathname, "/v1/compass/audio/" + id.slice(3) + "/" + file);
+      names.push(file);
+    }
+    checkVoice("pocket", id + "-pocket-read-aloud", guide.readAloudEn);
+    for (const [index, question] of lesson.questions.entries()) {
+      const slot = "q" + String(index + 1).padStart(2, "0");
+      const item = choices[question.id];
+      assert.equal(question.id, id + "-" + slot);
+      assert.equal(question.answer, release.answers[index]);
+      assert.equal(item.options[item.correctAt], question.answer);
+      assert.equal(new Set(item.options).size, 4);
+      assert.equal(new Set(item.rationales).size, 4);
+      checkVoice(slot, question.id, question.prompt);
+    }
+    assert.deepEqual(names.sort(), release.clips);
+  }
 });

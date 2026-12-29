@@ -1,0 +1,114 @@
+{
+  "files": {
+    "2024-digital-museums.json": {
+      "paper": "2024-1.1",
+      "sha256": "43d2938159507126b4d8d63529689f4e9aca9efdf98921cc83e9c1624423743c"
+    },
+    "2024-feeding-communities.json": {
+      "paper": "2024-3.3",
+      "sha256": "a7d2c8d1bc37e1dbef4e956466ee002428a0ecc477789979f2c94c3f442b2f36"
+    },
+    "2024-food-delivery-workers.json": {
+      "paper": "2024-1.2",
+      "sha256": "8a1998d4180ef38f3e6a7d185d8d96dce5c4eb6aa60d7f578b5a06b47bdab12c"
+    },
+    "2024-tourism-management.json": {
+      "paper": "2024-2.1",
+      "sha256": "61c78054fe64ee1e83b3138fc2455b00b22cf7f74b9c725ff73638f5f11500d4"
+    },
+    "2025-a-hot-social-media-site-among-teens-linkedin.json": {
+      "paper": "2025-8.3",
+      "sha256": "88d8f60f3964c2b6423b8a3c3be16f5523526a496266a9abd63de0e445bbecbc"
+    },
+    "2025-hong-kong-s-growing-second-hand-luxury-clothes-culture.json": {
+      "paper": "2025-6.1",
+      "sha256": "ca5fcceb6e7f85cd15318f4cc2c5f8abdebe25150dd697b468b54115c4e81b87"
+    },
+    "2025-how-an-app-is-reshaping-hong-kong-tourism.json": {
+      "paper": "2025-8.1",
+      "sha256": "aa885e752265f9d193226cac9cffcb775537015ef90e55a89616b1f276c27203"
+    },
+    "2025-once-in-a-lifetime-adventures.json": {
+      "paper": "2025-6.3",
+      "sha256": "a9bc8161a6b352273845640950620c4ca2496dbc930a230b63717e2beae83250"
+    },
+    "2025-personal-shopping-ai-and-the-future-of-retail.json": {
+      "paper": "2025-7.3",
+      "sha256": "1fc488c00122b3dd97952d5427877dc23193d6a507dcaf31e8b98afe7c3c3636"
+    },
+    "data.json": {
+      "paper": "2025-1.2",
+      "sha256": "d964b07554b5b8a78af02ac35e50a5a315af69d60c7552986fbefb0515d47efe"
+    },
+    "driving-data.json": {
+      "paper": "2025-2.2",
+      "sha256": "b143dbb1f4cf1b1f97782393e0bf5c51cfbffb929af480987650cd6cc4c17f8f"
+    },
+    "editions/2025-1.1.json": {
+      "paper": "2025-1.1",
+      "sha256": "55483d1814d9bceea1b8aea7f5a4fe763121ca05d6c416e57bfb4902003d15bf"
+    },
+    "editions/2025-1.2.json": {
+      "paper": "2025-1.2",
+      "sha256": "5d8fd34e497af386b1474e96dade586fb372476229ce291effc34a12020dce93"
+    },
+    "editions/2025-1.3.json": {
+      "paper": "2025-1.3",
+      "sha256": "76f0799050aae6770ad99f9a1c8702c4457bb892cebed76f6eac4909b4680970"
+    },
+    "editions/2025-2.1.json": {
+      "paper": "2025-2.1",
+      "sha256": "0359fd219004ff690ef2fe1245aa0f69e9b1b79c78af1d4f325b119166ce96c8"
+    },
+    "editions/2025-2.2.json": {
+      "paper": "2025-2.2",
+      "sha256": "f658081d097b97902979c79f824c4eca02c6ad4f56eeff30eb43ba6beb7d1f31"
+    },
+    "editions/2025-2.3.json": {
+      "paper": "2025-2.3",
+      "sha256": "9f04ed39528a8ac6567ea3939838a1afd1cde1850ac90483972e74489108c18d"
+    },
+    "editions/2025-3.1.json": {
+      "paper": "2025-3.1",
+      "sha256": "71903b0679472cd19f0c6e825c387d14b1fe924c124543146933ab3a48caac6c"
+    },
+    "editions/2025-3.2.json": {
+      "paper": "2025-3.2",
+      "sha256": "548e91970d54b9bb3b0bb76eef4d14d16ae87d96042c22d17093542dd050215b"
+    },
+    "mario-data.json": {
+      "paper": "2025-8.2",
+      "sha256": "455ff291a8cca8c72a91f1c00162cdac0212716ce3d8570c1c911c6e28e7324c"
+    },
+    "self-care-data.json": {
+      "paper": "2025-3.3",
+      "sha256": "edae82b45e1f2669a2c03ecb676cd3d428a73bcec5331a4bb59076e56677ba50"
+    },
+    "subtitles-data.json": {
+      "paper": "2025-7.2",
+      "sha256": "69eb3c2a47b3b267a8e2ee88cb27df62e2b9119b44d4067c08c616a75840ec57"
+    },
+    "undated-comfort-food.json": {
+      "paper": "2024-2.3",
+      "sha256": "620c7b0d9bca04418bde9c9339a453055ca8f3d677ec7064248b88731fda43fb"
+    },
+    "undated-homeschooling.json": {
+      "paper": "2024-5.3",
+      "sha256": "14305e4b5d57d766244f29784e037186df979560218710d4352a84b0c4d63346"
+    },
+    "undated-multi-functional-caf-s-in-hong-kong.json": {
+      "paper": "2024-3.1",
+      "sha256": "37f0b8067569057399874d05ce274112707d5aedfca3182bcca96cca9f112371"
+    },
+    "undated-scouts-create-a-better-world.json": {
+      "paper": "2025-4.3",
+      "sha256": "9e20ddf4a9efb292b15f4add8072384a68e9fe6577a63995aedce5bb7c3efc04"
+    },
+    "undated-talent-based-reality-tv-shows.json": {
+      "paper": "2024-5.1",
+      "sha256": "f9e55a2f965d52f5bbb3fe71cd2bf70d806df2dad164bfb52c05423c02db87a2"
+    }
+  },
+  "library": "1f199d084dbdd59df11f51ac29653acea71378be22dbadf04da0eade9bfa8496",
+  "version": 1
+}

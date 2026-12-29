@@ -2438,7 +2438,9 @@ function renderExercisePage(lesson, { preserveScroll = false } = {}) {
   const bulkVisibilityLabel = allVisibleCorrectCollapsed
     ? "展開所有已完成題目"
     : "隱藏所有已完成題目";
-  const instructionZh = isCompass ? "原有 50 題及 10 題延伸練習全數列在下方；每題四個選項。選出唯一符合原意的英文句子。答錯可再試；延伸題進度儲存在此裝置。" : String(lesson.instructions?.zh || "請按照題目要求，以完整英文句子作答。部分提交只會檢查已輸入的題目；答對的題目不會重複出現。");
+  const instructionZh = isCompass && lesson.id.startsWith("ic-")
+    ? "全數 30 題列在下方，每題四個選項。選出唯一符合原意的英文句子。答錯可再試。"
+    : isCompass ? "原有 50 題及 10 題延伸練習全數列在下方；每題四個選項。選出唯一符合原意的英文句子。答錯可再試；延伸題進度儲存在此裝置。" : String(lesson.instructions?.zh || "請按照題目要求，以完整英文句子作答。部分提交只會檢查已輸入的題目；答對的題目不會重複出現。");
   const instructionEn = isCompass ? "Choose one natural English sentence for each situation." : String(lesson.instructions?.en || "Answer each item with a complete English sentence. Correct questions will not be repeated in the next round.");
   const illustrationAlt = String(lesson.imageAlt || `${lessonEnglishTitle(lesson)} illustration`);
   const illustrationCaptionZh = String(lesson.imageCaptionZh || lessonTitle(lesson));

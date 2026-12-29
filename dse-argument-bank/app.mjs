@@ -67,22 +67,82 @@ async function bankJSON(path) {
   return response.json();
 }
 
+async function fetchPinnedLesson(card) {
+  if (!/^20(?:1[2-9]|2[3-5])-\d{1,2}\.\d$/.test(card.paper) || !/^[a-f0-9]{64}$/.test(card.sha256) ||
+      card.sha256.slice(0, 16) !== card.revision) throw new Error('教材版本不符。');
+  const url = 'https://edmund-dse-arguments.edmundeducation.workers.dev/v1/' + card.paper + '/' + card.sha256 + '.json';
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 16000);
+    try {
+      const response = await fetch(url, { signal: controller.signal, credentials: 'omit',
+        redirect: 'error', referrerPolicy: 'no-referrer', cache: attempt ? 'reload' : 'default' });
+      if (!response.ok || !response.headers.get('content-type')?.startsWith('application/json')) throw new Error('教材未能載入。');
+      const buffer = await response.arrayBuffer();
+      const bytes = new Uint8Array(await crypto.subtle.digest('SHA-256', buffer));
+      const actual = Array.from(bytes, v => v.toString(16).padStart(2, '0')).join('');
+      if (actual !== card.sha256) throw new Error('教材版本不符。');
+      return JSON.parse(new TextDecoder().decode(buffer));
+    } catch (error) {
+      if (attempt) throw error;
+    } finally { clearTimeout(timer); }
+  }
+}
+
+const pendingLessons = new WeakMap();
+const indexedLessons = new WeakSet();
+let searchTimer;
+let searchRun = 0;
+let searchStatus = '';
+
 async function loadLibrary() {
-  const [imports, editions] = await Promise.all([
-    bankJSON('import-manifest.json?v=20261021-speaking1'),
-    bankJSON('editions/catalogue.json?v=editions-3130a32dd5a1')
-  ]);
-  const originals = ['data.json','driving-data.json','self-care-data.json','mario-data.json','subtitles-data.json', ...imports.map(row => row.file)];
-  const revised = new Map(editions.filter(row => row.original).map(row => [row.original, row]));
-  const roster = originals.map(file => revised.get(file) || {file});
-  roster.push(...editions.filter(row => !row.original));
-  const modules = await Promise.all(roster.map(async row => {
-    const module = await bankJSON(row.file + '?v=' + (row.revision || '20261021-speaking1'));
-    if (row.id && module.id !== row.id) throw new Error('教材編號不符，請重新載入。');
-    return module;
-  }));
-  if (new Set(modules.map(item => item.id)).size !== modules.length) throw new Error('教材編號重複。');
-  return modules;
+  const cards = await bankJSON('editions/library.json?v=editions-1f199d084dbd');
+  if (!cards.length || new Set(cards.map(row => row.id)).size !== cards.length) {
+    throw new Error('教材目錄未能載入，請重試。');
+  }
+  return cards;
+}
+
+// Share a download between an active search and a student choosing that lesson.
+// Keep the search text, but allow the parsed lesson to be freed after use.
+function loadLesson(card) {
+  if (!pendingLessons.has(card)) {
+    const raw = card.sha256 ? fetchPinnedLesson(card) : bankJSON(card.file + '?v=' + card.revision);
+    const request = raw.then(lesson => {
+      if (card.id !== lesson.id) throw new Error('教材編號不符，請重新載入。');
+      return lesson;
+    }).finally(() => pendingLessons.delete(card));
+    pendingLessons.set(card, request);
+  }
+  return pendingLessons.get(card);
+}
+function queueFullSearch() {
+  clearTimeout(searchTimer);
+  const run = ++searchRun;
+  const cards = state.modules;
+  const todo = cards.map((card, i) => i).filter(i => !indexedLessons.has(cards[i]));
+  searchStatus = '';
+  if (!state.searchQuery.trim() || !todo.length) return;
+  searchStatus = '正在搜尋其餘教材…';
+  searchTimer = setTimeout(async () => {
+    // Index the selected year first. A new request stops the previous queue.
+    const active = () => run === searchRun && state.modules === cards && !!$('#global-search');
+    const local = i => moduleYear(cards[i]) === state.selectedYear ? 0 : 1;
+    todo.sort((a,b) => local(a)-local(b));
+    let failed = 0;
+    while (active() && todo.length) {
+      await Promise.all(todo.splice(0, 4).map(async i => {
+        try {
+          const lesson = await loadLesson(cards[i]);
+          if (state.modules === cards) indexLesson(i, lesson);
+        } catch { failed++; }
+      }));
+      if (!active()) return;
+      searchStatus = todo.length ? '正在搜尋其餘教材…' : failed ? '部分教材暫時無法搜尋，請稍後再試。' : '';
+      // Do not move a result under the pointer while the student is choosing it.
+      renderSearchResults();
+    }
+  }, 300);
 }
 
 // Only the small subset used for study notes. All text is escaped before formatting.
@@ -144,13 +204,14 @@ async function start() {
   try {
     state.modules = await loadLibrary();
     buildSearchIndex();
-    state.moduleIndex = 0;
-    state.data = state.modules[0];
-    state.progress = await rpc('dse_argument_state', { p_student_token: state.token, p_module_id: state.data.id }) || {};
-    state.view = 'home';
     const paper = new URLSearchParams(location.search).get('paper');
-    const selected = paper ? state.modules.findIndex(m => m.paperKey === paper) : -1;
-    if (selected >= 0) { state.selectedYear = moduleYear(state.modules[selected]); await selectModule(selected); return; }
+    const selected = paper ? state.modules.findIndex(m => m.paper === paper) : -1;
+    state.moduleIndex = selected >= 0 ? selected : 0;
+    state.data = await loadLesson(state.modules[state.moduleIndex]);
+    indexLesson(state.moduleIndex, state.data);
+    state.progress = await rpc('dse_argument_state', { p_student_token: state.token, p_module_id: state.data.id }) || {};
+    state.view = selected >= 0 ? 'module' : 'home';
+    if (selected >= 0) state.selectedYear = moduleYear(state.modules[selected]);
     render();
   } catch (error) {
     app.innerHTML = `<div class="error-card" role="alert">${esc(error.message)} <button type="button" data-retry>重試</button></div>`;
@@ -158,11 +219,15 @@ async function start() {
 }
 
 async function selectModule(index, destination = null) {
-  const module = state.modules[index];
-  if (!module) return;
+  const card = state.modules[index];
+  if (!card) return;
   app.innerHTML = '<div class="loading" role="status"><span></span>正在載入模組…</div>';
   try {
+    const module = state.data?.id === card.id ? state.data : await loadLesson(card);
+    if (state.modules[index] !== card) return;
+    indexLesson(index, module);
     const progress = await rpc('dse_argument_state', { p_student_token: state.token, p_module_id: module.id }) || {};
+    if (state.modules[index] !== card) return;
     state.moduleIndex = index;
     state.data = module;
     state.progress = progress;
@@ -382,40 +447,54 @@ function moduleYear(module) {
   return year >= 2012 && year <= 2026 ? year : null;
 }
 function moduleDisplayTitle(module) {
+  if (module.paper) return module.paper.split('-')[1] + ' ' + module.heroTitle;
   return String(module.title).replace(/^\s*20\d{2}\s*(?:[·.]\s*)?/, '');
 }
 function normalizeSearch(value) { return String(value ?? '').normalize('NFKC').toLocaleLowerCase(); }
 function buildSearchIndex() {
+  state.searchIndex = [];
+  state.modules.forEach((module, moduleIndex) => {
+    const moduleLabel = moduleDisplayTitle(module);
+    const headings = [module.heroTitle, ...module.prompts];
+    headings.forEach((label,i) => {
+      const sectionId = i <= 3 ? 'A'+i : 'B'+(i-3);
+      state.searchIndex.push({ moduleIndex, label: i ? label : moduleLabel,
+        type: !i ? '模組' : i <= 3 ? '小組討論' : '個人回應',
+        preview: i ? moduleLabel : module.heroTitle, view: !i ? 'module' : i <= 3 ? 'group' : 'response',
+        sectionId: i ? sectionId : undefined,
+        text: normalizeSearch([module.paper, module.title, label].join(' ')) });
+    });
+  });
+}
+function indexLesson(moduleIndex, module) {
+  const card = state.modules[moduleIndex];
+  if (indexedLessons.has(card)) return;
   const records = [];
   const add = (moduleIndex, type, label, preview, view, destination = {}, more = '') => {
     records.push({ moduleIndex, type, label, preview, view, ...destination, text: normalizeSearch([label, preview, more].join(' ')) });
   };
-  state.modules.forEach((module, moduleIndex) => {
-    const moduleLabel = moduleDisplayTitle(module);
-    add(moduleIndex, '模組', moduleLabel, module.heroTitle || '', 'module', {}, module.title);
-    for (const [view, sections] of [['group', module.groups], ['response', module.responses]]) {
-      for (const section of sections) {
-        add(moduleIndex, view === 'group' ? '小組討論' : '個人回應', section.question, moduleLabel, view, { sectionId: section.id }, section.angles.join(' '));
-        for (const argument of section.arguments) {
-          const glossary = argument.glossary.map(term => `${term.english} ${term.chinese}`).join(' ');
-          add(moduleIndex, '論點與詞彙', argument.title, `${section.question} · ${argument.angle}`, view,
-            { sectionId: section.id, argumentId: argument.id }, `${argument.description} ${glossary} ${argument.englishDemo || ''} ${argument.ask || ''}`);
-        }
-        for (const sample of section.samples || []) {
-          add(moduleIndex, '示範回應', section.question, sample.text, view, { sectionId: section.id }, sample.label);
-        }
+  for (const [view, sections] of [['group', module.groups], ['response', module.responses]]) {
+    for (const section of sections) {
+      for (const argument of section.arguments) {
+        const glossary = argument.glossary.map(term => `${term.english} ${term.chinese}`).join(' ');
+        add(moduleIndex, '論點與詞彙', argument.title, `${section.question} · ${argument.angle}`, view,
+          { sectionId: section.id, argumentId: argument.id }, `${argument.description} ${glossary} ${argument.englishDemo || ''} ${argument.ask || ''}`);
+      }
+      for (const sample of section.samples || []) {
+        add(moduleIndex, '示範回應', section.question, sample.text, view, { sectionId: section.id }, sample.label);
       }
     }
-    for (const structure of module.structures) {
-      add(moduleIndex, '討論句式', structure.english, structure.purpose, 'group',
-        { sectionId: module.groups[0].id, structureNumber: structure.number });
-    }
-    module.synonyms.forEach((entry, synonymIndex) => {
-      add(moduleIndex, '同義詞', entry.keyword, `${entry.chinese} · ${entry.alternatives.join(' · ')}`, 'synonym',
-        { synonymIndex }, entry.category + ' ' + (entry.note || ''));
-    });
+  }
+  for (const structure of module.structures) {
+    add(moduleIndex, '討論句式', structure.english, structure.purpose, 'group',
+      { sectionId: module.groups[0].id, structureNumber: structure.number });
+  }
+  module.synonyms.forEach((entry, synonymIndex) => {
+    add(moduleIndex, '同義詞', entry.keyword, `${entry.chinese} · ${entry.alternatives.join(' · ')}`, 'synonym',
+      { synonymIndex }, entry.category + ' ' + (entry.note || ''));
   });
-  state.searchIndex = records;
+  state.searchIndex.push(...records);
+  indexedLessons.add(card);
 }
 function renderSearchResults() {
   const browser = $('#year-browser');
@@ -428,13 +507,14 @@ function renderSearchResults() {
   const tokens = query.split(/\s+/).filter(Boolean);
   state.searchMatches = state.searchIndex.filter(record => tokens.every(token => record.text.includes(token)));
   const shown = state.searchMatches.slice(0, state.searchLimit);
-  panel.innerHTML = `<div class="search-results__head"><span class="eyebrow">SEARCH RESULTS</span><strong>${state.searchMatches.length} 項結果</strong></div>${shown.length ? `<div class="search-results__list">${shown.map((record, index) => `<button type="button" class="search-result" data-search-result="${index}"><span class="search-result__meta">${esc(moduleDisplayTitle(state.modules[record.moduleIndex]))} · ${esc(record.type)}</span><strong>${esc(record.label)}</strong><small>${esc(record.preview.slice(0, 132))}</small></button>`).join('')}</div>` : '<p class="search-empty">沒有找到相符內容。請試試其他英文或中文關鍵詞。</p>'}${state.searchMatches.length > shown.length ? `<button class="search-more" type="button" data-search-more>顯示更多結果（尚有 ${state.searchMatches.length - shown.length} 項）</button>` : ''}`;
+  panel.innerHTML = `<div class="search-results__head"><span class="eyebrow">SEARCH RESULTS</span><strong>${state.searchMatches.length} 項結果</strong>${searchStatus ? '<span role="status">'+esc(searchStatus)+'</span>' : ''}</div>${shown.length ? `<div class="search-results__list">${shown.map((record, index) => `<button type="button" class="search-result" data-search-result="${index}"><span class="search-result__meta">${esc(moduleDisplayTitle(state.modules[record.moduleIndex]))} · ${esc(record.type)}</span><strong>${esc(record.label)}</strong><small>${esc(record.preview.slice(0, 132))}</small></button>`).join('')}</div>` : '<p class="search-empty">沒有找到相符內容。請試試其他英文或中文關鍵詞。</p>'}${state.searchMatches.length > shown.length ? `<button class="search-more" type="button" data-search-more>顯示更多結果（尚有 ${state.searchMatches.length - shown.length} 項）</button>` : ''}`;
 }
 function renderHome() {
   const years = Array.from({ length: 15 }, (_, index) => state.yearOrder === 'newest' ? 2026 - index : 2012 + index);
   if (state.modules.some(module => moduleYear(module) === null)) years.push(0);
   const modules = state.modules.map((module, index) => ({ module, index })).filter(({ module }) => (moduleYear(module) || 0) === state.selectedYear);
   app.innerHTML = `<div class="library-shell"><div class="section-head library-head"><div><h1>DSE 論點大全</h1><label class="library-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span class="visually-hidden">搜尋所有模組內容</span><input id="global-search" type="search" value="${esc(state.searchQuery)}" placeholder="搜尋所有模組、論點、詞彙、句式…" autocomplete="off"></label></div><button class="outline-button" type="button" data-bookmarks>☆ 我的書籤</button><button class="outline-button" type="button" data-recordings>我的錄音</button></div><section class="search-results" id="search-results" aria-live="polite" hidden></section><div id="year-browser"><div class="year-toolbar"><div><h2>按年份選擇</h2></div><button class="year-order" type="button" data-year-order aria-label="切換年份排序">${state.yearOrder === 'newest' ? '2026 → 2012' : '2012 → 2026'} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h12l-3-3m3 3-3 3M17 17H5l3-3m-3 3 3 3"/></svg></button></div><nav class="year-filter" aria-label="選擇 DSE 年份">${years.map(year => { const count = state.modules.filter(module => (moduleYear(module) || 0) === year).length; return `<button type="button" data-year="${year}" aria-pressed="${year === state.selectedYear}" class="year-button ${year === state.selectedYear ? 'is-active' : ''}"><strong>${year || '年份未註明'}</strong>${count ? `<small>${count} 個模組</small>` : '<small>—</small>'}</button>`; }).join('')}</nav><section class="year-results" aria-labelledby="selected-year-title"><div class="year-results__head"><div><span class="eyebrow">SELECTED YEAR</span><h2 id="selected-year-title">${state.selectedYear || '年份未註明'}</h2></div><span>${modules.length} 個模組</span></div>${modules.length ? `<div class="module-list">${modules.map(({ module, index }) => `<button class="module-card" type="button" data-module="${index}" aria-label="開啟 ${esc(module.title)}"><strong>${esc(moduleDisplayTitle(module))}</strong><span class="module-card__arrow">${arrow}</span></button>`).join('')}</div>` : '<p class="year-empty">此年份暫未加入練習模組。</p>'}</section></div></div>`;
+  queueFullSearch();
   renderSearchResults();
 }
 function renderModule() {
@@ -740,6 +820,7 @@ app.addEventListener('input', event => {
   if (event.target?.id === 'global-search') {
     state.searchQuery = event.target.value;
     state.searchLimit = 40;
+    queueFullSearch();
     renderSearchResults();
     return;
   }
@@ -806,6 +887,7 @@ app.addEventListener('pointerdown', event => {
 $('#login-form').addEventListener('submit', login);
 $('#logout').addEventListener('click', () => {
   stopReading();
+  clearTimeout(searchTimer); searchRun++; state.searchIndex = []; state.searchMatches = []; state.searchQuery = '';
   state.token = ''; state.name = ''; state.modules = []; state.moduleIndex = 0; state.data = null; state.progress = {}; state.pick = null;
   try { sessionStorage.removeItem(sessionKey); } catch { /* Ignore full or blocked storage. */ }
   try { window.EdmundSystemNav?.forgetStudentSession?.(); } catch { /* Full storage must not prevent logout. */ }
