@@ -60,7 +60,7 @@ test("portal exposes the complete eight-page Proverb flow and first-card bookmar
   assert.match(html, /TIME SPENT/i);
   assert.match(html, /proverb-system-data\.js\?v=20261028-nextnine1/);
   assert.match(html, /shared-answer-comparison\.js\?v=20260812-1/);
-  assert.match(html, /proverb-system\.js\?v=20261229-4/);
+  assert.match(html, /proverb-system\.js\?v=20261229-5/);
   assert.match(html, /media-src [^;]*https:\/\/edmund-neural-audio\.edmundeducation\.workers\.dev/);
   assert.match(html, /<script defer src="shared-speaking-practice\.js\?v=20261111-audio-reliability1"><\/script>/);
   assert.doesNotMatch(html, /<script[^>]+src="[^"]*lamejs/i);
