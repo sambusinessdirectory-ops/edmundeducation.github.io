@@ -84166,6 +84166,1166 @@ export const HOMEWORK_RESOURCE_CATALOG = Object.freeze([
     "url": "sentence-structure.html?lesson=ss345"
   },
   {
+    "id": "sentence:ss346",
+    "type": "sentence-structure",
+    "ordinal": 346,
+    "label": "#346 · 「Before I knew it」表達「還未回過神來，已經……」",
+    "detail": "Sentence Structure #346 · Using “Before I knew it” to show how quickly things changed",
+    "url": "sentence-structure.html?lesson=ss346"
+  },
+  {
+    "id": "sentence:ss347",
+    "type": "sentence-structure",
+    "ordinal": 347,
+    "label": "#347 · 「found oneself + V-ing」發現自己不知不覺在做某事",
+    "detail": "Sentence Structure #347 · Using “found oneself + V-ing” to describe an unexpected action",
+    "url": "sentence-structure.html?lesson=ss347"
+  },
+  {
+    "id": "sentence:ss348",
+    "type": "sentence-structure",
+    "ordinal": 348,
+    "label": "#348 · 「ended up + V-ing」交代事情最後的結果",
+    "detail": "Sentence Structure #348 · Using “ended up + V-ing” to describe what happened in the end",
+    "url": "sentence-structure.html?lesson=ss348"
+  },
+  {
+    "id": "sentence:ss349",
+    "type": "sentence-structure",
+    "ordinal": 349,
+    "label": "#349 · 「Were it not for + 名詞」假設現在少了某個因素",
+    "detail": "Sentence Structure #349 · Using “Were it not for” to imagine the present without something",
+    "url": "sentence-structure.html?lesson=ss349"
+  },
+  {
+    "id": "sentence:ss350",
+    "type": "sentence-structure",
+    "ordinal": 350,
+    "label": "#350 · 「Had it not been for + 名詞」假設當時少了某個因素",
+    "detail": "Sentence Structure #350 · Using “Had it not been for” to imagine a different past result",
+    "url": "sentence-structure.html?lesson=ss350"
+  },
+  {
+    "id": "sentence:ss351",
+    "type": "sentence-structure",
+    "ordinal": 351,
+    "label": "#351 · 「If all else fails」提出最後的辦法",
+    "detail": "Sentence Structure #351 · Using “If all else fails” to suggest a last resort",
+    "url": "sentence-structure.html?lesson=ss351"
+  },
+  {
+    "id": "sentence:ss352",
+    "type": "sentence-structure",
+    "ordinal": 352,
+    "label": "#352 · 「If the worst comes to the worst」說明最壞情況下的打算",
+    "detail": "Sentence Structure #352 · Using “If the worst comes to the worst” to plan for the worst case",
+    "url": "sentence-structure.html?lesson=ss352"
+  },
+  {
+    "id": "sentence:ss353",
+    "type": "sentence-structure",
+    "ordinal": 353,
+    "label": "#353 · 「If X is anything to go by」根據線索作推測",
+    "detail": "Sentence Structure #353 · Using “If X is anything to go by” to draw a tentative conclusion",
+    "url": "sentence-structure.html?lesson=ss353"
+  },
+  {
+    "id": "sentence:ss354",
+    "type": "sentence-structure",
+    "ordinal": 354,
+    "label": "#354 · 「If history is any guide」參考往事作預測",
+    "detail": "Sentence Structure #354 · Using “If history is any guide” to make a prediction from past experience",
+    "url": "sentence-structure.html?lesson=ss354"
+  },
+  {
+    "id": "sentence:ss355",
+    "type": "sentence-structure",
+    "ordinal": 355,
+    "label": "#355 · 「on the off chance that」機會雖小，仍想試一試",
+    "detail": "Sentence Structure #355 · Using “on the off chance that” to act on a small possibility",
+    "url": "sentence-structure.html?lesson=ss355"
+  },
+  {
+    "id": "sentence:ss356",
+    "type": "sentence-structure",
+    "ordinal": 356,
+    "label": "#356 · 「Come what may」表達無論發生甚麼事也不會改變的決心",
+    "detail": "Sentence Structure #356 · Using “Come what may” to express firm resolve",
+    "url": "sentence-structure.html?lesson=ss356"
+  },
+  {
+    "id": "sentence:ss357",
+    "type": "sentence-structure",
+    "ordinal": 357,
+    "label": "#357 · 「Is there any chance you could …?」試探對方能否幫忙",
+    "detail": "Sentence Structure #357 · Using “Is there any chance you could …?” to make a tentative request",
+    "url": "sentence-structure.html?lesson=ss357"
+  },
+  {
+    "id": "sentence:ss358",
+    "type": "sentence-structure",
+    "ordinal": 358,
+    "label": "#358 · 「Would you be so kind as to …?」提出正式而有禮的請求",
+    "detail": "Sentence Structure #358 · Using “Would you be so kind as to …?” to make a formal request",
+    "url": "sentence-structure.html?lesson=ss358"
+  },
+  {
+    "id": "sentence:ss359",
+    "type": "sentence-structure",
+    "ordinal": 359,
+    "label": "#359 · 「Could I trouble you to …?」客氣地請人幫忙",
+    "detail": "Sentence Structure #359 · Using “Could I trouble you to …?” to ask a favour",
+    "url": "sentence-structure.html?lesson=ss359"
+  },
+  {
+    "id": "sentence:ss360",
+    "type": "sentence-structure",
+    "ordinal": 360,
+    "label": "#360 · 「How would you feel about + V-ing?」徵詢對方對建議的看法",
+    "detail": "Sentence Structure #360 · Using “How would you feel about + V-ing?” to sound someone out",
+    "url": "sentence-structure.html?lesson=ss360"
+  },
+  {
+    "id": "sentence:ss361",
+    "type": "sentence-structure",
+    "ordinal": 361,
+    "label": "#361 · 「What do you say to + V-ing?」提議一起做某事",
+    "detail": "Sentence Structure #361 · Using “What do you say to + V-ing?” to suggest a shared activity",
+    "url": "sentence-structure.html?lesson=ss361"
+  },
+  {
+    "id": "sentence:ss362",
+    "type": "sentence-structure",
+    "ordinal": 362,
+    "label": "#362 · 「I would appreciate it if …」有禮地請對方配合",
+    "detail": "Sentence Structure #362 · Using “I would appreciate it if …” to ask for cooperation",
+    "url": "sentence-structure.html?lesson=ss362"
+  },
+  {
+    "id": "sentence:ss363",
+    "type": "sentence-structure",
+    "ordinal": 363,
+    "label": "#363 · 「I would be grateful if …」提出請求並預先致謝",
+    "detail": "Sentence Structure #363 · Using “I would be grateful if …” to thank someone in advance",
+    "url": "sentence-structure.html?lesson=ss363"
+  },
+  {
+    "id": "sentence:ss364",
+    "type": "sentence-structure",
+    "ordinal": 364,
+    "label": "#364 · 「There is no harm in + V-ing」建議不妨試一試",
+    "detail": "Sentence Structure #364 · Using “There is no harm in + V-ing” to suggest giving something a try",
+    "url": "sentence-structure.html?lesson=ss364"
+  },
+  {
+    "id": "sentence:ss365",
+    "type": "sentence-structure",
+    "ordinal": 365,
+    "label": "#365 · 「You would do well to …」提出經過考慮的忠告",
+    "detail": "Sentence Structure #365 · Using “You would do well to …” to give considered advice",
+    "url": "sentence-structure.html?lesson=ss365"
+  },
+  {
+    "id": "sentence:ss366",
+    "type": "sentence-structure",
+    "ordinal": 366,
+    "label": "#366 · 「You would be better off + V-ing」建議對方選擇較有利的做法",
+    "detail": "Sentence Structure #366 · Using “You would be better off” to recommend a better choice",
+    "url": "sentence-structure.html?lesson=ss366"
+  },
+  {
+    "id": "sentence:ss367",
+    "type": "sentence-structure",
+    "ordinal": 367,
+    "label": "#367 · 「cannot help + V-ing」表示忍不住做某事",
+    "detail": "Sentence Structure #367 · Using “cannot help + V-ing” for an involuntary reaction",
+    "url": "sentence-structure.html?lesson=ss367"
+  },
+  {
+    "id": "sentence:ss368",
+    "type": "sentence-structure",
+    "ordinal": 368,
+    "label": "#368 · 「cannot bring oneself to + 動詞」表示過不了自己那一關",
+    "detail": "Sentence Structure #368 · Using “cannot bring oneself to” for an emotional barrier to action",
+    "url": "sentence-structure.html?lesson=ss368"
+  },
+  {
+    "id": "sentence:ss369",
+    "type": "sentence-structure",
+    "ordinal": 369,
+    "label": "#369 · 「would not dream of + V-ing」表示絕不會考慮做某事",
+    "detail": "Sentence Structure #369 · Using “would not dream of” to rule out an action completely",
+    "url": "sentence-structure.html?lesson=ss369"
+  },
+  {
+    "id": "sentence:ss370",
+    "type": "sentence-structure",
+    "ordinal": 370,
+    "label": "#370 · 「have no intention of + V-ing」表明無意做某事",
+    "detail": "Sentence Structure #370 · Using “have no intention of” to deny an intention",
+    "url": "sentence-structure.html?lesson=ss370"
+  },
+  {
+    "id": "sentence:ss371",
+    "type": "sentence-structure",
+    "ordinal": 371,
+    "label": "#371 · 「have every intention of + V-ing」表明堅定的意向",
+    "detail": "Sentence Structure #371 · Using “have every intention of + V-ing” to state a firm intention",
+    "url": "sentence-structure.html?lesson=ss371"
+  },
+  {
+    "id": "sentence:ss372",
+    "type": "sentence-structure",
+    "ordinal": 372,
+    "label": "#372 · 「be in no hurry to + 動詞」表示不急於做某事",
+    "detail": "Sentence Structure #372 · Using “be in no hurry to …” to show willingness to wait",
+    "url": "sentence-structure.html?lesson=ss372"
+  },
+  {
+    "id": "sentence:ss373",
+    "type": "sentence-structure",
+    "ordinal": 373,
+    "label": "#373 · 「know better than to + 動詞」懂得避免不明智的行為",
+    "detail": "Sentence Structure #373 · Using “know better than to …” to show good judgement",
+    "url": "sentence-structure.html?lesson=ss373"
+  },
+  {
+    "id": "sentence:ss374",
+    "type": "sentence-structure",
+    "ordinal": 374,
+    "label": "#374 · 「be at a loss to + 動詞」表示困惑或不知如何回答",
+    "detail": "Sentence Structure #374 · Using “be at a loss to …” to express puzzlement",
+    "url": "sentence-structure.html?lesson=ss374"
+  },
+  {
+    "id": "sentence:ss375",
+    "type": "sentence-structure",
+    "ordinal": 375,
+    "label": "#375 · 「stand to gain / lose」指出可能得到或失去甚麼",
+    "detail": "Sentence Structure #375 · Using “stand to gain” and “stand to lose” to weigh possible outcomes",
+    "url": "sentence-structure.html?lesson=ss375"
+  },
+  {
+    "id": "sentence:ss376",
+    "type": "sentence-structure",
+    "ordinal": 376,
+    "label": "#376 · 「run the risk of + V-ing」指出某個做法帶來的風險",
+    "detail": "Sentence Structure #376 · Using “run the risk of” to identify a possible unwanted result",
+    "url": "sentence-structure.html?lesson=ss376"
+  },
+  {
+    "id": "sentence:ss377",
+    "type": "sentence-structure",
+    "ordinal": 377,
+    "label": "#377 · 「At issue is / are」點出爭議所在",
+    "detail": "Sentence Structure #377 · Using “At issue is” and “At issue are” to identify a disputed point",
+    "url": "sentence-structure.html?lesson=ss377"
+  },
+  {
+    "id": "sentence:ss378",
+    "type": "sentence-structure",
+    "ordinal": 378,
+    "label": "#378 · 「nothing more than」表示只不過是",
+    "detail": "Sentence Structure #378 · Using “nothing more than” to say what something really amounts to",
+    "url": "sentence-structure.html?lesson=ss378"
+  },
+  {
+    "id": "sentence:ss379",
+    "type": "sentence-structure",
+    "ordinal": 379,
+    "label": "#379 · 「want / ask for / hope for nothing more than」表達唯一的心願或要求",
+    "detail": "Sentence Structure #379 · Using “nothing more than” to express a single wish or request",
+    "url": "sentence-structure.html?lesson=ss379"
+  },
+  {
+    "id": "sentence:ss380",
+    "type": "sentence-structure",
+    "ordinal": 380,
+    "label": "#380 · 「little more than」表示只比某事物多一點",
+    "detail": "Sentence Structure #380 · Using “little more than” to show how little something amounts to",
+    "url": "sentence-structure.html?lesson=ss380"
+  },
+  {
+    "id": "sentence:ss381",
+    "type": "sentence-structure",
+    "ordinal": 381,
+    "label": "#381 · 「more than just」說明事物還有其他意義或作用",
+    "detail": "Sentence Structure #381 · Using “more than just” to show an additional role or value",
+    "url": "sentence-structure.html?lesson=ss381"
+  },
+  {
+    "id": "sentence:ss382",
+    "type": "sentence-structure",
+    "ordinal": 382,
+    "label": "#382 · 「no more than」與「not more than」表示數量少或訂明上限",
+    "detail": "Sentence Structure #382 · Using “no more than” and “not more than” for small quantities and upper limits",
+    "url": "sentence-structure.html?lesson=ss382"
+  },
+  {
+    "id": "sentence:ss383",
+    "type": "sentence-structure",
+    "ordinal": 383,
+    "label": "#383 · 「no less than」、「no fewer than」與「not less than」強調數量之多或訂明下限",
+    "detail": "Sentence Structure #383 · Using “no less than”, “no fewer than” and “not less than” for large quantities and minimums",
+    "url": "sentence-structure.html?lesson=ss383"
+  },
+  {
+    "id": "sentence:ss384",
+    "type": "sentence-structure",
+    "ordinal": 384,
+    "label": "#384 · 「no less + 形容詞 + than」表示程度毫不遜色",
+    "detail": "Sentence Structure #384 · Using “no less + adjective + than” to show that something measures up",
+    "url": "sentence-structure.html?lesson=ss384"
+  },
+  {
+    "id": "sentence:ss385",
+    "type": "sentence-structure",
+    "ordinal": 385,
+    "label": "#385 · 「X is no more A than Y is B」用類比否定一個說法",
+    "detail": "Sentence Structure #385 · Using “X is no more A than Y is B” to reject a claim by analogy",
+    "url": "sentence-structure.html?lesson=ss385"
+  },
+  {
+    "id": "sentence:ss386",
+    "type": "sentence-structure",
+    "ordinal": 386,
+    "label": "#386 · 「not so much as / without so much as」表示連最基本的動作也沒有做",
+    "detail": "Sentence Structure #386 · Using “not so much as” and “without so much as” to stress an omission",
+    "url": "sentence-structure.html?lesson=ss386"
+  },
+  {
+    "id": "sentence:ss387",
+    "type": "sentence-structure",
+    "ordinal": 387,
+    "label": "#387 · 「It pains + 人」表達難過之情",
+    "detail": "Sentence Structure #387 · Using “It pains” to express distress about an action or a fact",
+    "url": "sentence-structure.html?lesson=ss387"
+  },
+  {
+    "id": "sentence:ss388",
+    "type": "sentence-structure",
+    "ordinal": 388,
+    "label": "#388 · 「take no pleasure in」表示對某事毫無樂趣可言",
+    "detail": "Sentence Structure #388 · Using “take no pleasure in” to express a lack of enjoyment",
+    "url": "sentence-structure.html?lesson=ss388"
+  },
+  {
+    "id": "sentence:ss389",
+    "type": "sentence-structure",
+    "ordinal": 389,
+    "label": "#389 · 「I regret to inform / tell you that」婉轉地通知對方壞消息",
+    "detail": "Sentence Structure #389 · Using “I regret to inform you” or “I regret to tell you” to give bad news",
+    "url": "sentence-structure.html?lesson=ss389"
+  },
+  {
+    "id": "sentence:ss390",
+    "type": "sentence-structure",
+    "ordinal": 390,
+    "label": "#390 · 「I hate to say / admit it, but」引出不太願意說的話",
+    "detail": "Sentence Structure #390 · Using “I hate to say it, but” or “I hate to admit it, but” to speak reluctantly",
+    "url": "sentence-structure.html?lesson=ss390"
+  },
+  {
+    "id": "sentence:ss391",
+    "type": "sentence-structure",
+    "ordinal": 391,
+    "label": "#391 · 「It came as a shock / surprise / relief to learn that …」交代得知消息時的感受",
+    "detail": "Sentence Structure #391 · Using “It came as a shock, surprise or relief to learn that …” to describe a reaction to news",
+    "url": "sentence-structure.html?lesson=ss391"
+  },
+  {
+    "id": "sentence:ss392",
+    "type": "sentence-structure",
+    "ordinal": 392,
+    "label": "#392 · 「Much to …」強調某事令人驚訝、寬慰或失望",
+    "detail": "Sentence Structure #392 · Using “Much to …” to highlight surprise, relief or disappointment",
+    "url": "sentence-structure.html?lesson=ss392"
+  },
+  {
+    "id": "sentence:ss393",
+    "type": "sentence-structure",
+    "ordinal": 393,
+    "label": "#393 · 「It never occurred to … that …」表示從沒想到某事",
+    "detail": "Sentence Structure #393 · Using “It never occurred to … that …” for a thought that never crossed someone's mind",
+    "url": "sentence-structure.html?lesson=ss393"
+  },
+  {
+    "id": "sentence:ss394",
+    "type": "sentence-structure",
+    "ordinal": 394,
+    "label": "#394 · 「It dawned on … that …」表示終於或突然明白某事",
+    "detail": "Sentence Structure #394 · Using “It dawned on … that …” to describe a realisation",
+    "url": "sentence-structure.html?lesson=ss394"
+  },
+  {
+    "id": "sentence:ss395",
+    "type": "sentence-structure",
+    "ordinal": 395,
+    "label": "#395 · 「It strikes … that …」說出從觀察得來的印象",
+    "detail": "Sentence Structure #395 · Using “It strikes … that …” to share an impression",
+    "url": "sentence-structure.html?lesson=ss395"
+  },
+  {
+    "id": "sentence:ss396",
+    "type": "sentence-structure",
+    "ordinal": 396,
+    "label": "#396 · 「be inclined to think / believe that」提出尚未肯定的看法",
+    "detail": "Sentence Structure #396 · Using “be inclined to think” or “be inclined to believe” for a tentative judgement",
+    "url": "sentence-structure.html?lesson=ss396"
+  },
+  {
+    "id": "sentence:ss397",
+    "type": "sentence-structure",
+    "ordinal": 397,
+    "label": "#397 · 「was / were under the impression that」回顧當時的理解",
+    "detail": "Sentence Structure #397 · Reporting an earlier belief with “was or were under the impression that”",
+    "url": "sentence-structure.html?lesson=ss397"
+  },
+  {
+    "id": "sentence:ss398",
+    "type": "sentence-structure",
+    "ordinal": 398,
+    "label": "#398 · 「For all I know」等句型表達不能排除的可能",
+    "detail": "Sentence Structure #398 · Expressing uncertainty with “For all” followed by a subject and “know” or “knows”",
+    "url": "sentence-structure.html?lesson=ss398"
+  },
+  {
+    "id": "sentence:ss399",
+    "type": "sentence-structure",
+    "ordinal": 399,
+    "label": "#399 · 「My understanding is that」說明目前的理解",
+    "detail": "Sentence Structure #399 · Explaining a current interpretation with “My understanding is that”",
+    "url": "sentence-structure.html?lesson=ss399"
+  },
+  {
+    "id": "sentence:ss400",
+    "type": "sentence-structure",
+    "ordinal": 400,
+    "label": "#400 · 「I take it that」向對方確認推斷",
+    "detail": "Sentence Structure #400 · Inviting confirmation of an inference with “I take it that”",
+    "url": "sentence-structure.html?lesson=ss400"
+  },
+  {
+    "id": "sentence:ss401",
+    "type": "sentence-structure",
+    "ordinal": 401,
+    "label": "#401 · 「was / were led to believe that …」交代當初為何會這樣相信",
+    "detail": "Sentence Structure #401 · Using “was / were led to believe that …” to explain a past belief",
+    "url": "sentence-structure.html?lesson=ss401"
+  },
+  {
+    "id": "sentence:ss402",
+    "type": "sentence-structure",
+    "ordinal": 402,
+    "label": "#402 · 「am / is / are not convinced that …」對預測有所保留",
+    "detail": "Sentence Structure #402 · Using “am / is / are not convinced that …” to question a prediction",
+    "url": "sentence-structure.html?lesson=ss402"
+  },
+  {
+    "id": "sentence:ss403",
+    "type": "sentence-structure",
+    "ordinal": 403,
+    "label": "#403 · 「was / were not convinced that …」回顧當時對解釋的疑問",
+    "detail": "Sentence Structure #403 · Using “was / were not convinced that …” to report past doubts",
+    "url": "sentence-structure.html?lesson=ss403"
+  },
+  {
+    "id": "sentence:ss404",
+    "type": "sentence-structure",
+    "ordinal": 404,
+    "label": "#404 · 「fail to see why / how …」質疑理由或做法",
+    "detail": "Sentence Structure #404 · Using “fail to see why / how …” to challenge a reason or method",
+    "url": "sentence-structure.html?lesson=ss404"
+  },
+  {
+    "id": "sentence:ss405",
+    "type": "sentence-structure",
+    "ordinal": 405,
+    "label": "#405 · 「It is beyond … why / how …」表示怎也想不明白",
+    "detail": "Sentence Structure #405 · Using “It is beyond … why / how …” to express bewilderment",
+    "url": "sentence-structure.html?lesson=ss405"
+  },
+  {
+    "id": "sentence:ss406",
+    "type": "sentence-structure",
+    "ordinal": 406,
+    "label": "#406 · 「Suffice it to say that」只說足以交代情況的一點",
+    "detail": "Sentence Structure #406 · Giving just enough detail with “Suffice it to say that”",
+    "url": "sentence-structure.html?lesson=ss406"
+  },
+  {
+    "id": "sentence:ss407",
+    "type": "sentence-structure",
+    "ordinal": 407,
+    "label": "#407 · 「Make no mistake」鄭重提醒對方別誤會",
+    "detail": "Sentence Structure #407 · Preventing a misunderstanding with “Make no mistake”",
+    "url": "sentence-structure.html?lesson=ss407"
+  },
+  {
+    "id": "sentence:ss408",
+    "type": "sentence-structure",
+    "ordinal": 408,
+    "label": "#408 · 「To say that … would be an understatement」表示說得太輕",
+    "detail": "Sentence Structure #408 · Showing a description is too mild with “To say that … would be an understatement”",
+    "url": "sentence-structure.html?lesson=ss408"
+  },
+  {
+    "id": "sentence:ss409",
+    "type": "sentence-structure",
+    "ordinal": 409,
+    "label": "#409 · 「To say X is not to say Y」分清兩個說法",
+    "detail": "Sentence Structure #409 · Separating two claims with “To say X is not to say Y”",
+    "url": "sentence-structure.html?lesson=ss409"
+  },
+  {
+    "id": "sentence:ss410",
+    "type": "sentence-structure",
+    "ordinal": 410,
+    "label": "#410 · 「To acknowledge X is not to concede Y」承認一點而不作進一步讓步",
+    "detail": "Sentence Structure #410 · Accepting a point without a wider concession using “To acknowledge X is not to concede Y”",
+    "url": "sentence-structure.html?lesson=ss410"
+  },
+  {
+    "id": "sentence:ss411",
+    "type": "sentence-structure",
+    "ordinal": 411,
+    "label": "#411 · 「X is not the same as saying Y」澄清言行的意思",
+    "detail": "Sentence Structure #411 · Using “X is not the same as saying Y” to clear up a misunderstanding",
+    "url": "sentence-structure.html?lesson=ss411"
+  },
+  {
+    "id": "sentence:ss412",
+    "type": "sentence-structure",
+    "ordinal": 412,
+    "label": "#412 · 「This does not alter the fact that …」指出仍然成立的事實",
+    "detail": "Sentence Structure #412 · Using “This does not alter the fact that …” to show what remains true",
+    "url": "sentence-structure.html?lesson=ss412"
+  },
+  {
+    "id": "sentence:ss413",
+    "type": "sentence-structure",
+    "ordinal": 413,
+    "label": "#413 · 「This should not obscure the fact that …」提醒讀者別忽略另一項事實",
+    "detail": "Sentence Structure #413 · Using “This should not obscure the fact that …” to keep an important fact in view",
+    "url": "sentence-structure.html?lesson=ss413"
+  },
+  {
+    "id": "sentence:ss414",
+    "type": "sentence-structure",
+    "ordinal": 414,
+    "label": "#414 · 「The point is not whether X, but whether Y」指出真正要討論的問題",
+    "detail": "Sentence Structure #414 · Using “The point is not whether X, but whether Y” to refocus a discussion",
+    "url": "sentence-structure.html?lesson=ss414"
+  },
+  {
+    "id": "sentence:ss415",
+    "type": "sentence-structure",
+    "ordinal": 415,
+    "label": "#415 · 「To call X Y is to …」說明某種稱呼或評價的含意",
+    "detail": "Sentence Structure #415 · Using “To call X Y is to …” to explain what a label implies",
+    "url": "sentence-structure.html?lesson=ss415"
+  },
+  {
+    "id": "sentence:ss416",
+    "type": "sentence-structure",
+    "ordinal": 416,
+    "label": "#416 · 「X, if not Y」提出可能更強的評價",
+    "detail": "Sentence Structure #416 · Adding a stronger possible description with “X, if not Y”",
+    "url": "sentence-structure.html?lesson=ss416"
+  },
+  {
+    "id": "sentence:ss417",
+    "type": "sentence-structure",
+    "ordinal": 417,
+    "label": "#417 · 「if only because」提出一個已足夠的理由",
+    "detail": "Sentence Structure #417 · Giving one sufficient reason with “if only because”",
+    "url": "sentence-structure.html?lesson=ss417"
+  },
+  {
+    "id": "sentence:ss418",
+    "type": "sentence-structure",
+    "ordinal": 418,
+    "label": "#418 · 「If nothing else」指出至少有甚麼收穫",
+    "detail": "Sentence Structure #418 · Identifying a minimum benefit with “If nothing else”",
+    "url": "sentence-structure.html?lesson=ss418"
+  },
+  {
+    "id": "sentence:ss419",
+    "type": "sentence-structure",
+    "ordinal": 419,
+    "label": "#419 · 「if for no other reason than」提出一個足以支持做法的理由",
+    "detail": "Sentence Structure #419 · Giving a sufficient reason with “if for no other reason than”",
+    "url": "sentence-structure.html?lesson=ss419"
+  },
+  {
+    "id": "sentence:ss420",
+    "type": "sentence-structure",
+    "ordinal": 420,
+    "label": "#420 · 「Even assuming that」即使暫且接受某個前提",
+    "detail": "Sentence Structure #420 · Testing a conclusion with “Even assuming that”",
+    "url": "sentence-structure.html?lesson=ss420"
+  },
+  {
+    "id": "sentence:ss421",
+    "type": "sentence-structure",
+    "ordinal": 421,
+    "label": "#421 · 「Whatever else may be true」指出可以肯定的一點",
+    "detail": "Sentence Structure #421 · Using “Whatever else may be true” to single out a certainty",
+    "url": "sentence-structure.html?lesson=ss421"
+  },
+  {
+    "id": "sentence:ss422",
+    "type": "sentence-structure",
+    "ordinal": 422,
+    "label": "#422 · 「Be it A, B or C」列舉幾種情況下都適用的說法",
+    "detail": "Sentence Structure #422 · Using “Be it A, B or C” to make a point that applies to every option",
+    "url": "sentence-structure.html?lesson=ss422"
+  },
+  {
+    "id": "sentence:ss423",
+    "type": "sentence-structure",
+    "ordinal": 423,
+    "label": "#423 · 「X or no X」強調有沒有某樣東西都一樣",
+    "detail": "Sentence Structure #423 · Using “X or no X” to stress that one factor makes no difference",
+    "url": "sentence-structure.html?lesson=ss423"
+  },
+  {
+    "id": "sentence:ss424",
+    "type": "sentence-structure",
+    "ordinal": 424,
+    "label": "#424 · 「Short of …」說明不採取某一步時還有甚麼選擇",
+    "detail": "Sentence Structure #424 · Using “Short of …” to set a limit on the options left",
+    "url": "sentence-structure.html?lesson=ss424"
+  },
+  {
+    "id": "sentence:ss425",
+    "type": "sentence-structure",
+    "ordinal": 425,
+    "label": "#425 · 「on the understanding that …」交代雙方說好的條件",
+    "detail": "Sentence Structure #425 · Using “on the understanding that …” to state an agreed condition",
+    "url": "sentence-structure.html?lesson=ss425"
+  },
+  {
+    "id": "sentence:ss426",
+    "type": "sentence-structure",
+    "ordinal": 426,
+    "label": "#426 · 「As things stand」按目前情況作判斷",
+    "detail": "Sentence Structure #426 · Qualifying a judgement or plan with “As things stand”",
+    "url": "sentence-structure.html?lesson=ss426"
+  },
+  {
+    "id": "sentence:ss427",
+    "type": "sentence-structure",
+    "ordinal": 427,
+    "label": "#427 · 「On the face of it」表達表面看來的情況",
+    "detail": "Sentence Structure #427 · Qualifying a first impression with “On the face of it”",
+    "url": "sentence-structure.html?lesson=ss427"
+  },
+  {
+    "id": "sentence:ss428",
+    "type": "sentence-structure",
+    "ordinal": 428,
+    "label": "#428 · 「At first glance」和「On closer inspection」對比初看和細看所得",
+    "detail": "Sentence Structure #428 · Contrasting first impressions and findings with “At first glance” and “On closer inspection”",
+    "url": "sentence-structure.html?lesson=ss428"
+  },
+  {
+    "id": "sentence:ss429",
+    "type": "sentence-structure",
+    "ordinal": 429,
+    "label": "#429 · 「In theory」和「In practice」對比理論和實際情況",
+    "detail": "Sentence Structure #429 · Comparing expectations and actual results with “In theory” and “In practice”",
+    "url": "sentence-structure.html?lesson=ss429"
+  },
+  {
+    "id": "sentence:ss430",
+    "type": "sentence-structure",
+    "ordinal": 430,
+    "label": "#430 · 「All else being equal」假設其他條件相同",
+    "detail": "Sentence Structure #430 · Holding other conditions constant with “All else being equal”",
+    "url": "sentence-structure.html?lesson=ss430"
+  },
+  {
+    "id": "sentence:ss431",
+    "type": "sentence-structure",
+    "ordinal": 431,
+    "label": "#431 · 「With this in mind」承接上文，說明考慮後的決定",
+    "detail": "Sentence Structure #431 · Using “With this in mind” to connect a consideration to a decision",
+    "url": "sentence-structure.html?lesson=ss431"
+  },
+  {
+    "id": "sentence:ss432",
+    "type": "sentence-structure",
+    "ordinal": 432,
+    "label": "#432 · 「To that end」承接目標，說明為此採取的行動",
+    "detail": "Sentence Structure #432 · Using “To that end” to connect a goal with action",
+    "url": "sentence-structure.html?lesson=ss432"
+  },
+  {
+    "id": "sentence:ss433",
+    "type": "sentence-structure",
+    "ordinal": 433,
+    "label": "#433 · 「By the same token」把同一道理應用到另一件事",
+    "detail": "Sentence Structure #433 · Using “By the same token” to apply the same reasoning",
+    "url": "sentence-structure.html?lesson=ss433"
+  },
+  {
+    "id": "sentence:ss434",
+    "type": "sentence-structure",
+    "ordinal": 434,
+    "label": "#434 · 「More to the point」帶出更切題的一點",
+    "detail": "Sentence Structure #434 · Using “More to the point” to introduce a more relevant detail",
+    "url": "sentence-structure.html?lesson=ss434"
+  },
+  {
+    "id": "sentence:ss435",
+    "type": "sentence-structure",
+    "ordinal": 435,
+    "label": "#435 · 「All things considered」權衡各方面後作出總結",
+    "detail": "Sentence Structure #435 · Using “All things considered” to give a balanced judgement",
+    "url": "sentence-structure.html?lesson=ss435"
+  },
+  {
+    "id": "sentence:ss436",
+    "type": "sentence-structure",
+    "ordinal": 436,
+    "label": "#436 · 「Would it help if …?」詢問建議是否有幫助",
+    "detail": "Sentence Structure #436 · Asking whether a suggestion would help with “Would it help if …?”",
+    "url": "sentence-structure.html?lesson=ss436"
+  },
+  {
+    "id": "sentence:ss437",
+    "type": "sentence-structure",
+    "ordinal": 437,
+    "label": "#437 · 「Would you rather I …?」詢問對方希望我怎樣做",
+    "detail": "Sentence Structure #437 · Asking about someone else’s preference with “Would you rather I …?”",
+    "url": "sentence-structure.html?lesson=ss437"
+  },
+  {
+    "id": "sentence:ss438",
+    "type": "sentence-structure",
+    "ordinal": 438,
+    "label": "#438 · 「Am I to understand that …?」正式確認對方話中的含意",
+    "detail": "Sentence Structure #438 · Checking an implication with “Am I to understand that …?”",
+    "url": "sentence-structure.html?lesson=ss438"
+  },
+  {
+    "id": "sentence:ss439",
+    "type": "sentence-structure",
+    "ordinal": 439,
+    "label": "#439 · 「Am I right in thinking that …?」核對自己的理解",
+    "detail": "Sentence Structure #439 · Checking a detail with “Am I right in thinking that …?”",
+    "url": "sentence-structure.html?lesson=ss439"
+  },
+  {
+    "id": "sentence:ss440",
+    "type": "sentence-structure",
+    "ordinal": 440,
+    "label": "#440 · 「Would it be fair to say that …?」詢問概括的說法是否恰當",
+    "detail": "Sentence Structure #440 · Checking a summary with “Would it be fair to say that …?”",
+    "url": "sentence-structure.html?lesson=ss440"
+  },
+  {
+    "id": "sentence:ss441",
+    "type": "sentence-structure",
+    "ordinal": 441,
+    "label": "#441 · 「Let me see if I've got this right」複述對方的意思以核對理解",
+    "detail": "Sentence Structure #441 · Checking a restatement with “Let me see if I've got this right”",
+    "url": "sentence-structure.html?lesson=ss441"
+  },
+  {
+    "id": "sentence:ss442",
+    "type": "sentence-structure",
+    "ordinal": 442,
+    "label": "#442 · 「Just so we're clear」先說清楚大家的安排",
+    "detail": "Sentence Structure #442 · Confirming shared arrangements with “Just so we're clear”",
+    "url": "sentence-structure.html?lesson=ss442"
+  },
+  {
+    "id": "sentence:ss443",
+    "type": "sentence-structure",
+    "ordinal": 443,
+    "label": "#443 · 「The day / time may come when」展望可能出現的轉變",
+    "detail": "Sentence Structure #443 · Looking ahead to a possible change with “The day or time may come when”",
+    "url": "sentence-structure.html?lesson=ss443"
+  },
+  {
+    "id": "sentence:ss444",
+    "type": "sentence-structure",
+    "ordinal": 444,
+    "label": "#444 · 「The time is ripe for」表示時機已成熟",
+    "detail": "Sentence Structure #444 · Showing conditions are favourable with “The time is ripe for”",
+    "url": "sentence-structure.html?lesson=ss444"
+  },
+  {
+    "id": "sentence:ss445",
+    "type": "sentence-structure",
+    "ordinal": 445,
+    "label": "#445 · 「X is long overdue」強調某件事早就應該做了",
+    "detail": "Sentence Structure #445 · Stressing that action should have happened much earlier with “X is long overdue”",
+    "url": "sentence-structure.html?lesson=ss445"
+  },
+  {
+    "id": "sentence:ss446",
+    "type": "sentence-structure",
+    "ordinal": 446,
+    "label": "#446 · 「the next thing … knew」敍述回過神來時的情況",
+    "detail": "Sentence Structure #446 · Using “the next thing … knew” to jump to a sudden discovery",
+    "url": "sentence-structure.html?lesson=ss446"
+  },
+  {
+    "id": "sentence:ss447",
+    "type": "sentence-structure",
+    "ordinal": 447,
+    "label": "#447 · 「One moment … The next …」對照轉眼之間的變化",
+    "detail": "Sentence Structure #447 · Using “One moment … The next …” for a sudden change",
+    "url": "sentence-structure.html?lesson=ss447"
+  },
+  {
+    "id": "sentence:ss448",
+    "type": "sentence-structure",
+    "ordinal": 448,
+    "label": "#448 · 「Not a day goes by without …」強調某事每天都發生",
+    "detail": "Sentence Structure #448 · Using “Not a day goes by without …” to stress a daily occurrence",
+    "url": "sentence-structure.html?lesson=ss448"
+  },
+  {
+    "id": "sentence:ss449",
+    "type": "sentence-structure",
+    "ordinal": 449,
+    "label": "#449 · 「In the wake of …」交代一件事發生後的情況",
+    "detail": "Sentence Structure #449 · Using “In the wake of …” to describe an event’s aftermath",
+    "url": "sentence-structure.html?lesson=ss449"
+  },
+  {
+    "id": "sentence:ss450",
+    "type": "sentence-structure",
+    "ordinal": 450,
+    "label": "#450 · 「in the run-up to …」描述大事臨近時的情況",
+    "detail": "Sentence Structure #450 · Using “in the run-up to …” for the period before an event",
+    "url": "sentence-structure.html?lesson=ss450"
+  },
+  {
+    "id": "sentence:ss451",
+    "type": "sentence-structure",
+    "ordinal": 451,
+    "label": "#451 · 「until such time as」說明一項安排會維持至何時",
+    "detail": "Sentence Structure #451 · Stating when an arrangement may end with “until such time as”",
+    "url": "sentence-structure.html?lesson=ss451"
+  },
+  {
+    "id": "sentence:ss452",
+    "type": "sentence-structure",
+    "ordinal": 452,
+    "label": "#452 · 「X makes for Y」說明某個因素有助帶來的結果",
+    "detail": "Sentence Structure #452 · Linking a factor to a result with “X makes for Y”",
+    "url": "sentence-structure.html?lesson=ss452"
+  },
+  {
+    "id": "sentence:ss453",
+    "type": "sentence-structure",
+    "ordinal": 453,
+    "label": "#453 · 「lend itself to」指出某事物適合的用途",
+    "detail": "Sentence Structure #453 · Showing what something is suited to with “lend itself to”",
+    "url": "sentence-structure.html?lesson=ss453"
+  },
+  {
+    "id": "sentence:ss454",
+    "type": "sentence-structure",
+    "ordinal": 454,
+    "label": "#454 · 「have a bearing on」說明某項資料與判斷的關係",
+    "detail": "Sentence Structure #454 · Explaining relevance with “have a bearing on”",
+    "url": "sentence-structure.html?lesson=ss454"
+  },
+  {
+    "id": "sentence:ss455",
+    "type": "sentence-structure",
+    "ordinal": 455,
+    "label": "#455 · 「call … into question」指出甚麼令人產生懷疑",
+    "detail": "Sentence Structure #455 · Showing what raises doubts with “call … into question”",
+    "url": "sentence-structure.html?lesson=ss455"
+  },
+  {
+    "id": "sentence:ss456",
+    "type": "sentence-structure",
+    "ordinal": 456,
+    "label": "#456 · 「run counter to」指出做法與原則或趨勢相違背",
+    "detail": "Sentence Structure #456 · Showing a conflict with a principle or trend using “run counter to”",
+    "url": "sentence-structure.html?lesson=ss456"
+  },
+  {
+    "id": "sentence:ss457",
+    "type": "sentence-structure",
+    "ordinal": 457,
+    "label": "#457 · 「de facto + 名詞」點出實際的身分或作用",
+    "detail": "Sentence Structure #457 · Describing a role or status in practice with “de facto”",
+    "url": "sentence-structure.html?lesson=ss457"
+  },
+  {
+    "id": "sentence:ss458",
+    "type": "sentence-structure",
+    "ordinal": 458,
+    "label": "#458 · 「and vice versa」表示雙方對調也成立",
+    "detail": "Sentence Structure #458 · Reversing a relationship with “and vice versa”",
+    "url": "sentence-structure.html?lesson=ss458"
+  },
+  {
+    "id": "sentence:ss459",
+    "type": "sentence-structure",
+    "ordinal": 459,
+    "label": "#459 · 「or so I thought」回頭質疑自己原先的想法",
+    "detail": "Sentence Structure #459 · Casting doubt on an earlier belief with “or so I thought”",
+    "url": "sentence-structure.html?lesson=ss459"
+  },
+  {
+    "id": "sentence:ss460",
+    "type": "sentence-structure",
+    "ordinal": 460,
+    "label": "#460 · 「at least that was what I thought」交代當時的看法",
+    "detail": "Sentence Structure #460 · Looking back on an impression with “at least that was what I thought”",
+    "url": "sentence-structure.html?lesson=ss460"
+  },
+  {
+    "id": "sentence:ss461",
+    "type": "sentence-structure",
+    "ordinal": 461,
+    "label": "#461 · 「in the first place」追問當初的原因或提出首個理由",
+    "detail": "Sentence Structure #461 · Using “in the first place” for an original decision or a first reason",
+    "url": "sentence-structure.html?lesson=ss461"
+  },
+  {
+    "id": "sentence:ss462",
+    "type": "sentence-structure",
+    "ordinal": 462,
+    "label": "#462 · 「At first」先寫起初的情況，再交代轉變",
+    "detail": "Sentence Structure #462 · Using “At first” to show how a situation changed",
+    "url": "sentence-structure.html?lesson=ss462"
+  },
+  {
+    "id": "sentence:ss463",
+    "type": "sentence-structure",
+    "ordinal": 463,
+    "label": "#463 · 「in all but name」表示已有其實，只欠名分",
+    "detail": "Sentence Structure #463 · Using “in all but name” for a role that lacks the official title",
+    "url": "sentence-structure.html?lesson=ss463"
+  },
+  {
+    "id": "sentence:ss464",
+    "type": "sentence-structure",
+    "ordinal": 464,
+    "label": "#464 · 「in name only」表示有名無實",
+    "detail": "Sentence Structure #464 · Using “in name only” for a title or description that does not fit reality",
+    "url": "sentence-structure.html?lesson=ss464"
+  },
+  {
+    "id": "sentence:ss465",
+    "type": "sentence-structure",
+    "ordinal": 465,
+    "label": "#465 · 「For all intents and purposes」表示實際上等同",
+    "detail": "Sentence Structure #465 · Using “For all intents and purposes” to express practical equivalence",
+    "url": "sentence-structure.html?lesson=ss465"
+  },
+  {
+    "id": "sentence:ss466",
+    "type": "sentence-structure",
+    "ordinal": 466,
+    "label": "#466 · 「On paper」和「In reality」對照書面說法與實況",
+    "detail": "Sentence Structure #466 · Contrasting written claims and actual experience with “On paper” and “In reality”",
+    "url": "sentence-structure.html?lesson=ss466"
+  },
+  {
+    "id": "sentence:ss467",
+    "type": "sentence-structure",
+    "ordinal": 467,
+    "label": "#467 · 「As a practical matter」從實際情況考慮可行的做法",
+    "detail": "Sentence Structure #467 · Using “As a practical matter” to judge what is feasible",
+    "url": "sentence-structure.html?lesson=ss467"
+  },
+  {
+    "id": "sentence:ss468",
+    "type": "sentence-structure",
+    "ordinal": 468,
+    "label": "#468 · 「Technically」和「Functionally」對照正式分類與實際功能",
+    "detail": "Sentence Structure #468 · Distinguishing a formal category from an actual function with “Technically” and “Functionally”",
+    "url": "sentence-structure.html?lesson=ss468"
+  },
+  {
+    "id": "sentence:ss469",
+    "type": "sentence-structure",
+    "ordinal": 469,
+    "label": "#469 · 「The reverse is also true」表示反過來也成立",
+    "detail": "Sentence Structure #469 · Using “The reverse is also true” when a relationship holds in both directions",
+    "url": "sentence-structure.html?lesson=ss469"
+  },
+  {
+    "id": "sentence:ss470",
+    "type": "sentence-structure",
+    "ordinal": 470,
+    "label": "#470 · 「works both ways」表示雙方都要付出或都能受惠",
+    "detail": "Sentence Structure #470 · Using “works both ways” for a reciprocal duty or benefit",
+    "url": "sentence-structure.html?lesson=ss470"
+  },
+  {
+    "id": "sentence:ss471",
+    "type": "sentence-structure",
+    "ordinal": 471,
+    "label": "#471 · 「cuts both ways」表示同一件事有利也有弊",
+    "detail": "Sentence Structure #471 · Using “cuts both ways” to weigh the benefits and drawbacks of one thing",
+    "url": "sentence-structure.html?lesson=ss471"
+  },
+  {
+    "id": "sentence:ss472",
+    "type": "sentence-structure",
+    "ordinal": 472,
+    "label": "#472 · 「reinforce each other」表示兩者互相加強",
+    "detail": "Sentence Structure #472 · Using “reinforce each other” for two things that make each other stronger",
+    "url": "sentence-structure.html?lesson=ss472"
+  },
+  {
+    "id": "sentence:ss473",
+    "type": "sentence-structure",
+    "ordinal": 473,
+    "label": "#473 · 「feeds into ... which in turn feeds back into ...」說明循環影響",
+    "detail": "Sentence Structure #473 · Tracing a cycle with “feeds into” and “which in turn feeds back into”",
+    "url": "sentence-structure.html?lesson=ss473"
+  },
+  {
+    "id": "sentence:ss474",
+    "type": "sentence-structure",
+    "ordinal": 474,
+    "label": "#474 · 「both a cause and a consequence of」表示既是成因也是結果",
+    "detail": "Sentence Structure #474 · Describing something as both a cause and a consequence of another condition",
+    "url": "sentence-structure.html?lesson=ss474"
+  },
+  {
+    "id": "sentence:ss475",
+    "type": "sentence-structure",
+    "ordinal": 475,
+    "label": "#475 · 「shape each other」表示雙方互相影響發展",
+    "detail": "Sentence Structure #475 · Using “shape each other” to describe how two things influence one another",
+    "url": "sentence-structure.html?lesson=ss475"
+  },
+  {
+    "id": "sentence:ss476",
+    "type": "sentence-structure",
+    "ordinal": 476,
+    "label": "#476 · 「The opposite is true」指出事實剛好相反",
+    "detail": "Sentence Structure #476 · Correcting an assumption with “The opposite is true”",
+    "url": "sentence-structure.html?lesson=ss476"
+  },
+  {
+    "id": "sentence:ss477",
+    "type": "sentence-structure",
+    "ordinal": 477,
+    "label": "#477 · 「or so it seemed」為眼前所見保留疑問",
+    "detail": "Sentence Structure #477 · Questioning appearances with “or so it seemed”",
+    "url": "sentence-structure.html?lesson=ss477"
+  },
+  {
+    "id": "sentence:ss478",
+    "type": "sentence-structure",
+    "ordinal": 478,
+    "label": "#478 · 「or so I had been told」交代早前聽來的消息",
+    "detail": "Sentence Structure #478 · Looking back on a report with “or so I had been told”",
+    "url": "sentence-structure.html?lesson=ss478"
+  },
+  {
+    "id": "sentence:ss479",
+    "type": "sentence-structure",
+    "ordinal": 479,
+    "label": "#479 · 「or so we assumed」回顧大家未經查證的假設",
+    "detail": "Sentence Structure #479 · Reconsidering a shared assumption with “or so we assumed”",
+    "url": "sentence-structure.html?lesson=ss479"
+  },
+  {
+    "id": "sentence:ss480",
+    "type": "sentence-structure",
+    "ordinal": 480,
+    "label": "#480 · 「I was told、I am told、I have been told」轉述消息",
+    "detail": "Sentence Structure #480 · Reporting information with “I was told”, “I am told” and “I have been told”",
+    "url": "sentence-structure.html?lesson=ss480"
+  },
+  {
+    "id": "sentence:ss481",
+    "type": "sentence-structure",
+    "ordinal": 481,
+    "label": "#481 · 「or so one might think」引出看似合理的推論",
+    "detail": "Sentence Structure #481 · Questioning an obvious inference with “or so one might think”",
+    "url": "sentence-structure.html?lesson=ss481"
+  },
+  {
+    "id": "sentence:ss482",
+    "type": "sentence-structure",
+    "ordinal": 482,
+    "label": "#482 · 「at least that was the plan / idea」對照原定安排和實際發展",
+    "detail": "Sentence Structure #482 · Looking back on an intention with “at least that was the plan / idea”",
+    "url": "sentence-structure.html?lesson=ss482"
+  },
+  {
+    "id": "sentence:ss483",
+    "type": "sentence-structure",
+    "ordinal": 483,
+    "label": "#483 · 「at least that was how I understood it」說明自己當時的理解",
+    "detail": "Sentence Structure #483 · Clarifying an interpretation with “at least that was how I understood it”",
+    "url": "sentence-structure.html?lesson=ss483"
+  },
+  {
+    "id": "sentence:ss484",
+    "type": "sentence-structure",
+    "ordinal": 484,
+    "label": "#484 · 「was soon to discover」預示不久後的發現",
+    "detail": "Sentence Structure #484 · Looking ahead in a story with “was soon to discover”",
+    "url": "sentence-structure.html?lesson=ss484"
+  },
+  {
+    "id": "sentence:ss485",
+    "type": "sentence-structure",
+    "ordinal": 485,
+    "label": "#485 · 「would later learn」從過去回望日後才得知的事",
+    "detail": "Sentence Structure #485 · Looking ahead to a later revelation with “would later learn”",
+    "url": "sentence-structure.html?lesson=ss485"
+  },
+  {
+    "id": "sentence:ss486",
+    "type": "sentence-structure",
+    "ordinal": 486,
+    "label": "#486 · 「Contrary to what … had assumed」對照原先的假設和事實",
+    "detail": "Sentence Structure #486 · Contrasting an earlier assumption with the facts using “Contrary to what … had assumed”",
+    "url": "sentence-structure.html?lesson=ss486"
+  },
+  {
+    "id": "sentence:ss487",
+    "type": "sentence-structure",
+    "ordinal": 487,
+    "label": "#487 · 「In retrospect」回顧往事，重新評價當時的情況",
+    "detail": "Sentence Structure #487 · Reassessing past events with “In retrospect”",
+    "url": "sentence-structure.html?lesson=ss487"
+  },
+  {
+    "id": "sentence:ss488",
+    "type": "sentence-structure",
+    "ordinal": 488,
+    "label": "#488 · 「With hindsight」利用事後所知評價當初的決定",
+    "detail": "Sentence Structure #488 · Judging an earlier decision with “With hindsight”",
+    "url": "sentence-structure.html?lesson=ss488"
+  },
+  {
+    "id": "sentence:ss489",
+    "type": "sentence-structure",
+    "ordinal": 489,
+    "label": "#489 · 「Looking back」引出個人回憶和反思",
+    "detail": "Sentence Structure #489 · Introducing a personal reflection with “Looking back”",
+    "url": "sentence-structure.html?lesson=ss489"
+  },
+  {
+    "id": "sentence:ss490",
+    "type": "sentence-structure",
+    "ordinal": 490,
+    "label": "#490 · 「Unbeknownst to …」交代某人當時不知情的事",
+    "detail": "Sentence Structure #490 · Revealing a fact hidden from someone with “Unbeknownst to …”",
+    "url": "sentence-structure.html?lesson=ss490"
+  },
+  {
     "id": "song-appreciation:a-sky-full-of-stars",
     "type": "song-appreciation",
     "label": "A Sky Full of Stars · Coldplay",

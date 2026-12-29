@@ -55,7 +55,7 @@ const straightApostrophes = (value) => String(value || "").replaceAll("’", "'"
 
 const ids = new Set(HOMEWORK_RESOURCE_CATALOG.map((resource) => resource.id));
 assert.equal(ids.size, HOMEWORK_RESOURCE_CATALOG.length, "catalog ids must be unique");
-assert.equal(HOMEWORK_RESOURCE_CATALOG.length, 18110, "catalogue includes every released resource, student portal and Spelling module");
+assert.equal(HOMEWORK_RESOURCE_CATALOG.length, 18492, "catalogue includes every released resource, student portal and Spelling module");
 const byType = HOMEWORK_RESOURCE_CATALOG.reduce((groups, resource) => {
   (groups[resource.type] ||= []).push(resource);
   return groups;
@@ -68,7 +68,7 @@ assert.equal((byType["dse-practical-writing"] || []).length, 26, "all 13 learnin
 assert.equal((byType["dse-practical-writing"] || []).filter((resource) => resource.id.includes(":learning:")).length, 13);
 assert.equal((byType["dse-practical-writing"] || []).filter((resource) => resource.id.includes(":practice:")).length, 13);
 assert.equal((byType.speaking || []).length, 796, "all currently visible speaking exercises and nine requested mock modes should be indexed");
-assert.equal((byType["sentence-structure"] || []).length, 345, "all sentence structure lessons should be indexed");
+assert.equal((byType["sentence-structure"] || []).length, 490, "all sentence structure lessons should be indexed");
 assert.equal((byType.idiom || []).length, 138, "all Idiom lessons should be indexed");
 assert.equal((byType.proverb || []).length, 12, "all Proverb lessons should be indexed");
 assert.equal((byType["phrasal-verb"] || []).length, 329, "all Phrasal Verb lessons should be indexed");
@@ -82,7 +82,7 @@ assert.equal((byType["common-expression"] || []).length, 172, "all six Common Ex
 assert.equal((byType.listening || []).length, 80, "all 20 IELTS Listening practices and four parts should be indexed");
 assert.equal((byType.polysemy || []).length, polysemyModules.length, "all Polysemy modules should be indexed");
 assert.equal((byType["native-english"] || []).length, 466, "all Native English modules should be indexed");
-assert.equal((byType["advanced-native"] || []).length, 2623, "Advanced Native lessons must be indexed separately");
+assert.equal((byType["advanced-native"] || []).length, 2860, "Advanced Native lessons must be indexed separately");
 assert.equal((byType.spelling || []).length, 320, "every Spelling module should have a Homework link");
 const opinionFiveSpelling = HOMEWORK_RESOURCE_CATALOG.find((resource) => resource.id === "spelling:ielts-t2-whahqf:standard");
 assert.deepEqual(opinionFiveSpelling, {
@@ -184,6 +184,7 @@ assert.ok(ids.has("model-essay-memorization:task1-bar-charts:1"));
 assert.ok(ids.has("model-essay-memorization:opinion:106"));
 assert.ok(ids.has("speaking:ielts-part-2-book-1-exercise-01"));
 assert.ok(ids.has("sentence:ss345"));
+assert.equal(byType["sentence-structure"].find(item => item.id === "sentence:ss490")?.url, "sentence-structure.html?lesson=ss490");
 assert.ok(ids.has("idiom:idiom-138"));
 assert.ok(ids.has("proverb:proverb-03"));
 assert.ok(ids.has("phrasal-verb:phrasal-verb-329"));
