@@ -88,6 +88,14 @@
       "paper": "2025-4.2",
       "sha256": "f4d4c4985559e4307d4f72ff6ac986f3e90c228f48bed38119c18cd23bccc467"
     },
+    "editions/2025-4.3.json": {
+      "paper": "2025-4.3",
+      "sha256": "8a582b9221595b97aef62953255351ec54513530957331c7cc69366aa02d1e4d"
+    },
+    "editions/2025-5.1.json": {
+      "paper": "2025-5.1",
+      "sha256": "c2bccef6a547f548955d1e623c981dbe403320d99585e6fdd2afe9b9a8dfefc9"
+    },
     "mario-data.json": {
       "paper": "2025-8.2",
       "sha256": "455ff291a8cca8c72a91f1c00162cdac0212716ce3d8570c1c911c6e28e7324c"
@@ -121,6 +129,6 @@
       "sha256": "f9e55a2f965d52f5bbb3fe71cd2bf70d806df2dad164bfb52c05423c02db87a2"
     }
   },
-  "library": "63d68b7ae9388d91f4c9de12d75cd4b1b8b66f3eac059c113957e6399753b292",
+  "library": "fb044acc7c9b4cd337c882205c35b936cfd51bcc2307bcd55e57bf7ae11746e4",
   "version": 1
 }
