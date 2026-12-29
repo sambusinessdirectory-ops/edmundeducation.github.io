@@ -1,4 +1,4 @@
-import { createEditionLoader } from './proverb-editions.mjs?v=20261229-1';
+import { createEditionLoader } from './proverb-editions.mjs?v=20261229-2';
 import { PROVERB_EDITIONS, PROVERB_SEARCH } from './proverb-edition-index.mjs?v=20261229-1';
 import { PROVERB_COMPASS } from './proverb-compass-data.mjs?v=20261028-nextnine1';
 import { mountProverbCompass, scrollToProverbQuestion } from './proverb-compass-view.mjs?v=20261229-1';

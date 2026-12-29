@@ -28,7 +28,7 @@ export function createEditionLoader({content,native,index,searchIndex=[],fetchFi
     const questions=Array.from({length:scoredCount},(_,i)=>({id:id+'-q'+String(i+1).padStart(2,'0'),number:i+1}));
     const shell={...old,id,order,title:meta.titleZh,titleZh:meta.titleZh,titleEn:meta.titleEn,questions,
       version:order<=3&&version==='2026-10-28.1'?'1':version,edition:meta,
-      image:old?.image||'assets/proverb-system/'+id+'.svg',imageWidth:old?.imageWidth||1200,imageHeight:old?.imageHeight||900};
+      image:old?.image||'content/proverb-editions/'+id+'.svg',imageWidth:old?.imageWidth||1200,imageHeight:old?.imageHeight||900};
     lessons.set(id,shell);
     pending.set(id,meta);
   }
