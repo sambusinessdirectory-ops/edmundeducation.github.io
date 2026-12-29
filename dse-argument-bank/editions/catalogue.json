@@ -148,5 +148,20 @@
     "synonyms": 174,
     "samples": 30,
     "original": null
+  },
+  {
+    "paper": "2025-4.2",
+    "id": "2025-4-2-career-personality-tests",
+    "file": "editions/2025-4.2.json",
+    "revision": "f4d4c4985559e430",
+    "year": 2025,
+    "title": "2025 4.2 Can a personality test help decide your future career?",
+    "heroTitle": "Can a personality test help decide your future career?",
+    "arguments": 285,
+    "glossary": 1425,
+    "demonstrations": 285,
+    "synonyms": 178,
+    "samples": 32,
+    "original": null
   }
 ]
