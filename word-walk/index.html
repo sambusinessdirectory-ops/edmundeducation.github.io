@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f6e8">
+<meta name="referrer" content="no-referrer">
+<title>Word Walk · Edmund Education</title>
+<meta name="description" content="Explore 3D worlds, discover vocabulary and practise with illustrated bilingual flashcards. 在立體場景中學習英文，再用圖像溫習卡鞏固記憶。">
+<link rel="canonical" href="https://edmundeducation.com/word-walk/">
+<link rel="icon" type="image/webp" href="./cover.webp">
+<link rel="preconnect" href="https://edmund-word-walk.edmundeducation.workers.dev" crossorigin>
+<link rel="stylesheet" href="./walk.css?v=8c9831520fe73e">
+<script defer src="../supabase-config.js"></script>
+<script defer src="./walk.js?v=8c9831520fe73e"></script>
+</head>
+<body>
+<main id="maps" aria-label="Word Walk"></main>
+<noscript>Please turn on JavaScript to play Word Walk. 請啟用 JavaScript。</noscript>
+<div id="room" hidden></div>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<dialog id="busy" aria-labelledby="busyTitle"><div class="ticket-body"><div class="walk-track" aria-hidden="true"></div><h2 id="busyTitle">Word Walk</h2><p id="busyText"></p><button class="quiet" id="abort" type="button">Cancel</button></div></dialog>
+<dialog id="passport" aria-labelledby="passTitle"></dialog>
+</body>
+</html>

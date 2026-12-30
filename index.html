@@ -561,6 +561,80 @@
       .homepage-mansion-card, .homepage-mansion-card img { transition: none; transform: none !important; }
     }
 
+    .homepage-word-walk-card {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: clamp(92px, 7vw, 126px);
+      padding: clamp(18px, 2vw, 28px);
+      overflow: hidden;
+      border: 4px solid rgba(255,255,255,.92);
+      border-radius: 24px;
+      background:
+        radial-gradient(ellipse 41% 126% at 79% 89%, #ffe296 0%, transparent 78%),
+        linear-gradient(116deg, #132d5a 6%, #17548a 41%, #52bdd2 74%, #93dce8);
+      box-shadow: 0 12px 34px rgba(14,47,84,.24);
+      color: #fffaeb;
+      text-decoration: none;
+      transition: transform .28s ease, box-shadow .28s ease;
+    }
+    .homepage-word-walk-card .walk-route {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+    }
+    .homepage-word-walk-card img {
+      position: absolute;
+      right: 0;
+      top: -10%;
+      width: 53%;
+      height: 120%;
+      object-fit: contain;
+      z-index: -1;
+      filter: drop-shadow(0 5px 5px rgba(15,42,69,.33));
+      transition: transform .45s ease;
+    }
+    .homepage-word-walk-card strong {
+      width: max-content;
+      font: 700 clamp(21px, 1.55vw, 27px)/1.04 Georgia, "Times New Roman", serif;
+      letter-spacing: -.035em;
+    }
+    .homepage-word-walk-card span {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 7px;
+      color: #ffe2a2;
+      font-size: clamp(12px, .9vw, 15px);
+      font-weight: 700;
+      letter-spacing: .07em;
+    }
+    .homepage-word-walk-card:hover,
+    .homepage-word-walk-card:focus-visible {
+      transform: translateY(-4px) scale(1.015);
+      box-shadow: 0 20px 50px rgba(14,47,84,.32);
+    }
+    .homepage-word-walk-card:hover img { transform: translateY(-2px) rotate(2deg); }
+    .homepage-word-walk-card:focus-visible { outline: 4px solid #164c85; outline-offset: 4px; }
+    @media (max-width: 600px) {
+      .homepage-word-walk-card { padding: 12px 15px; }
+      .homepage-word-walk-card span { font-size: 11px; gap: 5px; }
+      .homepage-word-walk-card span svg { width: 18px; }
+    }
+    @media (min-width: 751px) and (max-width: 1000px), (max-width: 360px) {
+      .homepage-word-walk-card { padding: 10px 12px; }
+      .homepage-word-walk-card strong { font-size: 18px; }
+      .homepage-word-walk-card span { font-size: 10px; gap: 4px; letter-spacing: .02em; }
+      .homepage-word-walk-card span svg { width: 13px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .homepage-word-walk-card, .homepage-word-walk-card img { transition: none; transform: none !important; }
+    }
+
     .social-links {
       position: relative;
       z-index: 3;
@@ -3422,6 +3496,15 @@
             <img src="https://eddy-mansion-assets.edmundeducation.workers.dev/web/976dd0f994d2e05584260837aac7a2c466aba9acfba136e37102a4656274f8d7.webp" width="1280" height="800" loading="lazy" decoding="async" fetchpriority="low" alt="">
             <strong lang="en">Eddy's Mansion</strong>
             <span lang="zh-Hant">3D 大宅漫遊 <svg aria-hidden="true" width="25" height="14" viewBox="0 0 25 14" fill="none"><path d="M1 7h22m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="homepage-word-walk-card" href="word-walk/" lang="en" aria-label="Word Walk">
+            <svg class="walk-route" aria-hidden="true" viewBox="0 0 360 112" preserveAspectRatio="none" fill="none">
+              <path d="M120 119C175 114 225 77 192 61S157 80 183 79C219 79 202 26 270 26S332 99 372 70" stroke="#fff9d9" stroke-opacity=".65" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+              <g fill="#ffe5a2"><path d="M192 14Q193 22 200 23Q193 24 192 32Q191 24 184 23Q191 22 192 14ZM338 30Q339 36 344 37Q339 38 338 44Q337 38 332 37Q337 36 338 30Z"/></g>
+            </svg>
+            <img src="word-walk/cover.webp" width="448" height="392" loading="lazy" decoding="async" fetchpriority="low" alt="">
+            <strong lang="en">Word Walk</strong>
+            <span lang="zh-Hant">3D 詞彙探索 <svg aria-hidden="true" width="25" height="14" viewBox="0 0 25 14" fill="none"><path d="M1 7h22m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </a>
         </div>
         <div class="social-links" aria-label="EdmundEducation social links">
