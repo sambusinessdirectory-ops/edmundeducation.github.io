@@ -41,6 +41,22 @@ body:has(dialog[open]),body.in-world{overflow:hidden}
 #fc button{cursor:pointer;border:0;background:transparent;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600}
 #fc svg{fill:none;stroke:currentColor;stroke-width:1.85;stroke-linejoin:round;stroke-linecap:round;flex:none}
 #fc input,#fc select{font:inherit;color:inherit}
+#ww-music{width:min(390px,calc(100vw - 24px));padding:0;border:1px solid #fff;border-radius:24px;background:#fffdf5;color:#143f37;box-shadow:0 24px 90px #07221d55;overflow:auto;max-height:94dvh}
+#ww-music::backdrop{background:#0b292380;backdrop-filter:blur(7px)}
+#ww-music header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 19px;background:#fffdf8;border-bottom:1px solid #d9e4db;font-weight:700}
+#ww-music button{display:inline-flex;align-items:center;justify-content:center;border-radius:24px;color:inherit;background:#fff;border:1px solid #c6d8cd;font-size:14px;min-height:40px;padding:0 15px;gap:6px}
+#ww-music :focus-visible{outline:3px solid #e0733e;outline-offset:2px}
+#ww-music .dismiss{height:36px;min-height:36px;width:36px;padding:0;font-size:23px}
+#ww-music .song{padding:18px 20px 20px;background:linear-gradient(125deg,#e0f1df,#faf2d6);display:flex;gap:15px;align-items:center}
+#ww-music .song img{width:30%;aspect-ratio:448/392;object-fit:contain;filter:drop-shadow(0 4px 4px #21433523)}
+#ww-music small{display:block;color:#3e685e;font-size:12px;font-weight:650;margin-bottom:4px}
+#ww-music h2{margin:0;font:bold 25px/1.1 Georgia,serif;letter-spacing:-.5px}
+#ww-music section{padding:20px 22px 23px}
+#ww-music label,#ww-music footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-weight:650}
+#ww-music output{color:#17664f;font-variant-numeric:tabular-nums}
+#ww-music input{width:100%;accent-color:#17674e;height:30px;margin:5px 0 12px}
+#ww-music #listen{background:#145641;color:white;border-color:#145641;font-weight:700}
+#ww-music #mix-state{font-size:13px;line-height:1.4;color:#45655a;margin:14px 0 0}
 
 /* Word Walk atlas. The visitor page owns the window and the session dialogs. */
 .ww-atlas{box-sizing:border-box;--ink:#143f37;--green:#19634e;--quiet:#4c7167;--red:#d74723;--line:#c7d7c8;--paper:#fdfaf0;--type:Georgia,"Songti TC","Noto Serif TC",serif;--edge:clamp(18px,4vw,80px);font:500 16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;background:radial-gradient(ellipse at 82% 68%,#e5f0de 0,transparent 55%),radial-gradient(ellipse at 13% 35%,#fff0cf85,transparent 60%),var(--paper);color:var(--ink);width:100%;min-height:100vh;min-height:100svh;position:relative;isolation:isolate;padding:0 0 28px;overflow:clip}
@@ -238,6 +254,23 @@ body:has(dialog[open]),body.in-world{overflow:hidden}
  .ww-atlas h1{font-size:26px}
  .ww-atlas .wa-plane{width:53px}
 }
+.ww-atlas .wa-photo .wa-music{position:absolute;top:12px;right:12px;width:39px;height:39px;border-radius:50%;background:#fffdf2;color:#175745;box-shadow:0 2px 8px #11403227;z-index:1}
+.ww-atlas .wa-photo .wa-music:hover{background:#ffdf9b}
+.ww-atlas .wa-music svg{width:21px;height:21px}
+.ww-atlas .wa-gate{display:grid;gap:6px;margin-top:14px;color:#e6f7ec;text-align:left;line-height:1.4;font-size:13px;max-width:100%}
+.ww-atlas .wa-gate>div,.ww-atlas .wa-gate strong{display:flex;align-items:center;gap:6px}
+.ww-atlas .wa-gate>div{justify-content:space-between;color:#ffdfa0;font-size:14px}
+.ww-atlas .wa-gate b{font-variant-numeric:tabular-nums}
+.ww-atlas .wa-gate .wa-ico{width:15px;height:15px}
+.ww-atlas .wa-gate progress{appearance:none;-webkit-appearance:none;background:#ffffff30;height:6px;border-radius:8px;border:0;width:100%;min-width:0;overflow:hidden}
+.ww-atlas .wa-gate progress::-webkit-progress-bar{background:transparent}
+.ww-atlas .wa-gate progress::-webkit-progress-value{background:#ffcf7b;border-radius:8px}
+.ww-atlas .wa-gate progress::-moz-progress-bar{background:#ffcf7b;border-radius:8px}
+@media(max-width:670px){
+ .ww-atlas .wa-photo .wa-music{top:auto;bottom:6px;right:auto;left:6px;width:34px;height:34px}
+ .ww-atlas .wa-gate{font-size:12px;gap:4px;margin-top:8px}
+ .ww-atlas .wa-gate>div{font-size:12px}
+}
 
 /* Flashcards share the atlas palette and stay inside their own native dialog. */
 #fc-open,#fc-bank{border-radius:30px;white-space:nowrap;color:#21564c;background:#e2efe4;gap:8px;font-size:14px;padding:0 16px;height:46px}
@@ -327,6 +360,12 @@ body:not(.landing):is(.timed,.errand,.watching,.studio) #fc-open{display:none}
 #fc .fc-meter{border-radius:15px;background:#e5ebe4;height:7px;overflow:hidden;min-width:15px}
 #fc .fc-meter i{background:#388468;display:block;height:100%;border-radius:15px}
 #fc .fc-mastery .fc-meter{margin-top:8px}
+#fc .fc-goal{display:flex;align-items:center;gap:9px;font-size:13px;line-height:1.35;text-align:left;padding:11px 14px;border-radius:14px;background:#e4f1e7;color:#195546}
+#fc .fc-goal span{flex:1}
+#fc .fc-goal svg{height:17px;width:17px}
+#fc .fc-goal span+b{white-space:nowrap;font-variant-numeric:tabular-nums}
+#fc .fc-after+.fc-goal,#fc .fc-result .fc-goal{justify-content:center;margin:14px auto 0;max-width:420px}
+#fc .fc-after+.fc-goal span,#fc .fc-result .fc-goal span{flex:0 1 auto}
 #fc button.fc-range{border:1px solid #d5ded6;border-radius:16px;min-height:67px;padding:10px 17px;background:#fffefa;text-align:left;font-size:16px;gap:13px}
 #fc button.fc-range>svg:first-child{color:#bf572e;width:23px;height:23px}
 #fc .fc-range>span:first-of-type{flex:1}
@@ -467,6 +506,7 @@ body:not(.landing):is(.timed,.errand,.watching,.studio) #fc-open{display:none}
  #fc .fc-world select,#fc .fc-all{height:46px;font-size:18px;padding-left:12px;padding-right:29px}
  #fc .fc-world svg{right:8px}
  #fc .fc-mastery{padding:0 13px 11px}
+ #fc .fc-goal{font-size:12px;gap:6px;padding:8px 10px}
  #fc button.fc-range{min-height:51px;padding:7px 13px;font-size:15px}
  #fc .fc-range>span:first-of-type{display:flex;align-items:center;justify-content:space-between;gap:4px}
  #fc .fc-range small{margin:0}
@@ -507,13 +547,15 @@ body:not(.landing):is(.timed,.errand,.watching,.studio) #fc-open{display:none}
  #fc .fc-actions{gap:7px}
  #fc .fc-actions button,#fc .fc-after button{font-size:14px;padding:0 13px}
 }
-@media(max-width:374px){
+@media(max-width:399px){
  #fc.fc-playing #fc-title svg{display:none}
+ #fc.fc-playing #fc-title{font-size:17px}
+}
+@media(max-width:374px){
  #fc .fc-head{padding-inline:11px}
  #fc .fc-head button.fc-icon{width:32px;height:32px}
  #fc .fc-body,#fc.fc-playing .fc-body{padding-inline:10px}
  #fc .fc-seg button{padding-inline:4px}
- #fc.fc-playing #fc-title{font-size:17px}
  #fc .fc-counts{gap:4px}
 }
 @media(max-height:610px){
