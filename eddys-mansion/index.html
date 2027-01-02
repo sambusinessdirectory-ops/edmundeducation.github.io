@@ -351,6 +351,7 @@ async function revoke(owner,school,config){
  await Promise.allSettled(tasks)
 }
 async function signOutFarm(config){
+ window.dispatchEvent(new Event('eddy-logout'))
  const s=sessionStorage,owner=s.getItem(keeperKey),school=!!s.getItem(schoolKey)
  const tasks=[revoke(owner,school,config)]
  if(window.eddyEmail?.id)tasks.push(window.eddyEmail.revoke())
@@ -440,7 +441,7 @@ async function signOutFarm(config){
  // The return ticket describes the journey. Only the current account's
  // Mansion read can supply companions, even after a sign-out in this tab.
  window.farmVisitors={}
- const pack={"sha":"418fae40f7f0b0399959599690bbe6d4d288b7442cf30770a7ac34ddc521441d","bytes":1563273,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/418fae40f7f0b0399959599690bbe6d4d288b7442cf30770a7ac34ddc521441d.js","sri":"sha384-x+6Kl+Fyt339cMVWkX86KO5gB+Wh7UKABkc1z+VXTKvCLfIK4hBbr1UjIFFov2SF"}
+ const pack={"sha":"6c8e2fa8335b505d481f91fac0466fbed76a412766d3d2247826b1a702bd72b0","bytes":1574990,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/6c8e2fa8335b505d481f91fac0466fbed76a412766d3d2247826b1a702bd72b0.js","sri":"sha384-gtiJzibtN5RRi7xy0LnOckiWEHHF3NCNouOI7nbnki07Nk7FTFzHSh43zPmuKzlw"}
  load(pack.url,pack.sri,()=>load(pack.url.replace('/v1/','/r2/v1/'),pack.sri,regular))
 })()
 </script>
